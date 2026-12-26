@@ -1,0 +1,33 @@
+# Amplify's free plan pauses a backend that nobody has used for 7 days.
+# This opens the live site every 3 days while the contest is being judged, asks the example's
+# "seen before?" question (one database read: no model call, nothing stored) and fails if either is down.
+# After LAST_DAY it does nothing.
+name: Keep the demo awake
+
+on:
+  schedule:
+    - cron: '17 1 */3 * *' # days 1, 4, 7 ... at 01:17 UTC
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  visit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      SITE: https://in-triplicate.amplify.app
+      LAST_DAY: '2027-02-13'
+    steps:
+      - name: Open the site and ask the example's question
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$(date -u +%F)" > "$LAST_DAY" ]]; then echo "Judging ended on $LAST_DAY. Nothing to do."; exit 0; fi
+          try=(curl -sS --fail --max-time 30 --retry 4 --retry-delay 15 --retry-all-errors)
+          "${try[@]}" -o /dev/null "$SITE/"
+          echo "front page: open"
+          mark=$(printf 't:hingers>hinges' | sha256sum | cut -c1-64)
+          answer=$("${try[@]}" -H 'content-type: application/json' -d "{\"ask\":\"seen\",\"demo\":true,\"marks\":[\"$mark\"]}" "$SITE/api/marks")
+          echo "database: $answer"
+          grep -Eq '"cases":[1-9]' <<<"$answer"
