@@ -1,12 +1,11 @@
 import type { PairResult } from './engine';
 import { squash } from './engine';
-/** What can be recognised on somebody else's job: slips of the hand, odd sentences, a file signature. Never a price, a name or a phone number. */
+/** What can be recognised on somebody else's job: slips of the hand and odd sentences. Never a price, a name or a phone number, so the author in a file stays out too. */
 export function marksOf(p: PairResult): string[] {
   const out: string[] = [];
   for (const t of p.traces) {
     if (t.kind === 'typo') out.push(`t:${squash(t.written)}>${squash(t.meant)}`);
     if (t.kind === 'phrase' && !/\d{4,}|@/.test(t.text)) out.push(`p:${squash(t.text)}`);
-    if (t.kind === 'file' && t.author) out.push(`f:${squash(t.author)}`);
   }
   return out.slice(0, 12);
 }

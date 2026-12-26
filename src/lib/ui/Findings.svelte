@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { untrack } from 'svelte';
   import type { PairResult, Sheet, Trace } from '../engine';
   import { fingerprint, headOf, marksOf } from '../marks';
   import { explainedText, question, traceText, ui } from './copy';
@@ -26,27 +27,27 @@
   async function copy() { try { await navigator.clipboard.writeText(ask); copied = true; setTimeout(() => (copied = false), 1800); } catch { /* the sentence is selectable */ } }
 
   type Seen = { cases: number; heads: number } | 'loading' | 'off' | null;
-  let seen = $state<Seen>(null), leaving = $state<'idle' | 'busy' | 'done' | 'fail'>('idle'), key = $state('');
+  let seen = $state<Seen>(null), leaving = $state<'idle' | 'busy' | 'done' | 'fail'>('idle'), keys = $state<string[]>([]);
   const marks = $derived(marksOf({ ...pair, traces: live }).join('\n'));
   const heads = $derived(sheets.filter((s) => s.id === pair.a || s.id === pair.b).map((s) => headOf(s.letterhead)).join('\n'));
   const post = (b: object) => fetch('/api/marks', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(b), signal: AbortSignal.timeout(15000) });
-  const hashes = async () => ({ marks: await Promise.all(marks.split('\n').map(fingerprint)), heads: await Promise.all(heads.split('\n').map(fingerprint)) });
+  const hash = (s: string) => Promise.all(s.split('\n').map(fingerprint));
   $effect(() => {
-    const m = marks, isDemo = demo; void heads;
+    const m = marks, isDemo = demo, mine = untrack(() => keys.slice(-8)); void heads;
     leaving = 'idle';
     if (!m) { seen = null; return; }
     seen = 'loading';
     let live = true;
     const wait = setTimeout(async () => {
-      try { const r = await post({ ask: 'seen', ...(await hashes()), demo: isDemo }); if (!r.ok) throw 0; const j = await r.json(); if (live) seen = j; } catch { if (live) seen = 'off'; }
+      try { const r = await post({ ask: 'seen', marks: await hash(m), mine, demo: isDemo }); if (!r.ok) throw 0; const j = await r.json(); if (live) seen = j; } catch { if (live) seen = 'off'; }
     }, 350);
     return () => { live = false; clearTimeout(wait); };
   });
   async function leave() {
     leaving = 'busy';
-    try { key = await fingerprint(crypto.randomUUID()); const r = await post({ ask: 'leave', ...(await hashes()), key }); leaving = r.ok ? 'done' : 'fail'; } catch { leaving = 'fail'; }
+    try { const key = await fingerprint(crypto.randomUUID()); keys = [...keys, key]; const r = await post({ ask: 'leave', marks: await hash(marks), heads: await hash(heads), key }); leaving = r.ok ? 'done' : 'fail'; } catch { leaving = 'fail'; }
   }
-  async function takeBack() { try { const r = await post({ ask: 'take-back', key }); if (r.ok) leaving = 'idle'; } catch { /* stays as it is */ } }
+  async function takeBack() { try { const r = await post({ ask: 'take-back', key: keys.at(-1) }); if (r.ok) leaving = 'idle'; } catch { /* stays as it is */ } }
 </script>
 
 <div class="found">
@@ -83,7 +84,7 @@
       {:else if seen === 'loading' || seen === null}<p>{t.seenLoading}</p>
       {:else if seen === 'off'}<p>{t.seenOff}</p>
       {:else}
-        <p><strong>{seen.cases ? t.seenHit(seen.cases, seen.heads) : t.seenNone}</strong> {#if demo && seen.cases}{t.seenDemo}{/if}</p>
+        <p><strong>{seen.cases ? (demo ? t.seenHit : t.seenHitOwn)(seen.cases, seen.heads) : t.seenNone}</strong> {#if demo && seen.cases}{t.seenDemo}{/if}</p>
         {#if demo}<p class="fine">{t.leaveSample}</p>
         {:else if leaving === 'done'}<div class="act"><strong>{t.left}</strong><button class="stamp" onclick={takeBack}>{t.takeBack}</button></div>
         {:else}<div class="act"><button class="stamp" disabled={leaving === 'busy'} onclick={leave}>{leaving === 'busy' ? t.leaving : t.leave}</button><span>{leaving === 'fail' ? t.leaveFail : t.leaveNote}</span></div>{/if}
