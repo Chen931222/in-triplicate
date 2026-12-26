@@ -26,7 +26,7 @@
   let copied = $state(false);
   async function copy() { try { await navigator.clipboard.writeText(ask); copied = true; setTimeout(() => (copied = false), 1800); } catch { /* the sentence is selectable */ } }
 
-  type Seen = { cases: number; heads: number } | 'loading' | 'off' | null;
+  type Seen = { cases: number; heads?: number } | 'loading' | 'off' | null;
   let seen = $state<Seen>(null), leaving = $state<'idle' | 'busy' | 'done' | 'fail'>('idle'), keys = $state<string[]>([]);
   const marks = $derived(marksOf({ ...pair, traces: live }).join('\n'));
   const heads = $derived(sheets.filter((s) => s.id === pair.a || s.id === pair.b).map((s) => headOf(s.letterhead)).join('\n'));
@@ -84,7 +84,7 @@
       {:else if seen === 'loading' || seen === null}<p>{t.seenLoading}</p>
       {:else if seen === 'off'}<p>{t.seenOff}</p>
       {:else}
-        <p><strong>{seen.cases ? (demo ? t.seenHit : t.seenHitOwn)(seen.cases, seen.heads) : t.seenNone}</strong> {#if demo && seen.cases}{t.seenDemo}{/if}</p>
+        <p><strong>{!seen.cases ? t.seenNone : demo ? t.seenHit(seen.cases, seen.heads ?? 0) : t.seenHitOwn(seen.cases)}</strong> {#if demo && seen.cases}{t.seenDemo}{/if}</p>
         {#if demo}<p class="fine">{t.leaveSample}</p>
         {:else if leaving === 'done'}<div class="act"><strong>{t.left}</strong><button class="stamp" onclick={takeBack}>{t.takeBack}</button></div>
         {:else}<div class="act"><button class="stamp" disabled={leaving === 'busy'} onclick={leave}>{leaving === 'busy' ? t.leaving : t.leave}</button><span>{leaving === 'fail' ? t.leaveFail : t.leaveNote}</span></div>{/if}

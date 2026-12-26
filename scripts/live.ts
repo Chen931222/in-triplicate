@@ -40,7 +40,7 @@ async function memory() {
   const look = async (more: object = {}) => (await post('/api/marks', JSON.stringify({ ask: 'seen', marks: [mark], demo: false, ...more }))).body;
   const before = await look(), left = await post('/api/marks', JSON.stringify({ ask: 'leave', marks: [mark], heads, key }), 'application/json', { 'x-forwarded-for': '198.51.100.7' }), after = await look(), self = await look({ mine: [key] }), named = await look({ heads });
   const back = await post('/api/marks', JSON.stringify({ ask: 'take-back', key })), gone = await look();
-  ok(before.cases === 0 && left.body?.kept === 2 && after.cases === 1 && after.heads === 2, 'a mark left by one buyer is seen by the next', JSON.stringify([before, left.body, after])); ok(self.cases === 0, 'your own case doesn\u2019t count as an earlier one'); ok(JSON.stringify(named) === JSON.stringify(after), 'naming a company doesn\u2019t change the answer'); ok(back.body?.removed === 2 && gone.cases === 0, 'taking it back removes it');
+  ok(before.cases === 0 && left.body?.kept === 2 && after.cases === 1 && !('heads' in after), 'a mark left by one buyer is seen by the next', JSON.stringify([before, left.body, after])); ok(self.cases === 0, 'your own case doesn\u2019t count as an earlier one'); ok(JSON.stringify(named) === JSON.stringify(after), 'naming a company doesn\u2019t change the answer'); ok(back.body?.removed === 2 && gone.cases === 0, 'taking it back removes it');
 }
 async function pages() {
   for (const p of ['/', '/evidence', '/favicon.svg', '/pdfjs/cmaps/UniCNS-UTF16-H.bcmap', '/pdfjs/wasm/jbig2.wasm', '/pdfjs/standard_fonts/FoxitFixed.pfb']) { const r = await fetch(base + p); ok(r.ok, `page ${p}`, `${r.status} ${(await r.arrayBuffer()).byteLength} B`); }

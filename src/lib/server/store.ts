@@ -39,11 +39,16 @@ export function visitor(request: Request, fallback: () => string): string {
 /** Per visitor, per day and for ever: the bill can't run away even if somebody tries. */
 export async function takeQuota(kind: 'read' | 'clerk' | 'leave' | 'seen', ip: string): Promise<boolean> {
   const day = new Date().toISOString().slice(0, 10);
-  const lim = { read: [24, 200, 3000], clerk: [24, 200, 3000], leave: [10, 100, 5000], seen: [40, 600, 20000] }[kind];
+  const lim = { read: [24, 200, 3000], clerk: [24, 200, 3000], leave: [10, 100, 5000], seen: [40, 5000, 2_000_000_000] }[kind]; // looking costs no model call, so it has no lifetime
   const ask = () => rpc<boolean>('take_quota', { p_kind: kind, p_who: scramble(`${day}|${ip}`), p_per_who: lim[0], p_per_day: lim[1], p_ever: lim[2] });
   // the first call after a quiet spell sometimes finds the door still closed; at worst the second try counts double
   return (await ask().catch(async () => { await new Promise((r) => setTimeout(r, 900)); return ask(); })) === true;
 }
+
+/** Second edition: marks kept before 26 December 2026 could include the author named in a file, so none of those can be matched any more. */
+export const scrambleMark = (hash: string) => scramble(`2|${hash}`);
+/** A company is scrambled together with its case, so nobody, not even we, can tell that two cases share a company. */
+export const scrambleHead = (key: string, hash: string) => scramble(`${key}|${hash}`);
 
 /** Invented earlier cases behind the example on the front page. Kept apart from real ones by the demo flag. */
 const DEMO: [key: string, head: string, mark: string][] = [
@@ -51,6 +56,6 @@ const DEMO: [key: string, head: string, mark: string][] = [
   ['demo-3', '亡是工程行', 't:保故>保固'], ['demo-3', '無是設計', 't:保故>保固'], ['demo-4', '某某室內裝修', 't:保故>保固']
 ];
 export async function plantDemo(): Promise<void> {
-  const h = (v: string) => scramble(createHash('sha256').update(v.normalize('NFKC')).digest('hex'));
-  await rpc('marks_plant_demo', { p_rows: DEMO.map(([k, head, mark]) => ({ case_key: h(k), head: h(`h:${squash(head)}`), mark: h(mark) })) });
+  const hex = (v: string) => createHash('sha256').update(v.normalize('NFKC')).digest('hex');
+  await rpc('marks_plant_demo', { p_rows: DEMO.map(([k, head, mark]) => ({ case_key: scramble(hex(k)), head: scrambleHead(hex(k), hex(`h:${squash(head)}`)), mark: scrambleMark(hex(mark)) })) });
 }
