@@ -6,6 +6,8 @@ Three companies. One typo.
 
 **Video (2:44):** https://youtu.be/ea-5g55w1uU
 
+**Write-up:** https://builder.aws.com/project/3O12ka7ge90JLJ3BMPrJvdTZ4xE/three-companies-one-typo-a-light-table-for-price-quotes
+
 Made for the AWS Builder Center hackathon "Amplify Your Ideas", category Workplace efficiency.
 
 A company asks for three quotes so that three firms compete. Sometimes one person writes all three. In Triplicate is a light table for the owner who has to sign: lay two quotes on the glass, turn on the light, and whatever is word for word the same turns black.
