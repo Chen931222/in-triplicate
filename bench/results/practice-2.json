@@ -1,0 +1,1815 @@
+{
+ "summary": {
+  "ranAt": "2026-12-26T03:13:41.887Z",
+  "rules": "39417de66296",
+  "cases": 60,
+  "shared": 30,
+  "caught": 13,
+  "sharedOddOnly": 12,
+  "independent": 30,
+  "wronglyFlagged": 0,
+  "independentOdd": 6,
+  "innocentThirdPartyFlagged": 0,
+  "tokens": {
+   "in": 0,
+   "out": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "two-01",
+   "lang": "en",
+   "truth": [
+    "AB",
+    "AC",
+    "BC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 2,
+     "traces": [
+      "detail:1",
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-02",
+   "lang": "en",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "BC"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 3.5,
+     "traces": [
+      "detail:2",
+      "detail:1",
+      "detail:0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-03",
+   "lang": "zh",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 2,
+     "traces": [
+      "detail:1",
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-04",
+   "lang": "zh",
+   "truth": [
+    "AC"
+   ],
+   "flagged": [
+    "AC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 4,
+     "traces": [
+      "wording:2",
+      "unasked:1",
+      "phrase:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-05",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-06",
+   "lang": "zh",
+   "truth": [
+    "AB",
+    "AC",
+    "BC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-07",
+   "lang": "zh",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 2,
+     "traces": [
+      "wording:2"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-08",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-09",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-10",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-11",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-12",
+   "lang": "en",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "BC"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 2,
+     "traces": [
+      "detail:2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-13",
+   "lang": "en",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1,
+     "traces": [
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 1,
+     "traces": [
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 4,
+     "traces": [
+      "detail:2",
+      "detail:1",
+      "detail:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-14",
+   "lang": "en",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 3,
+     "traces": [
+      "file:3"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 1,
+     "traces": [
+      "detail:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-15",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-16",
+   "lang": "zh",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1,
+     "traces": [
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 4,
+     "traces": [
+      "typo:2",
+      "detail:1",
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "BD",
+     "points": 1,
+     "traces": [
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-17",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-18",
+   "lang": "en",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 1,
+     "traces": [
+      "quantity:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-19",
+   "lang": "zh",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [
+    "AB"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 6,
+     "traces": [
+      "wording:3",
+      "unasked:2",
+      "phrase:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-20",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-21",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-22",
+   "lang": "en",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [
+    "AB"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 5,
+     "traces": [
+      "detail:2",
+      "detail:2",
+      "quantity:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-23",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-24",
+   "lang": "zh",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 3,
+     "traces": [
+      "wording:3"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-25",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 1,
+     "traces": [
+      "omission:1"
+     ]
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-26",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-27",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-28",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1,
+     "traces": [
+      "phrase:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-29",
+   "lang": "zh",
+   "truth": [
+    "AB",
+    "AC",
+    "BC"
+   ],
+   "flagged": [
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1,
+     "traces": [
+      "phrase:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 1,
+     "traces": [
+      "phrase:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 5,
+     "traces": [
+      "ratio:4",
+      "phrase:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-30",
+   "lang": "zh",
+   "truth": [
+    "BD"
+   ],
+   "flagged": [
+    "BD"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 1,
+     "traces": [
+      "omission:1"
+     ]
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BD",
+     "points": 10,
+     "traces": [
+      "wording:3",
+      "file:3",
+      "ratio:2",
+      "typo:2"
+     ]
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-31",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-32",
+   "lang": "zh",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1,
+     "traces": [
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-33",
+   "lang": "en",
+   "truth": [
+    "AC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0.5,
+     "traces": [
+      "detail:0.5"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-34",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 2,
+     "traces": [
+      "quantity:2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-35",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [
+    "BC"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 3,
+     "traces": [
+      "wording:3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-36",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-37",
+   "lang": "zh",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 3,
+     "traces": [
+      "wording:2",
+      "unasked:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-38",
+   "lang": "en",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1.25,
+     "traces": [
+      "detail:1",
+      "detail:0.25"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 15,
+     "traces": [
+      "ratio:4",
+      "wording:3",
+      "typo:2",
+      "unasked:2",
+      "quantity:2",
+      "phrase:2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-39",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-40",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1,
+     "traces": [
+      "detail:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-41",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-42",
+   "lang": "zh",
+   "truth": [
+    "AB",
+    "AC",
+    "BC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AC"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1.5,
+     "traces": [
+      "unasked:1",
+      "detail:0.5"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 2,
+     "traces": [
+      "unasked:1",
+      "quantity:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-43",
+   "lang": "en",
+   "truth": [
+    "AB",
+    "AC",
+    "BC"
+   ],
+   "flagged": [
+    "AB",
+    "AC",
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 11,
+     "traces": [
+      "file:5",
+      "ratio:4",
+      "detail:2"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 4,
+     "traces": [
+      "file:3",
+      "phrase:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 8,
+     "traces": [
+      "file:5",
+      "ratio:2",
+      "phrase:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-44",
+   "lang": "zh",
+   "truth": [
+    "AC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AC"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 3,
+     "traces": [
+      "detail:2",
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-45",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 3,
+     "traces": [
+      "wording:3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-46",
+   "lang": "en",
+   "truth": [
+    "AB"
+   ],
+   "flagged": [
+    "AB"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 6,
+     "traces": [
+      "typo:2",
+      "quantity:2",
+      "unasked:1",
+      "detail:0.5",
+      "detail:0.5"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-47",
+   "lang": "en",
+   "truth": [
+    "AC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-48",
+   "lang": "en",
+   "truth": [
+    "BD"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "BD"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AD",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BD",
+     "points": 3.5,
+     "traces": [
+      "detail:2",
+      "detail:1",
+      "detail:0.5"
+     ]
+    },
+    {
+     "pair": "CD",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-49",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 1,
+     "traces": [
+      "unasked:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-50",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-51",
+   "lang": "zh",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 5,
+     "traces": [
+      "detail:2",
+      "omission:1",
+      "quantity:1",
+      "detail:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-52",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 1,
+     "traces": [
+      "quantity:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-53",
+   "lang": "en",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [
+    "AC"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 2,
+     "traces": [
+      "detail:2"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-54",
+   "lang": "en",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 4.5,
+     "traces": [
+      "wording:3",
+      "detail:1",
+      "detail:0.5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-55",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 3,
+     "traces": [
+      "detail:2",
+      "detail:1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-56",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [
+    "AB"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 2,
+     "traces": [
+      "detail:2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "two-57",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-58",
+   "lang": "zh",
+   "truth": [],
+   "flagged": [],
+   "hit": null,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-59",
+   "lang": "zh",
+   "truth": [
+    "AC"
+   ],
+   "flagged": [],
+   "hit": false,
+   "wrong": [],
+   "odd": [
+    "AC"
+   ],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 1,
+     "traces": [
+      "quantity:1"
+     ]
+    },
+    {
+     "pair": "AC",
+     "points": 3,
+     "traces": [
+      "detail:2",
+      "detail:1"
+     ]
+    },
+    {
+     "pair": "BC",
+     "points": 0,
+     "traces": []
+    }
+   ]
+  },
+  {
+   "id": "two-60",
+   "lang": "en",
+   "truth": [
+    "BC"
+   ],
+   "flagged": [
+    "BC"
+   ],
+   "hit": true,
+   "wrong": [],
+   "odd": [],
+   "pairs": [
+    {
+     "pair": "AB",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "AC",
+     "points": 0,
+     "traces": []
+    },
+    {
+     "pair": "BC",
+     "points": 4,
+     "traces": [
+      "wording:3",
+      "detail:1"
+     ]
+    }
+   ]
+  }
+ ]
+}

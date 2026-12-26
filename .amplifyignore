@@ -1,0 +1,15 @@
+/*
+!/src
+!/static
+!/scripts
+!/bench
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/amplify.jsonc
+!/migrations
+/static/pdfjs
+/bench/set-*
+/bench/tmp*
+.env*

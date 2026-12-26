@@ -1,0 +1,9524 @@
+[
+ {
+  "id": "three-01",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Catering quotes built on the buyer's headcount with market-standard per-head prices that coincide.",
+  "request": "Lunch for 45 at our training day, 19 Feb.\n6 vegetarian, 2 gluten free.\nDrop off by 12:15.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Parsley Post Catering",
+    "date": "1/29/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Sandwich & salad platter lunch",
+      "qty": 45,
+      "unit": "head",
+      "unitPrice": 14,
+      "amount": 630
+     },
+     {
+      "no": 2,
+      "name": "Fruit platters",
+      "qty": 3,
+      "unit": "ea",
+      "unitPrice": 30,
+      "amount": 90
+     },
+     {
+      "no": 3,
+      "name": "Delivery",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 25,
+      "amount": 25
+     },
+     {
+      "no": 4,
+      "name": "Bottled water",
+      "qty": 45,
+      "unit": "ea",
+      "unitPrice": 1.25,
+      "amount": 56.25
+     }
+    ],
+    "subtotal": 801.25,
+    "tax": 66.1,
+    "total": 867.35,
+    "notes": [
+     "Dietary requirements catered for at no extra charge.",
+     "Final numbers 3 business days ahead."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Juniper Table",
+    "date": "Feb 2, 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Hot buffet (2 mains, rice, salad)",
+      "qty": 45,
+      "unit": "person",
+      "unitPrice": 19,
+      "amount": 855
+     },
+     {
+      "no": 2,
+      "name": "Disposable chafers & cutlery",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 60,
+      "amount": 60
+     },
+     {
+      "no": 3,
+      "name": "Delivery",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 40,
+      "amount": 40
+     }
+    ],
+    "subtotal": 955,
+    "tax": 78.79,
+    "total": 1033.79,
+    "notes": [
+     "50% deposit."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "The Hungry Pelican",
+    "date": "01/30/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Boxed lunch",
+      "qty": 45,
+      "unit": "pp",
+      "unitPrice": 14,
+      "amount": 630
+     },
+     {
+      "no": 2,
+      "name": "Cold drinks",
+      "qty": 45,
+      "unit": "pp",
+      "unitPrice": 2,
+      "amount": 90
+     },
+     {
+      "no": 3,
+      "name": "Delivery & setup",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 35,
+      "amount": 35
+     },
+     {
+      "no": 4,
+      "name": "Cookie tray",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 24,
+      "amount": 48
+     }
+    ],
+    "subtotal": 803,
+    "tax": 66.25,
+    "total": 869.25,
+    "notes": [
+     "GF and veg boxes labelled.",
+     "Final headcount due 72 hours before."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-02",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "除蟲消毒：C、B 由同一人快速製作，只改抬頭、日期與單價，仍保留同樣的全形半形混用與簡繁混字。",
+  "request": "餐廳每季消毒除蟲。\n約60坪\n有蟑螂和老鼠問題",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "潔衛環保社",
+    "date": "115.04.07",
+    "lines": [
+     {
+      "no": 1,
+      "name": "季度消毒(含藥劑)",
+      "qty": 4,
+      "unit": "次",
+      "unitPrice": 2500,
+      "amount": 10000
+     },
+     {
+      "no": 2,
+      "name": "老鼠防治站",
+      "qty": 6,
+      "unit": "個",
+      "unitPrice": 350,
+      "amount": 2100
+     },
+     {
+      "no": 3,
+      "name": "蟑螂凝膠餌劑補點",
+      "qty": 4,
+      "unit": "次",
+      "unitPrice": 600,
+      "amount": 2400
+     }
+    ],
+    "total": 14500,
+    "notes": [
+     "附消毒證明。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "百毒不侵企業社",
+    "date": "115.04.10",
+    "lines": [
+     {
+      "no": 1,
+      "name": "殘效噴灑＋凝胶餌劑　60坪",
+      "qty": 4,
+      "unit": "次",
+      "unitPrice": 3000,
+      "amount": 12000
+     },
+     {
+      "no": 2,
+      "name": "鼠餌站設置　(含每季補藥)",
+      "qty": 8,
+      "unit": "站",
+      "unitPrice": 350,
+      "amount": 2800
+     },
+     {
+      "no": 3,
+      "name": "首次加強防治",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 2000,
+      "amount": 2000
+     }
+    ],
+    "total": 16800,
+    "notes": [
+     "施作后請通風２小時。",
+     "附衛生局核可之藥剂證明。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "淨安病媒防治有限公司",
+    "date": "115.04.09",
+    "lines": [
+     {
+      "no": 1,
+      "name": "殘效噴灑＋凝胶餌劑　60坪",
+      "qty": 4,
+      "unit": "次",
+      "unitPrice": 2800,
+      "amount": 11200
+     },
+     {
+      "no": 2,
+      "name": "鼠餌站設置　(含每季補藥)",
+      "qty": 8,
+      "unit": "站",
+      "unitPrice": 300,
+      "amount": 2400
+     },
+     {
+      "no": 3,
+      "name": "首次加強防治",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 1800,
+      "amount": 1800
+     }
+    ],
+    "total": 15400,
+    "notes": [
+     "施作后請通風２小時。",
+     "附衛生局核可之藥剂證明。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-03",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Two installers used the same popular invoicing template with identical boilerplate; their content, pricing and measurements differ.",
+  "request": "Replace 8 windows with double glazed uPVC.\n1930s semi.\nWhite inside and out.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Pewter Fox Windows Ltd",
+    "date": "15/09/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "uPVC A-rated windows, supply (8 units, see schedule)",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 3280,
+      "amount": 3280
+     },
+     {
+      "no": 2,
+      "name": "Fitting, two fitters",
+      "qty": 2,
+      "unit": "day",
+      "unitPrice": 480,
+      "amount": 960
+     },
+     {
+      "no": 3,
+      "name": "Cills and trims",
+      "qty": 8,
+      "unit": "ea",
+      "unitPrice": 28,
+      "amount": 224
+     },
+     {
+      "no": 4,
+      "name": "FENSA registration",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 25,
+      "amount": 25
+     },
+     {
+      "no": 5,
+      "name": "Skip",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 220,
+      "amount": 220
+     }
+    ],
+    "subtotal": 4709,
+    "tax": 941.8,
+    "total": 5650.8,
+    "notes": [
+     "Thank you for your business!",
+     "Payment is due within 14 days of the invoice date.",
+     "This quote is valid for 30 days."
+    ],
+    "file": {
+     "creator": "QuickBooks",
+     "author": "Admin",
+     "created": "2026-09-15T17:48:00"
+    }
+   },
+   {
+    "id": "B",
+    "letterhead": "Hazelmere Glazing",
+    "date": "12/09/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Casement window, front ground bay",
+      "qty": 3,
+      "unit": "ea",
+      "unitPrice": 455,
+      "amount": 1365
+     },
+     {
+      "no": 2,
+      "name": "Casement window, first floor",
+      "qty": 3,
+      "unit": "ea",
+      "unitPrice": 410,
+      "amount": 1230
+     },
+     {
+      "no": 3,
+      "name": "Obscure glazed bathroom window",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 365,
+      "amount": 365
+     },
+     {
+      "no": 4,
+      "name": "Kitchen window",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 430,
+      "amount": 430
+     },
+     {
+      "no": 5,
+      "name": "Removal & disposal of old frames",
+      "qty": 8,
+      "unit": "ea",
+      "unitPrice": 30,
+      "amount": 240
+     },
+     {
+      "no": 6,
+      "name": "Internal window boards",
+      "qty": 4,
+      "unit": "ea",
+      "unitPrice": 38,
+      "amount": 152
+     },
+     {
+      "no": 7,
+      "name": "Trickle vents",
+      "qty": 6,
+      "unit": "ea",
+      "unitPrice": 12,
+      "amount": 72
+     },
+     {
+      "no": 8,
+      "name": "FENSA certificate",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 20,
+      "amount": 20
+     },
+     {
+      "no": 9,
+      "name": "Make good plaster reveals",
+      "qty": 8,
+      "unit": "ea",
+      "unitPrice": 35,
+      "amount": 280
+     },
+     {
+      "no": 10,
+      "name": "Lead flashing over bay",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 140,
+      "amount": 140
+     },
+     {
+      "no": 11,
+      "name": "Restrictor hinges, bedrooms",
+      "qty": 3,
+      "unit": "ea",
+      "unitPrice": 18,
+      "amount": 54
+     },
+     {
+      "no": 12,
+      "name": "Silicone and external sealing",
+      "qty": 8,
+      "unit": "ea",
+      "unitPrice": 9,
+      "amount": 72
+     },
+     {
+      "no": 13,
+      "name": "Sheeting and protection",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 45,
+      "amount": 45
+     }
+    ],
+    "subtotal": 4465,
+    "tax": 893,
+    "total": 5358,
+    "notes": [
+     "Thank you for your business!",
+     "Payment is due within 14 days of the invoice date.",
+     "This quote is valid for 30 days."
+    ],
+    "file": {
+     "creator": "QuickBooks",
+     "author": "Admin",
+     "created": "2026-09-12T10:11:00"
+    }
+   },
+   {
+    "id": "C",
+    "letterhead": "Old Mill Window Company",
+    "date": "18 September 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "8no. white uPVC windows supplied and fitted incl. making good",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 4875
+     },
+     {
+      "no": null,
+      "name": "Trickle vents to habitable rooms",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 80
+     },
+     {
+      "no": null,
+      "name": "Replacement window boards where needed",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 160
+     }
+    ],
+    "total": 5115,
+    "notes": [
+     "10 year insurance backed guarantee.",
+     "25% deposit."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-04",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "All three reproduce the buyer's unusual quantities and room names, since the buyer supplied the measurements.",
+  "request": "Repaint:\nHall (walls 48 m2)\nLounge (walls 41 m2, ceiling 22 m2)\nKids room (walls 33 m2)\nWe'll supply paint colour codes.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Jo Pennyfeather, decorator",
+    "date": "15th May",
+    "lines": [
+     {
+      "no": null,
+      "name": "Labour, all rooms",
+      "qty": 4,
+      "unit": "days",
+      "unitPrice": 210,
+      "amount": 840
+     },
+     {
+      "no": null,
+      "name": "Materials",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 160,
+      "amount": 160
+     },
+     {
+      "no": null,
+      "name": "Dust sheets and tape",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 30,
+      "amount": 30
+     }
+    ],
+    "total": 1030,
+    "notes": [
+     "Minor filling included, anything bigger we'll talk about first."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Magpie Decorators",
+    "date": "11/05/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Hall - walls",
+      "qty": 48,
+      "unit": "m2",
+      "unitPrice": 14,
+      "amount": 672
+     },
+     {
+      "no": 2,
+      "name": "Lounge - walls",
+      "qty": 41,
+      "unit": "m2",
+      "unitPrice": 14,
+      "amount": 574
+     },
+     {
+      "no": 3,
+      "name": "Lounge - ceiling",
+      "qty": 22,
+      "unit": "m2",
+      "unitPrice": 16,
+      "amount": 352
+     },
+     {
+      "no": 4,
+      "name": "Kids room - walls",
+      "qty": 33,
+      "unit": "m2",
+      "unitPrice": 14,
+      "amount": 462
+     },
+     {
+      "no": 5,
+      "name": "Paint and sundries",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 185,
+      "amount": 185
+     }
+    ],
+    "total": 2245,
+    "notes": [
+     "Two coats throughout.",
+     "Minor filling included."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Heronsgate Painting",
+    "date": "13 May 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Hall (walls 48 m2)",
+      "qty": 48,
+      "unit": "m2",
+      "unitPrice": 15,
+      "amount": 720
+     },
+     {
+      "no": 2,
+      "name": "Lounge (walls 41 m2, ceiling 22 m2)",
+      "qty": 63,
+      "unit": "m2",
+      "unitPrice": 15,
+      "amount": 945
+     },
+     {
+      "no": 3,
+      "name": "Kids room (walls 33 m2)",
+      "qty": 33,
+      "unit": "m2",
+      "unitPrice": 15,
+      "amount": 495
+     },
+     {
+      "no": 4,
+      "name": "Caulking and prep",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 90,
+      "amount": 90
+     }
+    ],
+    "total": 2250,
+    "notes": [
+     "Price includes paint, two coats.",
+     "Please clear small items before we arrive."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-05",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "粗心：B 是從 C 改的，抬頭換了但備註仍出現 C 的公司匯款戶名。",
+  "request": "",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "向陽冷氣行",
+    "date": "10月2日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "分離式冷氣清洗(壁掛)",
+      "qty": 8,
+      "unit": "台",
+      "unitPrice": 1500,
+      "amount": 12000
+     },
+     {
+      "no": 2,
+      "name": "吊隱式清洗",
+      "qty": 2,
+      "unit": "台",
+      "unitPrice": 3000,
+      "amount": 6000
+     },
+     {
+      "no": 3,
+      "name": "室外機清洗",
+      "qty": 10,
+      "unit": "台",
+      "unitPrice": 400,
+      "amount": 4000
+     }
+    ],
+    "total": 22000,
+    "notes": [
+     "清洗約需半天。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "涼夏工程有限公司",
+    "date": "115.10.05",
+    "lines": [
+     {
+      "no": 1,
+      "name": "壁掛式室內機拆洗",
+      "qty": 8,
+      "unit": "台",
+      "unitPrice": 2000,
+      "amount": 16000
+     },
+     {
+      "no": 2,
+      "name": "吊隱式室內機清洗",
+      "qty": 2,
+      "unit": "台",
+      "unitPrice": 3500,
+      "amount": 7000
+     },
+     {
+      "no": 3,
+      "name": "室外機高壓清洗",
+      "qty": 10,
+      "unit": "台",
+      "unitPrice": 350,
+      "amount": 3500
+     },
+     {
+      "no": 4,
+      "name": "排水管疏通",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1500,
+      "amount": 1500
+     }
+    ],
+    "total": 28000,
+    "notes": [
+     "匯款戶名：北極熊空調企業社",
+     "保固三個月。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "北極熊空調企業社",
+    "date": "115.10.03",
+    "lines": [
+     {
+      "no": 1,
+      "name": "壁掛式室內機拆洗",
+      "qty": 8,
+      "unit": "台",
+      "unitPrice": 1800,
+      "amount": 14400
+     },
+     {
+      "no": 2,
+      "name": "吊隱式室內機清洗",
+      "qty": 2,
+      "unit": "台",
+      "unitPrice": 3200,
+      "amount": 6400
+     },
+     {
+      "no": 3,
+      "name": "室外機高壓清洗",
+      "qty": 10,
+      "unit": "台",
+      "unitPrice": 300,
+      "amount": 3000
+     },
+     {
+      "no": 4,
+      "name": "排水管疏通",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1200,
+      "amount": 1200
+     }
+    ],
+    "total": 25000,
+    "notes": [
+     "匯款戶名：北極熊空調企業社",
+     "清洗後保固排水不漏三個月。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-06",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "兩家電梯保養商品項相似且都常見地把「帳」寫成「賬」，其他獨立。",
+  "request": "社區兩部電梯\n年度保養合約",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "昇安電梯工程有限公司",
+    "date": "115年11月5日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "電梯定期保養(每部每月)",
+      "qty": 24,
+      "unit": "部月",
+      "unitPrice": 2200,
+      "amount": 52800
+     },
+     {
+      "no": 2,
+      "name": "年度安全檢查代辦",
+      "qty": 2,
+      "unit": "部",
+      "unitPrice": 3500,
+      "amount": 7000
+     },
+     {
+      "no": 3,
+      "name": "緊急對講機測試",
+      "qty": 2,
+      "unit": "部",
+      "unitPrice": 500,
+      "amount": 1000
+     }
+    ],
+    "subtotal": 60800,
+    "tax": 3040,
+    "total": 63840,
+    "notes": [
+     "每月匯款至本公司賬戶。",
+     "24小時叫修服務。",
+     "零件更換另行報價。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "上樓機電股份有限公司",
+    "date": "115/11/9",
+    "lines": [
+     {
+      "no": 1,
+      "name": "保養費 2部×12月",
+      "qty": 24,
+      "unit": "次",
+      "unitPrice": 2500,
+      "amount": 60000
+     },
+     {
+      "no": 2,
+      "name": "安檢規費及代辦",
+      "qty": 2,
+      "unit": "部",
+      "unitPrice": 3000,
+      "amount": 6000
+     },
+     {
+      "no": 3,
+      "name": "緊急照明電池更換",
+      "qty": 2,
+      "unit": "組",
+      "unitPrice": 900,
+      "amount": 1800
+     }
+    ],
+    "subtotal": 67800,
+    "tax": 3390,
+    "total": 71190,
+    "notes": [
+     "請於次月10日前入賬。",
+     "全天候叫修，30分鐘內到場。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-07",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "兩家用詞是業界制式條款、價格因同一市場而接近，都含稅整數價。",
+  "request": "飲水機濾心更換加保養\n共5台",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "清泉水科技行",
+    "date": "115/2/10",
+    "lines": [
+     {
+      "no": 1,
+      "name": "三道濾心更換",
+      "qty": 5,
+      "unit": "台",
+      "unitPrice": 1200,
+      "amount": 6000
+     },
+     {
+      "no": 2,
+      "name": "機台清潔消毒",
+      "qty": 5,
+      "unit": "台",
+      "unitPrice": 300,
+      "amount": 1500
+     },
+     {
+      "no": 3,
+      "name": "到府服務費",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 500,
+      "amount": 500
+     }
+    ],
+    "tax": 381,
+    "total": 8000,
+    "notes": [
+     "以上價格含稅。",
+     "保固期間非人為損壞免費維修。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "好水淨水企業社",
+    "date": "115年2月11日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "濾心組(PP+活性碳+樹脂)",
+      "qty": 5,
+      "unit": "組",
+      "unitPrice": 1150,
+      "amount": 5750
+     },
+     {
+      "no": 2,
+      "name": "保養工資",
+      "qty": 5,
+      "unit": "台",
+      "unitPrice": 350,
+      "amount": 1750
+     },
+     {
+      "no": 3,
+      "name": "水質檢測",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "tax": 357,
+    "total": 7500,
+    "notes": [
+     "含稅。",
+     "保固期間非人為損壞免費維修。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-08",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "Hard: one person produced C and A with different layouts and prices; the only strong links are the same unusual warranty exclusion wording and the same off-catalogue chair dimension detail, plus the same miscounted armrest upgrade quantity.",
+  "request": "24 ergonomic task chairs for new office on level 3.\nAdjustable arms preferred.\nDelivery and assembly please.\nBudget around S$250 each.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Orchid Quay Furnishing",
+    "date": "18 October 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Executive mesh chair c/w lumbar, seat ht. 43-53cm, installed",
+      "qty": 24,
+      "unit": "no.",
+      "unitPrice": 241,
+      "amount": 5784
+     },
+     {
+      "no": null,
+      "name": "Upgrade to 3D adjustable arms",
+      "qty": 22,
+      "unit": "no.",
+      "unitPrice": 20,
+      "amount": 440
+     },
+     {
+      "no": null,
+      "name": "Delivery charge",
+      "qty": 1,
+      "unit": "no.",
+      "unitPrice": 100,
+      "amount": 100
+     }
+    ],
+    "subtotal": 6324,
+    "tax": 569.16,
+    "total": 6893.16,
+    "notes": [
+     "Two-year warranty. Castors & gas lift not covered where chairs are used on bare concrete or over tile grout lines.",
+     "Payment 30 days from invoice."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Kestrel Office Supplies Pte Ltd",
+    "date": "12 Oct 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Mesh task chair, model KT-200, 2D arms",
+      "qty": 24,
+      "unit": "pc",
+      "unitPrice": 228,
+      "amount": 5472
+     },
+     {
+      "no": 2,
+      "name": "Delivery to level 3 with assembly",
+      "qty": 1,
+      "unit": "trip",
+      "unitPrice": 120,
+      "amount": 120
+     },
+     {
+      "no": 3,
+      "name": "Disposal of packaging",
+      "qty": 1,
+      "unit": "trip",
+      "unitPrice": 40,
+      "amount": 40
+     }
+    ],
+    "subtotal": 5632,
+    "tax": 506.88,
+    "total": 6138.88,
+    "notes": [
+     "1 year warranty.",
+     "Stock available, delivery in 5 working days."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Lionfern Workspace",
+    "date": "14/10/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Ergo chair, high mesh back, seat height 43-53cm",
+      "qty": 24,
+      "unit": "unit",
+      "unitPrice": 214,
+      "amount": 5136
+     },
+     {
+      "no": 2,
+      "name": "3D armrest upgrade",
+      "qty": 22,
+      "unit": "unit",
+      "unitPrice": 18,
+      "amount": 396
+     },
+     {
+      "no": 3,
+      "name": "Assembly on site",
+      "qty": 24,
+      "unit": "unit",
+      "unitPrice": 6,
+      "amount": 144
+     },
+     {
+      "no": 4,
+      "name": "Transport (lift access required)",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 90,
+      "amount": 90
+     }
+    ],
+    "subtotal": 5766,
+    "tax": 518.94,
+    "total": 6284.94,
+    "notes": [
+     "Warranty 24 months; gas lift and castors excluded if used on unprotected concrete or tile grout lines.",
+     "COD."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-09",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "三張出自同一人：同一份表套不同行號，項目順序一致、價格按固定比例，且三張同一個合計算錯方式(漏加最後一項)。",
+  "request": "幼兒園要做班服：\n大班加中班共62人\nT恤印園徽\n另外老師8件",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "布穀鳥團體服",
+    "date": "2026/8/5",
+    "lines": [
+     {
+      "no": 1,
+      "name": "兒童純棉T恤",
+      "qty": 62,
+      "unit": "件",
+      "unitPrice": 184,
+      "amount": 11408
+     },
+     {
+      "no": 2,
+      "name": "成人純棉T恤(老師)",
+      "qty": 8,
+      "unit": "件",
+      "unitPrice": 253,
+      "amount": 2024
+     },
+     {
+      "no": 3,
+      "name": "胸前網版印刷",
+      "qty": 70,
+      "unit": "件",
+      "unitPrice": 46,
+      "amount": 3220
+     },
+     {
+      "no": 4,
+      "name": "製版費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1150,
+      "amount": 1150
+     },
+     {
+      "no": 5,
+      "name": "姓名貼燙印",
+      "qty": 62,
+      "unit": "件",
+      "unitPrice": 23,
+      "amount": 1426
+     },
+     {
+      "no": 6,
+      "name": "個別分裝袋",
+      "qty": 70,
+      "unit": "個",
+      "unitPrice": 6,
+      "amount": 420
+     },
+     {
+      "no": 7,
+      "name": "打樣",
+      "qty": 1,
+      "unit": "件",
+      "unitPrice": 345,
+      "amount": 345
+     },
+     {
+      "no": 8,
+      "name": "運費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 230,
+      "amount": 230
+     }
+    ],
+    "total": 19993,
+    "notes": [
+     "14天交貨，急件另議。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "小樹苗服飾行",
+    "date": "2026/8/3",
+    "lines": [
+     {
+      "no": 1,
+      "name": "兒童純棉T恤",
+      "qty": 62,
+      "unit": "件",
+      "unitPrice": 160,
+      "amount": 9920
+     },
+     {
+      "no": 2,
+      "name": "成人純棉T恤(老師)",
+      "qty": 8,
+      "unit": "件",
+      "unitPrice": 220,
+      "amount": 1760
+     },
+     {
+      "no": 3,
+      "name": "胸前網版印刷",
+      "qty": 70,
+      "unit": "件",
+      "unitPrice": 40,
+      "amount": 2800
+     },
+     {
+      "no": 4,
+      "name": "製版費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1000,
+      "amount": 1000
+     },
+     {
+      "no": 5,
+      "name": "姓名貼燙印",
+      "qty": 62,
+      "unit": "件",
+      "unitPrice": 20,
+      "amount": 1240
+     },
+     {
+      "no": 6,
+      "name": "個別分裝袋",
+      "qty": 70,
+      "unit": "個",
+      "unitPrice": 5,
+      "amount": 350
+     },
+     {
+      "no": 7,
+      "name": "打樣",
+      "qty": 1,
+      "unit": "件",
+      "unitPrice": 300,
+      "amount": 300
+     },
+     {
+      "no": 8,
+      "name": "運費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 200,
+      "amount": 200
+     }
+    ],
+    "total": 17370,
+    "notes": [
+     "尺寸表確認後12天交貨。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "彩虹屋制服社",
+    "date": "2026/8/4",
+    "lines": [
+     {
+      "no": 1,
+      "name": "兒童純棉T恤",
+      "qty": 62,
+      "unit": "件",
+      "unitPrice": 176,
+      "amount": 10912
+     },
+     {
+      "no": 2,
+      "name": "成人純棉T恤(老師)",
+      "qty": 8,
+      "unit": "件",
+      "unitPrice": 242,
+      "amount": 1936
+     },
+     {
+      "no": 3,
+      "name": "胸前網版印刷",
+      "qty": 70,
+      "unit": "件",
+      "unitPrice": 44,
+      "amount": 3080
+     },
+     {
+      "no": 4,
+      "name": "製版費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1100,
+      "amount": 1100
+     },
+     {
+      "no": 5,
+      "name": "姓名貼燙印",
+      "qty": 62,
+      "unit": "件",
+      "unitPrice": 22,
+      "amount": 1364
+     },
+     {
+      "no": 6,
+      "name": "個別分裝袋",
+      "qty": 70,
+      "unit": "個",
+      "unitPrice": 5.5,
+      "amount": 385
+     },
+     {
+      "no": 7,
+      "name": "打樣",
+      "qty": 1,
+      "unit": "件",
+      "unitPrice": 330,
+      "amount": 330
+     },
+     {
+      "no": 8,
+      "name": "運費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 220,
+      "amount": 220
+     }
+    ],
+    "total": 19107,
+    "notes": [
+     "確認尺寸後約兩週交貨。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-10",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Honest quotes from three IT cabling firms; two use the same distributor's part description text for the same switch and the same round labour rate.",
+  "request": "Replace office network switch.\nWe have 40 devices, need PoE for phones.\nAnd tidy the rack.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Ampersand Networks Ltd",
+    "date": "4 Feb 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "NetBarn GS-48P 48-Port Gigabit PoE+ Managed Switch, 370W",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 742,
+      "amount": 742
+     },
+     {
+      "no": 2,
+      "name": "Engineer time - install, configure VLANs for voice",
+      "qty": 3,
+      "unit": "hr",
+      "unitPrice": 75,
+      "amount": 225
+     },
+     {
+      "no": 3,
+      "name": "Cable management bars",
+      "qty": 3,
+      "unit": "no",
+      "unitPrice": 18,
+      "amount": 54
+     },
+     {
+      "no": 4,
+      "name": "Patch cables",
+      "qty": 50,
+      "unit": "no",
+      "unitPrice": 1.95,
+      "amount": 97.5
+     }
+    ],
+    "subtotal": 1118.5,
+    "tax": 223.7,
+    "total": 1342.2,
+    "notes": [
+     "E&OE.",
+     "Hardware payable with order."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Cobalt Heron IT",
+    "date": "2/2/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "NetBarn GS-48P 48-Port Gigabit PoE+ Managed Switch, 370W",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 689,
+      "amount": 689
+     },
+     {
+      "no": 2,
+      "name": "Rack tidy, relabel and re-patch",
+      "qty": 4,
+      "unit": "hr",
+      "unitPrice": 75,
+      "amount": 300
+     },
+     {
+      "no": 3,
+      "name": "0.5m patch leads",
+      "qty": 48,
+      "unit": "ea",
+      "unitPrice": 2.4,
+      "amount": 115.2
+     }
+    ],
+    "subtotal": 1104.2,
+    "tax": 220.84,
+    "total": 1325.04,
+    "notes": [
+     "Out of hours work at no extra cost.",
+     "E&OE."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Ratchet & Byte",
+    "date": "06/02/2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "48 port PoE switch (refurbished, 1 yr wty)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 320,
+      "amount": 320
+     },
+     {
+      "no": null,
+      "name": "Fit and tidy, fixed price",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 280,
+      "amount": 280
+     },
+     {
+      "no": null,
+      "name": "Patch leads (box of 50)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 60,
+      "amount": 60
+     }
+    ],
+    "total": 660,
+    "notes": [
+     "Old switch recycled free."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-11",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "烘焙烤箱維修：兩張由同一人做，型號都打錯同一個字元，且工時與零件排列一致，價格稍改。",
+  "request": "店裡的三層烤箱中層下火不熱。\n型號 HB-306D\n麻煩報價檢修。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "金爐食品機械有限公司",
+    "date": "115年6月5日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "出勤檢查",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 1200,
+      "amount": 1200
+     },
+     {
+      "no": 2,
+      "name": "HB-3060 下火加熱管(中層)",
+      "qty": 3,
+      "unit": "支",
+      "unitPrice": 1420,
+      "amount": 4260
+     },
+     {
+      "no": 3,
+      "name": "SSR固態繼電器40A",
+      "qty": 1,
+      "unit": "個",
+      "unitPrice": 1100,
+      "amount": 1100
+     },
+     {
+      "no": 4,
+      "name": "耐高溫線材換新",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 700,
+      "amount": 700
+     },
+     {
+      "no": 5,
+      "name": "維修工時",
+      "qty": 2.5,
+      "unit": "小時",
+      "unitPrice": 750,
+      "amount": 1875
+     }
+    ],
+    "subtotal": 9135,
+    "tax": 457,
+    "total": 9592,
+    "notes": [
+     "更換下來的舊零件若要留存，請事先說明。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "阿爐設備企業社",
+    "date": "115年6月3日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "出勤檢查費",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 1000,
+      "amount": 1000
+     },
+     {
+      "no": 2,
+      "name": "HB-3060 中層下火發熱管",
+      "qty": 3,
+      "unit": "支",
+      "unitPrice": 1280,
+      "amount": 3840
+     },
+     {
+      "no": 3,
+      "name": "固態繼電器 40A",
+      "qty": 1,
+      "unit": "個",
+      "unitPrice": 950,
+      "amount": 950
+     },
+     {
+      "no": 4,
+      "name": "高溫配線更新",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 600,
+      "amount": 600
+     },
+     {
+      "no": 5,
+      "name": "拆裝測試工資",
+      "qty": 2.5,
+      "unit": "時",
+      "unitPrice": 700,
+      "amount": 1750
+     }
+    ],
+    "subtotal": 8140,
+    "tax": 407,
+    "total": 8547,
+    "notes": [
+     "舊品若需退還請先告知。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-12",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "Careful author: C and A were built from one sheet, then items renamed, reordered, repriced unevenly and terms rewritten, but both carry the same unrequested odd-sized item and the same measured quantities split the same way.",
+  "request": "We want the garage floor epoxied.\nDouble garage, currently bare concrete with a few oil stains.\nPlease quote.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Marlow Ridge Surfaces LLC",
+    "date": "October 21, 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "CaCl moisture testing x2 locations",
+      "qty": 2,
+      "unit": "test",
+      "unitPrice": 55,
+      "amount": 110
+     },
+     {
+      "no": 2,
+      "name": "Grinding / profile concrete",
+      "qty": 387,
+      "unit": "sqft",
+      "unitPrice": 1.2,
+      "amount": 464.4
+     },
+     {
+      "no": 3,
+      "name": "Crack and control joint fill",
+      "qty": 31,
+      "unit": "ft",
+      "unitPrice": 4.25,
+      "amount": 131.75
+     },
+     {
+      "no": 4,
+      "name": "Epoxy basecoat, full broadcast flake",
+      "qty": 387,
+      "unit": "sqft",
+      "unitPrice": 3.6,
+      "amount": 1393.2
+     },
+     {
+      "no": 5,
+      "name": "Clear polyaspartic finish coat",
+      "qty": 387,
+      "unit": "sqft",
+      "unitPrice": 1.45,
+      "amount": 561.15
+     },
+     {
+      "no": 6,
+      "name": "Coat entry step (riser + face)",
+      "qty": 14,
+      "unit": "ft",
+      "unitPrice": 11,
+      "amount": 154
+     }
+    ],
+    "total": 2814.5,
+    "notes": [
+     "No parking for 3 days after final coat.",
+     "Payment due in full on completion day.",
+     "Pricing valid through Nov 30."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Brackenfold Coatings",
+    "date": "Oct 14, 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Diamond grind and vacuum",
+      "qty": 412,
+      "unit": "sq ft",
+      "unitPrice": 1.1,
+      "amount": 453.2
+     },
+     {
+      "no": 2,
+      "name": "Oil stain degreasing",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 95,
+      "amount": 95
+     },
+     {
+      "no": 3,
+      "name": "Crack filling",
+      "qty": 23,
+      "unit": "lin ft",
+      "unitPrice": 4,
+      "amount": 92
+     },
+     {
+      "no": 4,
+      "name": "100% solids epoxy base coat with flake",
+      "qty": 412,
+      "unit": "sq ft",
+      "unitPrice": 3.25,
+      "amount": 1339
+     },
+     {
+      "no": 5,
+      "name": "Polyaspartic clear top coat",
+      "qty": 412,
+      "unit": "sq ft",
+      "unitPrice": 1.6,
+      "amount": 659.2
+     }
+    ],
+    "total": 2638.4,
+    "notes": [
+     "Keep vehicles off for 72 hours.",
+     "5 year warranty against peeling.",
+     "Quote good for 30 days."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Quillstone Floor Co.",
+    "date": "10/19/2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Surface preparation (mechanical grind)",
+      "qty": 387,
+      "unit": "SF",
+      "unitPrice": 1.35,
+      "amount": 522.45
+     },
+     {
+      "no": null,
+      "name": "Flake epoxy system - base",
+      "qty": 387,
+      "unit": "SF",
+      "unitPrice": 3.4,
+      "amount": 1315.8
+     },
+     {
+      "no": null,
+      "name": "UV-stable topcoat",
+      "qty": 387,
+      "unit": "SF",
+      "unitPrice": 1.55,
+      "amount": 599.85
+     },
+     {
+      "no": null,
+      "name": "Repair cracks & joints",
+      "qty": 31,
+      "unit": "LF",
+      "unitPrice": 3.75,
+      "amount": 116.25
+     },
+     {
+      "no": null,
+      "name": "Step riser and face, coated to match",
+      "qty": 14,
+      "unit": "LF",
+      "unitPrice": 9.5,
+      "amount": 133
+     },
+     {
+      "no": null,
+      "name": "Moisture test (calcium chloride), 2 points",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 45,
+      "amount": 90
+     }
+    ],
+    "total": 2777.35,
+    "notes": [
+     "Allow three days before parking on the new floor.",
+     "Warranty: five years, adhesion only.",
+     "50% to book."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-13",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "困難：園藝養護兩張出自同一人，價格與品名都改過，但兩張對「每月」服務用同樣的11次計價並扣掉同一個二月，且盆栽數同樣比現場多出一盆。",
+  "request": "辦公室盆栽租賃加每月養護。\n目前想放大盆8盆\n小盆15盆",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "綠手指花藝社",
+    "date": "115年1月6日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "大型盆栽租賃(每盆每月)x11個月",
+      "qty": 88,
+      "unit": "盆月",
+      "unitPrice": 280,
+      "amount": 24640
+     },
+     {
+      "no": 2,
+      "name": "桌上型盆栽租賃x11個月",
+      "qty": 176,
+      "unit": "盆月",
+      "unitPrice": 90,
+      "amount": 15840
+     },
+     {
+      "no": 3,
+      "name": "到府養護",
+      "qty": 11,
+      "unit": "次",
+      "unitPrice": 1200,
+      "amount": 13200
+     }
+    ],
+    "subtotal": 53680,
+    "tax": 2684,
+    "total": 56364,
+    "notes": [
+     "二月春節期間不計費亦不派員。",
+     "枯損免費更換。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "森活植栽有限公司",
+    "date": "115年1月9日",
+    "lines": [
+     {
+      "no": null,
+      "name": "落地植栽 8盆，租期11個月",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 27600,
+      "amount": 27600
+     },
+     {
+      "no": null,
+      "name": "小品盆栽 16盆，租期11個月",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 17600,
+      "amount": 17600
+     },
+     {
+      "no": null,
+      "name": "定期澆灌修剪(2月停)",
+      "qty": 11,
+      "unit": "回",
+      "unitPrice": 1500,
+      "amount": 16500
+     }
+    ],
+    "subtotal": 61700,
+    "tax": 3085,
+    "total": 64785,
+    "notes": [
+     "農曆年節當月(二月)暫停服務、不收費。",
+     "植物狀況不佳一週內換新。",
+     "半年一付。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-14",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "Hard: A was deliberately disguised (items renamed, metric changed to imperial-style descriptions, prices non-uniformly altered, typo fixed) but the window measurements to the millimetre and their unusual listing order are identical to B while the honest C measured differently.",
+  "request": "Plantation shutters, white:\nfront bay (3 windows)\ntwo bedroom windows\nPlease come and measure.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Windowmere Shutter Co",
+    "date": "9th March 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Full-height shutter, bay middle (W1486 H1312)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 668,
+      "amount": 668
+     },
+     {
+      "no": null,
+      "name": "Full-height shutter, second bedroom (W904 H1057)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 335,
+      "amount": 335
+     },
+     {
+      "no": null,
+      "name": "Full-height shutter, bay LH (W537 H1309)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 289,
+      "amount": 289
+     },
+     {
+      "no": null,
+      "name": "Full-height shutter, bay RH (W541 H1310)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 289,
+      "amount": 289
+     },
+     {
+      "no": null,
+      "name": "Full-height shutter, main bedroom (W1193 H1055)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 431,
+      "amount": 431
+     },
+     {
+      "no": null,
+      "name": "Survey & install",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 195,
+      "amount": 195
+     }
+    ],
+    "subtotal": 2207,
+    "tax": 441.4,
+    "total": 2648.4,
+    "notes": [
+     "Solid timber in pure white finish, 3.5\" blades.",
+     "Approx. 9 weeks from order.",
+     "40% deposit required to order."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Louvrecraft Interiors",
+    "date": "2 March 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Bay centre window 1486 x 1312, 89mm louvre",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 612,
+      "amount": 612
+     },
+     {
+      "no": 2,
+      "name": "Bedroom 2 window 904 x 1057",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 318,
+      "amount": 318
+     },
+     {
+      "no": 3,
+      "name": "Bay left 537 x 1309",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 254,
+      "amount": 254
+     },
+     {
+      "no": 4,
+      "name": "Bay right 541 x 1310",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 256,
+      "amount": 256
+     },
+     {
+      "no": 5,
+      "name": "Master bedroom 1193 x 1055",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 402,
+      "amount": 402
+     },
+     {
+      "no": 6,
+      "name": "Fitting",
+      "qty": 5,
+      "unit": "window",
+      "unitPrice": 35,
+      "amount": 175
+     }
+    ],
+    "subtotal": 2017,
+    "tax": 403.4,
+    "total": 2420.4,
+    "notes": [
+     "Hardwood, painted brilliant white.",
+     "Manufacture time 8-10 weeks.",
+     "Deposit requried to order: 40%."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Sycamore & Slat",
+    "date": "5 March 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Front bay shutters, 3 panels sets, tracked around bay",
+      "qty": 1,
+      "unit": "bay",
+      "unitPrice": 1240,
+      "amount": 1240
+     },
+     {
+      "no": 2,
+      "name": "Bedroom shutters - front",
+      "qty": 1.3,
+      "unit": "m2",
+      "unitPrice": 310,
+      "amount": 403
+     },
+     {
+      "no": 3,
+      "name": "Bedroom shutters - rear",
+      "qty": 0.96,
+      "unit": "m2",
+      "unitPrice": 310,
+      "amount": 297.6
+     },
+     {
+      "no": 4,
+      "name": "Installation",
+      "qty": 1,
+      "unit": "visit",
+      "unitPrice": 150,
+      "amount": 150
+     }
+    ],
+    "subtotal": 2090.6,
+    "tax": 418.12,
+    "total": 2508.72,
+    "notes": [
+     "ABS composite, moisture proof.",
+     "6 weeks delivery."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-15",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "兩家用相同的免費網路報價範本與制式備註，但品項結構、價格、數量估算皆獨立。",
+  "request": "公司官網改版：\n原本的太舊\n要手機版\n約10個頁面",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "點點數位設計",
+    "date": "115年4月7日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "視覺設計",
+      "qty": 10,
+      "unit": "頁",
+      "unitPrice": 3500,
+      "amount": 35000
+     },
+     {
+      "no": 2,
+      "name": "RWD切版",
+      "qty": 10,
+      "unit": "頁",
+      "unitPrice": 2000,
+      "amount": 20000
+     },
+     {
+      "no": 3,
+      "name": "後台系統建置",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 30000,
+      "amount": 30000
+     },
+     {
+      "no": 4,
+      "name": "主機網域(一年)",
+      "qty": 1,
+      "unit": "年",
+      "unitPrice": 4000,
+      "amount": 4000
+     }
+    ],
+    "subtotal": 89000,
+    "tax": 4450,
+    "total": 93450,
+    "notes": [
+     "感謝您的詢價，期待為您服務！",
+     "本報價單自開立日起30日內有效。",
+     "確認後請簽名回傳。"
+    ],
+    "file": {
+     "creator": "Google Docs",
+     "created": "2026-04-07T11:00:00"
+    }
+   },
+   {
+    "id": "B",
+    "letterhead": "熊貓網頁工作室",
+    "date": "115年4月9日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "網站企劃與架構",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 8000,
+      "amount": 8000
+     },
+     {
+      "no": 2,
+      "name": "版型設計(首頁+內頁)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 28000,
+      "amount": 28000
+     },
+     {
+      "no": 3,
+      "name": "程式開發(WordPress)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 25000,
+      "amount": 25000
+     },
+     {
+      "no": 4,
+      "name": "資料搬移上架",
+      "qty": 12,
+      "unit": "頁",
+      "unitPrice": 500,
+      "amount": 6000
+     }
+    ],
+    "subtotal": 67000,
+    "tax": 3350,
+    "total": 70350,
+    "notes": [
+     "感謝您的詢價，期待為您服務！",
+     "本報價單自開立日起30日內有效。",
+     "確認後請簽名回傳。"
+    ],
+    "file": {
+     "creator": "Google Docs",
+     "created": "2026-04-09T22:41:00"
+    }
+   },
+   {
+    "id": "C",
+    "letterhead": "雲端方舟資訊",
+    "date": "115/4/10",
+    "lines": [
+     {
+      "no": 1,
+      "name": "官網改版專案",
+      "qty": 1,
+      "unit": "案",
+      "unitPrice": 88000,
+      "amount": 88000
+     },
+     {
+      "no": 2,
+      "name": "年度維護",
+      "qty": 1,
+      "unit": "年",
+      "unitPrice": 12000,
+      "amount": 12000
+     },
+     {
+      "no": 3,
+      "name": "教育訓練",
+      "qty": 1,
+      "unit": "場",
+      "unitPrice": 3000,
+      "amount": 3000
+     }
+    ],
+    "subtotal": 103000,
+    "tax": 5150,
+    "total": 108150,
+    "notes": [
+     "分三期付款。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-16",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "The photographer's friend made a second quote from the first: reordered lines and changed wording and amounts, but both repeat the same garbled phrase about usage rights.",
+  "request": "Looking for a photographer for our company's 25th anniversary evening.\nSaturday 14 November, approx 5 hours\nAbout 120 guests\nWant edited photos within 2 weeks.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Amberlane Photography",
+    "date": "Sept 30, 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Event coverage, 5 hrs",
+      "qty": 5,
+      "unit": "hr",
+      "unitPrice": 180,
+      "amount": 900
+     },
+     {
+      "no": 2,
+      "name": "Second shooter (arrivals + speeches)",
+      "qty": 2,
+      "unit": "hr",
+      "unitPrice": 95,
+      "amount": 190
+     },
+     {
+      "no": 3,
+      "name": "Editing & colour grading",
+      "qty": 1,
+      "unit": "pkg",
+      "unitPrice": 280,
+      "amount": 280
+     },
+     {
+      "no": 4,
+      "name": "Online private gallery, 12 months",
+      "qty": 1,
+      "unit": "pkg",
+      "unitPrice": 45,
+      "amount": 45
+     }
+    ],
+    "total": 1415,
+    "notes": [
+     "Event date: Saturday 14 November 2026.",
+     "Images licensed for internal and for the promotional of the client use.",
+     "Delivery within 10 business days."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Studio Nightjar",
+    "date": "Oct 2, 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Private web gallery (1 year)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 60,
+      "amount": 60
+     },
+     {
+      "no": null,
+      "name": "Post-production",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 325,
+      "amount": 325
+     },
+     {
+      "no": null,
+      "name": "Lead photographer - five hours",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 1050,
+      "amount": 1050
+     },
+     {
+      "no": null,
+      "name": "Assistant photographer, 2 hours",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 220,
+      "amount": 220
+     }
+    ],
+    "total": 1655,
+    "notes": [
+     "Booking for Saturday 14 November 2026.",
+     "Licence: images for internal and for the promotional of the client use.",
+     "Full payment 7 days before event."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Ferrous Frame Co.",
+    "date": "10/01/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Anniversary event photography up to 6 hours, one photographer, 300+ edited images",
+      "qty": 1,
+      "unit": "event",
+      "unitPrice": 1400,
+      "amount": 1400
+     },
+     {
+      "no": 2,
+      "name": "Rush preview set (20 images next morning)",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 150,
+      "amount": 150
+     },
+     {
+      "no": 3,
+      "name": "USB of full-resolution files",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 35,
+      "amount": 35
+     }
+    ],
+    "total": 1585,
+    "notes": [
+     "25% retainer to reserve the date.",
+     "Usage: company internal and marketing; no resale."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-17",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "Two gardening quotes share one draft: the author changed labour rates and company terms but kept the identical plant schedule quantities nobody else would choose and a forgotten revision label.",
+  "request": "Front garden tidy and replant.\nHedge needs cutting back\nLawn is mostly moss\nWould like low maintenance planting in the two beds.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Mosswick Gardens",
+    "date": "4/15/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Reduce and shape privet hedge",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 180,
+      "amount": 180
+     },
+     {
+      "no": 2,
+      "name": "Scarify, treat and overseed lawn",
+      "qty": 38,
+      "unit": "m2",
+      "unitPrice": 4.5,
+      "amount": 171
+     },
+     {
+      "no": 3,
+      "name": "Lavender 'Hidcote' 2L",
+      "qty": 17,
+      "unit": "ea",
+      "unitPrice": 8.5,
+      "amount": 144.5
+     },
+     {
+      "no": 4,
+      "name": "Hebe 3L",
+      "qty": 7,
+      "unit": "ea",
+      "unitPrice": 12,
+      "amount": 84
+     },
+     {
+      "no": 5,
+      "name": "Carex 'Evergold' 1L",
+      "qty": 23,
+      "unit": "ea",
+      "unitPrice": 5.25,
+      "amount": 120.75
+     },
+     {
+      "no": 6,
+      "name": "Bark mulch 70L",
+      "qty": 9,
+      "unit": "bag",
+      "unitPrice": 8,
+      "amount": 72
+     }
+    ],
+    "total": 772.25,
+    "notes": [
+     "rev2 - client copy",
+     "Green waste removed."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Thistledown Landscapes",
+    "date": "4/18/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Hedge cut back hard and tidied",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 220,
+      "amount": 220
+     },
+     {
+      "no": 2,
+      "name": "Lawn renovation (moss kill, scarify, seed)",
+      "qty": 38,
+      "unit": "m2",
+      "unitPrice": 5.2,
+      "amount": 197.6
+     },
+     {
+      "no": 3,
+      "name": "Lavandula Hidcote, 2 litre",
+      "qty": 17,
+      "unit": "ea",
+      "unitPrice": 9.0,
+      "amount": 153
+     },
+     {
+      "no": 4,
+      "name": "Hebe shrubs 3 litre",
+      "qty": 7,
+      "unit": "ea",
+      "unitPrice": 13.5,
+      "amount": 94.5
+     },
+     {
+      "no": 5,
+      "name": "Carex Evergold grasses",
+      "qty": 23,
+      "unit": "ea",
+      "unitPrice": 6.0,
+      "amount": 138
+     },
+     {
+      "no": 6,
+      "name": "Mulching bark",
+      "qty": 9,
+      "unit": "bag",
+      "unitPrice": 9.5,
+      "amount": 85.5
+     }
+    ],
+    "total": 888.6,
+    "notes": [
+     "rev2 - client copy",
+     "All waste taken away."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-18",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Four printers answering a detailed spec; similar descriptions because they paste the spec, prices scattered.",
+  "request": "1000 x A5 flyers double sided on 150gsm silk\n250 x A2 posters\n2 x pull up banners 850x2000",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Inkfinch Press",
+    "date": "8 Oct 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "A5 flyers double sided 150gsm silk",
+      "qty": 1000,
+      "unit": "ea",
+      "unitPrice": 0.06,
+      "amount": 60
+     },
+     {
+      "no": 2,
+      "name": "A2 posters",
+      "qty": 250,
+      "unit": "ea",
+      "unitPrice": 0.72,
+      "amount": 180
+     },
+     {
+      "no": 3,
+      "name": "Pull up banners 850x2000",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 52,
+      "amount": 104
+     },
+     {
+      "no": 4,
+      "name": "Delivery",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 9.5,
+      "amount": 9.5
+     },
+     {
+      "no": 5,
+      "name": "Hard proof",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "subtotal": 353.5,
+    "tax": 70.7,
+    "total": 424.2,
+    "notes": [
+     "Artwork supplied print ready with 3mm bleed."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Heron & Halftone",
+    "date": "13 October 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Flyers A5 2pp",
+      "qty": 1000,
+      "unit": null,
+      "unitPrice": 0.08,
+      "amount": 80
+     },
+     {
+      "no": 2,
+      "name": "Posters A2",
+      "qty": 250,
+      "unit": null,
+      "unitPrice": 0.95,
+      "amount": 237.5
+     },
+     {
+      "no": 3,
+      "name": "Pull-up banner incl. case",
+      "qty": 2,
+      "unit": null,
+      "unitPrice": 60,
+      "amount": 120
+     }
+    ],
+    "subtotal": 437.5,
+    "tax": 87.5,
+    "total": 525,
+    "notes": [
+     "30 day account on approval."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Quoll Digital",
+    "date": "12.10.2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "A5 flyers 1,000",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 58,
+      "amount": 58
+     },
+     {
+      "no": null,
+      "name": "A2 posters 250",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 265,
+      "amount": 265
+     },
+     {
+      "no": null,
+      "name": "Roller banner 85cm",
+      "qty": 2,
+      "unit": null,
+      "unitPrice": 65,
+      "amount": 130
+     },
+     {
+      "no": null,
+      "name": "Courier",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 12,
+      "amount": 12
+     }
+    ],
+    "subtotal": 465,
+    "tax": 93,
+    "total": 558,
+    "notes": [
+     "Proof by email, 48hr turnaround after approval."
+    ]
+   },
+   {
+    "id": "D",
+    "letterhead": "Papertrail Print Co",
+    "date": "8/10/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "1000 x A5 flyers, D/S, 150gsm silk",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 74,
+      "amount": 74
+     },
+     {
+      "no": 2,
+      "name": "250 x A2 posters, 170gsm",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 210,
+      "amount": 210
+     },
+     {
+      "no": 3,
+      "name": "Pull up banners 850x2000",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 48,
+      "amount": 96
+     },
+     {
+      "no": 4,
+      "name": "Setup",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "subtotal": 380,
+    "tax": 76,
+    "total": 456,
+    "notes": [
+     "Artwork to be supplied print ready with 3mm bleed.",
+     "Free local delivery."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-19",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "Hard: the author rewrote A thoroughly (merged two lines into one, converted a lump sum, rounded prices, new terms) but A still repeats C's wrong student count and the same odd coach-and-entry arithmetic.",
+  "request": "Year 5 residential trip, May 2027.\n2 nights\n58 pupils + 6 staff\nCoast or outdoor centre\nPlease quote per head and any extras.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Tidepool Educational Travel",
+    "date": "29/09/26",
+    "lines": [
+     {
+      "no": null,
+      "name": "Board, lodging and activity programme",
+      "qty": 56,
+      "unit": "per pupil",
+      "unitPrice": 179,
+      "amount": 10024
+     },
+     {
+      "no": null,
+      "name": "Return coach transport",
+      "qty": 1,
+      "unit": "item",
+      "unitPrice": 1285,
+      "amount": 1285
+     },
+     {
+      "no": null,
+      "name": "Marine guide (2 x half day)",
+      "qty": 2,
+      "unit": "item",
+      "unitPrice": 135,
+      "amount": 270
+     },
+     {
+      "no": null,
+      "name": "Administration",
+      "qty": 1,
+      "unit": "item",
+      "unitPrice": 75,
+      "amount": 75
+     }
+    ],
+    "total": 11654,
+    "notes": [
+     "Teachers travel free.",
+     "Provisional hold for 14 days, then 15% deposit.",
+     "Prices exclude personal insurance."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Heathcock Outdoor Centre",
+    "date": "25 September 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Residential package per child (2 nights, all meals, activities)",
+      "qty": 58,
+      "unit": "child",
+      "unitPrice": 189,
+      "amount": 10962
+     },
+     {
+      "no": null,
+      "name": "Adult places",
+      "qty": 6,
+      "unit": "adult",
+      "unitPrice": 40,
+      "amount": 240
+     },
+     {
+      "no": null,
+      "name": "Coach hire (our partner operator)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 1140,
+      "amount": 1140
+     }
+    ],
+    "total": 12342,
+    "notes": [
+     "Non-refundable £500 holding fee.",
+     "Kit hire included."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Gullwing Learning Journeys",
+    "date": "21 September 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Full board accommodation, 2 nights",
+      "qty": 56,
+      "unit": "pupil",
+      "unitPrice": 118,
+      "amount": 6608
+     },
+     {
+      "no": 2,
+      "name": "Instructor-led activity sessions (6)",
+      "qty": 56,
+      "unit": "pupil",
+      "unitPrice": 54,
+      "amount": 3024
+     },
+     {
+      "no": 3,
+      "name": "Coach, 70 seater, return",
+      "qty": 1,
+      "unit": "coach",
+      "unitPrice": 1285,
+      "amount": 1285
+     },
+     {
+      "no": 4,
+      "name": "Rockpooling guide, half day",
+      "qty": 2,
+      "unit": "session",
+      "unitPrice": 135,
+      "amount": 270
+     },
+     {
+      "no": 5,
+      "name": "Staff places",
+      "qty": 6,
+      "unit": "adult",
+      "unitPrice": 0,
+      "amount": 0
+     },
+     {
+      "no": 6,
+      "name": "Booking & risk assessment pack",
+      "qty": 1,
+      "unit": "fee",
+      "unitPrice": 75,
+      "amount": 75
+     }
+    ],
+    "total": 11262,
+    "notes": [
+     "Deposit £25 per pupil to secure dates.",
+     "Free staff places at 1:10.",
+     "Balance 8 weeks before travel."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-20",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Competitors measured the same roof on site so areas match; one supplier made an honest addition slip.",
+  "request": "Gutter replacement and fascia boards on bungalow.\nWhite uPVC.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Drainwell Roofline",
+    "date": "7 July 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Strip existing gutters and fascias",
+      "qty": 31,
+      "unit": "m",
+      "unitPrice": 8,
+      "amount": 248
+     },
+     {
+      "no": 2,
+      "name": "uPVC fascia 200mm",
+      "qty": 31,
+      "unit": "m",
+      "unitPrice": 24,
+      "amount": 744
+     },
+     {
+      "no": 3,
+      "name": "Half round gutter 112mm",
+      "qty": 31,
+      "unit": "m",
+      "unitPrice": 16,
+      "amount": 496
+     },
+     {
+      "no": 4,
+      "name": "Downpipes",
+      "qty": 3,
+      "unit": "ea",
+      "unitPrice": 55,
+      "amount": 165
+     },
+     {
+      "no": 5,
+      "name": "Vented soffit",
+      "qty": 31,
+      "unit": "m",
+      "unitPrice": 14,
+      "amount": 434
+     }
+    ],
+    "subtotal": 2087,
+    "tax": 417.4,
+    "total": 2504.4,
+    "notes": [
+     "10 year guarantee on materials and labour."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Jackdaw Home Improvements",
+    "date": "9 July 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Remove old and dispose",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 240,
+      "amount": 240
+     },
+     {
+      "no": 2,
+      "name": "New fascia and soffit boards, white",
+      "qty": 31,
+      "unit": "m",
+      "unitPrice": 41,
+      "amount": 1271
+     },
+     {
+      "no": 3,
+      "name": "Guttering incl. brackets",
+      "qty": 31,
+      "unit": "m",
+      "unitPrice": 18,
+      "amount": 558
+     },
+     {
+      "no": 4,
+      "name": "Rainwater pipes",
+      "qty": 3,
+      "unit": "ea",
+      "unitPrice": 48,
+      "amount": 144
+     },
+     {
+      "no": 5,
+      "name": "Access tower hire",
+      "qty": 1,
+      "unit": "week",
+      "unitPrice": 160,
+      "amount": 160
+     }
+    ],
+    "subtotal": 2313,
+    "tax": 462.6,
+    "total": 2775.6,
+    "notes": [
+     "Payment on completion.",
+     "Any rotten rafter ends charged extra."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "P. Merriweather Roofline",
+    "date": "13/07/2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Supply & fit white uPVC roofline, approx 31m, inc. gutters and 3 downpipes",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 2150,
+      "amount": 2150
+     },
+     {
+      "no": null,
+      "name": "Scaffold tower",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 120,
+      "amount": 120
+     },
+     {
+      "no": null,
+      "name": "Waste removal",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 80,
+      "amount": 80
+     }
+    ],
+    "total": 2350,
+    "notes": [
+     "No VAT.",
+     "Can start w/c 3rd August."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-21",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家清潔公司都照社區公告坪數與項目抄寫，含同樣常見的「佈置/布置」與制式注意事項。",
+  "request": "社區大樓年度水塔清洗：\n地下室水塔2座(各20噸)\n頂樓水塔3座(各10噸)",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "淨淨環保工程有限公司",
+    "date": "115/10/22",
+    "lines": [
+     {
+      "no": 1,
+      "name": "地下室水塔(20噸)清洗消毒",
+      "qty": 2,
+      "unit": "座",
+      "unitPrice": 2800,
+      "amount": 5600
+     },
+     {
+      "no": 2,
+      "name": "頂樓水塔(10噸)清洗消毒",
+      "qty": 3,
+      "unit": "座",
+      "unitPrice": 1500,
+      "amount": 4500
+     },
+     {
+      "no": 3,
+      "name": "水質檢驗(大腸桿菌、濁度)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2200,
+      "amount": 2200
+     }
+    ],
+    "subtotal": 12300,
+    "tax": 615,
+    "total": 12915,
+    "notes": [
+     "施工當日會停水，請管委會提前公告。",
+     "提供清洗前中後照片。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "好厝邊清潔行",
+    "date": "115.10.23",
+    "lines": [
+     {
+      "no": null,
+      "name": "水塔清洗(大)",
+      "qty": 2,
+      "unit": "座",
+      "unitPrice": 2200,
+      "amount": 4400
+     },
+     {
+      "no": null,
+      "name": "水塔清洗(小)",
+      "qty": 3,
+      "unit": "座",
+      "unitPrice": 1200,
+      "amount": 3600
+     },
+     {
+      "no": null,
+      "name": "馬達檢查",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 500,
+      "amount": 500
+     }
+    ],
+    "total": 8500,
+    "notes": [
+     "停水前一天幫忙貼公告。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "藍海清潔企業社",
+    "date": "115年10月20日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "地下水塔清洗 20噸",
+      "qty": 2,
+      "unit": "座",
+      "unitPrice": 2500,
+      "amount": 5000
+     },
+     {
+      "no": 2,
+      "name": "頂樓水塔清洗 10噸",
+      "qty": 3,
+      "unit": "座",
+      "unitPrice": 1500,
+      "amount": 4500
+     },
+     {
+      "no": 3,
+      "name": "水質檢驗",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2000,
+      "amount": 2000
+     }
+    ],
+    "subtotal": 11500,
+    "tax": 575,
+    "total": 12075,
+    "notes": [
+     "清洗當日停水約4小時，請事先公告住戶。",
+     "附清洗前後照片。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-22",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "監視器：B 是 A 的改版，調了順序與價格，但兩張的硬碟錄影天數備註是同一句語病，並留著同樣的型號與贈品寫法。",
+  "request": "倉庫要裝監視器：\n門口2支、室內6支\n要能手機看\n錄影保存至少30天",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "鷹眼科技行",
+    "date": "115/8/19",
+    "lines": [
+     {
+      "no": 1,
+      "name": "500萬畫素網路攝影機 EC-5M",
+      "qty": 8,
+      "unit": "支",
+      "unitPrice": 1900,
+      "amount": 15200
+     },
+     {
+      "no": 2,
+      "name": "8路NVR錄影主機",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 4800,
+      "amount": 4800
+     },
+     {
+      "no": 3,
+      "name": "監控硬碟 4TB",
+      "qty": 2,
+      "unit": "顆",
+      "unitPrice": 3100,
+      "amount": 6200
+     },
+     {
+      "no": 4,
+      "name": "POE交換器",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 1800,
+      "amount": 1800
+     },
+     {
+      "no": 5,
+      "name": "佈線工資",
+      "qty": 8,
+      "unit": "點",
+      "unitPrice": 1500,
+      "amount": 12000
+     }
+    ],
+    "subtotal": 40000,
+    "tax": 2000,
+    "total": 42000,
+    "notes": [
+     "硬碟2顆4TB合計約可錄影30天以上天數。",
+     "贈送:手機遠端設定+網路線頭"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "夜貓資訊工程",
+    "date": "115/8/22",
+    "lines": [
+     {
+      "no": 1,
+      "name": "配線施工",
+      "qty": 8,
+      "unit": "點",
+      "unitPrice": 1650,
+      "amount": 13200
+     },
+     {
+      "no": 2,
+      "name": "網路攝影機 EC-5M (5MP)",
+      "qty": 8,
+      "unit": "支",
+      "unitPrice": 2150,
+      "amount": 17200
+     },
+     {
+      "no": 3,
+      "name": "PoE供電交換器",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 2100,
+      "amount": 2100
+     },
+     {
+      "no": 4,
+      "name": "NVR主機(8CH)",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 5200,
+      "amount": 5200
+     },
+     {
+      "no": 5,
+      "name": "4TB監控級硬碟",
+      "qty": 2,
+      "unit": "顆",
+      "unitPrice": 3400,
+      "amount": 6800
+     }
+    ],
+    "subtotal": 44500,
+    "tax": 2225,
+    "total": 46725,
+    "notes": [
+     "2顆4TB硬碟合計約可錄影30天以上天數。",
+     "贈送:手機遠端設定+網路線頭"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "守望者安控有限公司",
+    "date": "115/8/21",
+    "lines": [
+     {
+      "no": 1,
+      "name": "紅外線攝影機(4MP)",
+      "qty": 8,
+      "unit": "台",
+      "unitPrice": 2200,
+      "amount": 17600
+     },
+     {
+      "no": 2,
+      "name": "錄影主機含8TB硬碟",
+      "qty": 1,
+      "unit": "套",
+      "unitPrice": 13500,
+      "amount": 13500
+     },
+     {
+      "no": 3,
+      "name": "線材及安裝",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 14000,
+      "amount": 14000
+     }
+    ],
+    "subtotal": 45100,
+    "tax": 2255,
+    "total": 47355,
+    "notes": [
+     "可手機APP觀看。",
+     "保固一年。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-23",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Two gardeners-cum-pool firms independently quoting a simple job with round numbers; nearly identical because the job is tiny.",
+  "request": "Weekly pool clean.\n8x4m pool, chlorine.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Sandpiper Pool Care",
+    "date": "6/11/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Pool service (weekly)",
+      "qty": 4,
+      "unit": "wk",
+      "unitPrice": 80,
+      "amount": 320
+     },
+     {
+      "no": 2,
+      "name": "Chemicals (average)",
+      "qty": 1,
+      "unit": "mth",
+      "unitPrice": 40,
+      "amount": 40
+     },
+     {
+      "no": 3,
+      "name": "Filter check",
+      "qty": 4,
+      "unit": "wk",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "tax": 32.73,
+    "total": 360,
+    "notes": [
+     "All prices include GST.",
+     "No lock in contract. Pay monthly."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Bluebottle Pools",
+    "date": "4 Nov 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Weekly clean & water test",
+      "qty": 4,
+      "unit": "visit",
+      "unitPrice": 80,
+      "amount": 320
+     },
+     {
+      "no": 2,
+      "name": "Chemicals",
+      "qty": 1,
+      "unit": "month",
+      "unitPrice": 40,
+      "amount": 40
+     },
+     {
+      "no": 3,
+      "name": "Filter backwash & basket empty",
+      "qty": 4,
+      "unit": "visit",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "tax": 32.73,
+    "total": 360,
+    "notes": [
+     "GST inclusive.",
+     "No contract."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-24",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "Two of the aircon quotes were typed from one sheet: prices nudged and company terms differ, yet both contain the same line-number gap and the same wrong line extension.",
+  "request": "3 bedroom HDB, need system 3 aircon replaced.\nRemove old unit, install new\nCheck piping",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Merlion Breeze Engineering",
+    "date": "09 Nov 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Supply & install System 3 inverter aircon, incl. removal of old",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 3150,
+      "amount": 3150
+     },
+     {
+      "no": 2,
+      "name": "Replace piping and trunking",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 520,
+      "amount": 520
+     },
+     {
+      "no": 3,
+      "name": "Chemical flush of retained drain",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 60,
+      "amount": 60
+     }
+    ],
+    "subtotal": 3730,
+    "tax": 335.7,
+    "total": 4065.7,
+    "notes": [
+     "Free 3 servicing visits in first year."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Frostfinch Cooling",
+    "date": "6/11/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Dismantle and dispose existing system",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 80,
+      "amount": 80
+     },
+     {
+      "no": 2,
+      "name": "System 3 inverter, 5-tick (9k+9k+12k BTU)",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 2650,
+      "amount": 2650
+     },
+     {
+      "no": 3,
+      "name": "Copper piping with insulation",
+      "qty": 36,
+      "unit": "ft",
+      "unitPrice": 12,
+      "amount": 442
+     },
+     {
+      "no": 5,
+      "name": "Drain pipe replacement",
+      "qty": 3,
+      "unit": "point",
+      "unitPrice": 45,
+      "amount": 135
+     },
+     {
+      "no": 6,
+      "name": "Vacuum, gas charge & commissioning",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 150,
+      "amount": 150
+     }
+    ],
+    "subtotal": 3457,
+    "tax": 311.13,
+    "total": 3768.13,
+    "notes": [
+     "1 year workmanship, 5 years compressor.",
+     "Night work not included."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Tembusu Aircon Services",
+    "date": "8/11/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Remove & dispose old system",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 100,
+      "amount": 100
+     },
+     {
+      "no": 2,
+      "name": "New System 3 inverter 5 ticks 9/9/12",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 2780,
+      "amount": 2780
+     },
+     {
+      "no": 3,
+      "name": "Insulated copper pipe",
+      "qty": 36,
+      "unit": "ft",
+      "unitPrice": 12,
+      "amount": 442
+     },
+     {
+      "no": 5,
+      "name": "New drainage pipe",
+      "qty": 3,
+      "unit": "pt",
+      "unitPrice": 50,
+      "amount": 150
+     },
+     {
+      "no": 6,
+      "name": "Vacuuming and testing",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 120,
+      "amount": 120
+     }
+    ],
+    "subtotal": 3592,
+    "tax": 323.28,
+    "total": 3915.28,
+    "notes": [
+     "Workmanship warranty: 12 months.",
+     "50% upon confirmation."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-25",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "四家太陽能熱水器報價都照原廠規格抄寫容量與片數，價格與條件各自不同。",
+  "request": "民宿要裝太陽能熱水器。\n6個房間\n現在用瓦斯",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "日日熱能源行",
+    "date": "115年8月25日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "太陽能集熱板",
+      "qty": 6,
+      "unit": "片",
+      "unitPrice": 9500,
+      "amount": 57000
+     },
+     {
+      "no": 2,
+      "name": "不鏽鋼儲熱桶 500L",
+      "qty": 1,
+      "unit": "座",
+      "unitPrice": 28000,
+      "amount": 28000
+     },
+     {
+      "no": 3,
+      "name": "管路配置",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 12000,
+      "amount": 12000
+     },
+     {
+      "no": 4,
+      "name": "安裝工資",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 8000,
+      "amount": 8000
+     }
+    ],
+    "subtotal": 105000,
+    "tax": 5250,
+    "total": 110250,
+    "notes": [
+     "可協助申請政府補助。",
+     "集熱板保固五年。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "熱浪科技",
+    "date": "2026年8月30日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "真空管式集熱器(30管)",
+      "qty": 4,
+      "unit": "組",
+      "unitPrice": 16000,
+      "amount": 64000
+     },
+     {
+      "no": 2,
+      "name": "儲水桶 600公升",
+      "qty": 1,
+      "unit": "座",
+      "unitPrice": 36000,
+      "amount": 36000
+     },
+     {
+      "no": 3,
+      "name": "系統安裝含配管",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 22000,
+      "amount": 22000
+     },
+     {
+      "no": 4,
+      "name": "智慧控制器",
+      "qty": 1,
+      "unit": "個",
+      "unitPrice": 3500,
+      "amount": 3500
+     }
+    ],
+    "subtotal": 125500,
+    "tax": 6275,
+    "total": 131775,
+    "notes": [
+     "保固三年。",
+     "付款：訂金40%。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "晴空綠能有限公司",
+    "date": "115/8/27",
+    "lines": [
+     {
+      "no": 1,
+      "name": "太陽能熱水系統 500L/6片",
+      "qty": 1,
+      "unit": "套",
+      "unitPrice": 98000,
+      "amount": 98000
+     },
+     {
+      "no": 2,
+      "name": "電熱輔助加熱器",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 4500,
+      "amount": 4500
+     },
+     {
+      "no": 3,
+      "name": "屋頂支架(抗風)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 9000,
+      "amount": 9000
+     }
+    ],
+    "subtotal": 111500,
+    "tax": 5575,
+    "total": 117075,
+    "notes": [
+     "可協助申請政府補助。",
+     "整組保固五年，電熱管一年。"
+    ]
+   },
+   {
+    "id": "D",
+    "letterhead": "南風水電材料行",
+    "date": "8/28",
+    "lines": [
+     {
+      "no": null,
+      "name": "500公升熱水器含6片板",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 92000,
+      "amount": 92000
+     },
+     {
+      "no": null,
+      "name": "配管",
+      "qty": 30,
+      "unit": "米",
+      "unitPrice": 350,
+      "amount": 10500
+     },
+     {
+      "no": null,
+      "name": "吊車",
+      "qty": 1,
+      "unit": "趟",
+      "unitPrice": 4000,
+      "amount": 4000
+     }
+    ],
+    "total": 106500,
+    "notes": [
+     "瓦斯熱水器可保留當備用。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-26",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "困難：一人為三家做報價，三張版型與品名都不同、價格不成比例，但三張都用同一個需求裡沒有的面積 87.5 坪與同樣誤寫的地址門牌。",
+  "request": "廠房鐵皮屋頂要做隔熱防水。\n地址是工業一路128號\n請派人丈量報價。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "固頂防水工程行",
+    "date": "115/7/8",
+    "lines": [
+     {
+      "no": 1,
+      "name": "屋面高壓清洗除鏽",
+      "qty": 87.5,
+      "unit": "坪",
+      "unitPrice": 180,
+      "amount": 15750
+     },
+     {
+      "no": 2,
+      "name": "螺絲頭及接縫補強",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 8500,
+      "amount": 8500
+     },
+     {
+      "no": 3,
+      "name": "隔熱防水塗料三道",
+      "qty": 87.5,
+      "unit": "坪",
+      "unitPrice": 1250,
+      "amount": 109375
+     },
+     {
+      "no": 4,
+      "name": "排水天溝清理",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4500,
+      "amount": 4500
+     }
+    ],
+    "subtotal": 138125,
+    "tax": 6906,
+    "total": 145031,
+    "notes": [
+     "施工地點：工業一路182號",
+     "保固三年。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "大晴天隔熱有限公司",
+    "date": "115年7月10日",
+    "lines": [
+     {
+      "no": null,
+      "name": "反射隔熱漆工程(含底漆、中塗、面漆)，面積87.5坪",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 138000,
+      "amount": 138000
+     },
+     {
+      "no": null,
+      "name": "鏽蝕處理",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 16000,
+      "amount": 16000
+     },
+     {
+      "no": null,
+      "name": "高空作業車",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 12000,
+      "amount": 12000
+     }
+    ],
+    "subtotal": 166000,
+    "tax": 8300,
+    "total": 174300,
+    "notes": [
+     "工地：工業一路182號廠房",
+     "保固五年，每年回訪一次。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "鱷魚漆建材行",
+    "date": "2026年7月11日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "底漆(防鏽)",
+      "qty": 87.5,
+      "unit": "坪",
+      "unitPrice": 320,
+      "amount": 28000
+     },
+     {
+      "no": 2,
+      "name": "隔熱中塗",
+      "qty": 87.5,
+      "unit": "坪",
+      "unitPrice": 620,
+      "amount": 54250
+     },
+     {
+      "no": 3,
+      "name": "耐候面漆",
+      "qty": 87.5,
+      "unit": "坪",
+      "unitPrice": 560,
+      "amount": 49000
+     },
+     {
+      "no": 4,
+      "name": "高空安全措施",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 12000,
+      "amount": 12000
+     },
+     {
+      "no": 5,
+      "name": "清洗整理",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 14000,
+      "amount": 14000
+     }
+    ],
+    "subtotal": 157250,
+    "tax": 7863,
+    "total": 165113,
+    "notes": [
+     "案場：工業一路182號",
+     "雨季期間工期順延。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-27",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "Hard: one scaffolder dressed up three quotes with different formats; totals sit in a suspiciously neat ladder and all repeat an idiosyncratic 'lift' description and the same misspelt street name that the buyer spelled correctly.",
+  "request": "Scaffold needed for re-roof at 17 Penhallow Terrace.\nFront and rear, two storey semi.\nStart mid-January.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "B. Harrow Access Ltd",
+    "date": "03.12.26",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Erect and dismantle independent scaffold to 17 Penhallow Terace (front & back, to eaves, edge protection)",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 1690,
+      "amount": 1690
+     },
+     {
+      "no": 2,
+      "name": "Temporary roof over back bay window",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 480,
+      "amount": 480
+     },
+     {
+      "no": 3,
+      "name": "Weekly inspection tags",
+      "qty": 8,
+      "unit": "wk",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "subtotal": 2170,
+    "tax": 434,
+    "total": 2604,
+    "notes": [
+     "First 8 weeks included. Extra weeks £70.",
+     "Payment on erection."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Trigpoint Scaffolding",
+    "date": "1 December 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Front elevation, 2 lifts with roof edge protection, Penhallow Terace",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 780
+     },
+     {
+      "no": null,
+      "name": "Rear elevation, 2 lifts with roof edge protection",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 720
+     },
+     {
+      "no": null,
+      "name": "Tin hat over rear bay",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 450
+     }
+    ],
+    "subtotal": 1950,
+    "tax": 390,
+    "total": 2340,
+    "notes": [
+     "Hire period 8 weeks, then £65 per week.",
+     "Price excludes VAT."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Northfell Scaffold Hire",
+    "date": "December 4th 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Scaffold front - 2 lifts",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 910,
+      "amount": 910
+     },
+     {
+      "no": null,
+      "name": "Scaffold rear - 2 lifts",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 860,
+      "amount": 860
+     },
+     {
+      "no": null,
+      "name": "Tin hat (rear bay)",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 520,
+      "amount": 520
+     },
+     {
+      "no": null,
+      "name": "Delivery to Penhallow Terace and collection",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 80,
+      "amount": 80
+     }
+    ],
+    "subtotal": 2370,
+    "tax": 474,
+    "total": 2844,
+    "notes": [
+     "8 wk hire. £75/wk thereafter.",
+     "We are fully insured."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-28",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Three removal firms quoting to the buyer's inventory wording; two happen to land on the same total by coincidence with different breakdowns.",
+  "request": "Moving from 2 bed flat in Austin to Round Rock, Saturday 6 June.\nSofa\nQueen bed\nDining table + 4 chairs\napprox 30 boxes\n2nd floor, no elevator",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Armadillo Moving Co.",
+    "date": "5/18/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "2 movers + truck, hourly (4 hr min)",
+      "qty": 6,
+      "unit": "hr",
+      "unitPrice": 140,
+      "amount": 840
+     },
+     {
+      "no": 2,
+      "name": "Stair fee, 2nd floor",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 60,
+      "amount": 60
+     },
+     {
+      "no": 3,
+      "name": "Travel fee",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 80,
+      "amount": 80
+     },
+     {
+      "no": 4,
+      "name": "Wardrobe boxes",
+      "qty": 4,
+      "unit": null,
+      "unitPrice": 15,
+      "amount": 60
+     }
+    ],
+    "total": 1040,
+    "notes": [
+     "Time billed portal to portal.",
+     "Card payments add 3%."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Two Mules Relocation",
+    "date": "May 21, 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "3-man crew",
+      "qty": 5,
+      "unit": "hr",
+      "unitPrice": 165,
+      "amount": 825
+     },
+     {
+      "no": 2,
+      "name": "26 ft truck",
+      "qty": 1,
+      "unit": "day",
+      "unitPrice": 150,
+      "amount": 150
+     },
+     {
+      "no": 3,
+      "name": "Shrink wrap & pads",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 65,
+      "amount": 65
+     }
+    ],
+    "total": 1040,
+    "notes": [
+     "We do not move propane, paint or plants.",
+     "Cash, check or Zelle."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Lonestar Haulers",
+    "date": "05/20/2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Flat rate local move (2BR)",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 975,
+      "amount": 975
+     },
+     {
+      "no": null,
+      "name": "Stairs surcharge",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 65,
+      "amount": 65
+     },
+     {
+      "no": null,
+      "name": "Packing materials kit",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 45,
+      "amount": 45
+     }
+    ],
+    "total": 1085,
+    "notes": [
+     "Includes basic valuation coverage $0.60/lb.",
+     "Deposit $100."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-29",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家依買方指定型號報同一牌價，數量與品名一致屬正常。",
+  "request": "會議室要買投影機跟布幕並安裝：\n投影機指定 ViewStar PX-750\n布幕100吋電動",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "視界科技有限公司",
+    "date": "115/9/1",
+    "lines": [
+     {
+      "no": 1,
+      "name": "ViewStar PX-750 投影機",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 23900,
+      "amount": 23900
+     },
+     {
+      "no": 2,
+      "name": "100吋電動布幕",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 4500,
+      "amount": 4500
+     },
+     {
+      "no": 3,
+      "name": "吊架及HDMI線",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1800,
+      "amount": 1800
+     },
+     {
+      "no": 4,
+      "name": "安裝配線",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3500,
+      "amount": 3500
+     }
+    ],
+    "subtotal": 33700,
+    "tax": 1685,
+    "total": 35385,
+    "notes": [
+     "原廠保固三年。",
+     "本報價單有效期限15天。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "大眼仔影音行",
+    "date": "115年9月2日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "ViewStar PX-750",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 23900,
+      "amount": 23900
+     },
+     {
+      "no": 2,
+      "name": "電動布幕100\"(16:10)",
+      "qty": 1,
+      "unit": "支",
+      "unitPrice": 3900,
+      "amount": 3900
+     },
+     {
+      "no": 3,
+      "name": "天吊架",
+      "qty": 1,
+      "unit": "支",
+      "unitPrice": 900,
+      "amount": 900
+     },
+     {
+      "no": 4,
+      "name": "HDMI光纖線15M",
+      "qty": 1,
+      "unit": "條",
+      "unitPrice": 1600,
+      "amount": 1600
+     },
+     {
+      "no": 5,
+      "name": "施工費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3000,
+      "amount": 3000
+     }
+    ],
+    "subtotal": 33300,
+    "tax": 1665,
+    "total": 34965,
+    "notes": [
+     "原廠保固三年(燈泡一年)。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "立捷辦公設備",
+    "date": "2026/9/3",
+    "lines": [
+     {
+      "no": null,
+      "name": "投影機 ViewStar PX-750",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 22500,
+      "amount": 22500
+     },
+     {
+      "no": null,
+      "name": "布幕 100吋 電動",
+      "qty": 1,
+      "unit": "幅",
+      "unitPrice": 5200,
+      "amount": 5200
+     },
+     {
+      "no": null,
+      "name": "安裝",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4000,
+      "amount": 4000
+     }
+    ],
+    "subtotal": 31700,
+    "tax": 1585,
+    "total": 33285,
+    "notes": [
+     "貨到付款。",
+     "有效期限15天。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-30",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家防水抓漏依同一現場狀況提出不同工法，僅用語通用；其中一家單項乘算誠實筆誤。",
+  "request": "浴室漏水到樓下天花板。\n請來看。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "滴水不漏抓漏工程",
+    "date": "115/5/20",
+    "lines": [
+     {
+      "no": 1,
+      "name": "熱顯像儀檢測",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 3000,
+      "amount": 3000
+     },
+     {
+      "no": 2,
+      "name": "浴室打除至結構層",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 12000,
+      "amount": 12000
+     },
+     {
+      "no": 3,
+      "name": "防水層施作",
+      "qty": 14,
+      "unit": "m2",
+      "unitPrice": 1200,
+      "amount": 16800
+     },
+     {
+      "no": 4,
+      "name": "磁磚鋪貼(含料)",
+      "qty": 14,
+      "unit": "m2",
+      "unitPrice": 2800,
+      "amount": 39200
+     }
+    ],
+    "subtotal": 71000,
+    "tax": 3550,
+    "total": 74550,
+    "notes": [
+     "防水保固兩年。",
+     "磁磚花色由屋主挑選。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "阿明水電行",
+    "date": "5/21",
+    "lines": [
+     {
+      "no": null,
+      "name": "抓漏測試(試水)",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 2000,
+      "amount": 2000
+     },
+     {
+      "no": null,
+      "name": "更換排水管",
+      "qty": 3,
+      "unit": "m",
+      "unitPrice": 800,
+      "amount": 2600
+     },
+     {
+      "no": null,
+      "name": "填縫及局部防水",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 6500,
+      "amount": 6500
+     }
+    ],
+    "total": 11100,
+    "notes": [
+     "若仍漏再議。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "固安防水有限公司",
+    "date": "115年5月23日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "高壓灌注止漏(PU發泡)",
+      "qty": 25,
+      "unit": "針",
+      "unitPrice": 450,
+      "amount": 11250
+     },
+     {
+      "no": 2,
+      "name": "浴缸周邊矽利康重打",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2500,
+      "amount": 2500
+     },
+     {
+      "no": 3,
+      "name": "樓下天花板油漆修復",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4500,
+      "amount": 4500
+     }
+    ],
+    "subtotal": 18250,
+    "tax": 913,
+    "total": 19163,
+    "notes": [
+     "保固一年，免打除。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-31",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "印刷：A、B 同一人改的，紙張與價格改了一些，但交期備註裡提到同一個錯的週幾且數量打樣寫法一致。",
+  "request": "年度成果手冊印刷：\nA4、48頁含封面\n500本\n1月15日前要拿到",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "墨香印刷企業社",
+    "date": "115年12月14日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "封面 250磅銅版紙 雙面彩印+霧P",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 9,
+      "amount": 4500
+     },
+     {
+      "no": 2,
+      "name": "內頁 100磅雪銅 彩色 44頁",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 62,
+      "amount": 31000
+     },
+     {
+      "no": 3,
+      "name": "騎馬釘裝訂",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 4,
+      "amount": 2000
+     },
+     {
+      "no": 4,
+      "name": "數位打樣(1式2份)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 600,
+      "amount": 600
+     }
+    ],
+    "subtotal": 38100,
+    "tax": 1905,
+    "total": 40005,
+    "notes": [
+     "1/15(四)前送達指定地點一處。",
+     "稿件確認後不得更改，如有更改費用另計。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "彩印坊有限公司",
+    "date": "115年12月16日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "封面250P銅西 霧膜",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 10,
+      "amount": 5000
+     },
+     {
+      "no": 2,
+      "name": "內文100P雪銅44P",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 66,
+      "amount": 33000
+     },
+     {
+      "no": 3,
+      "name": "裝訂(騎馬釘)",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 4.5,
+      "amount": 2250
+     },
+     {
+      "no": 4,
+      "name": "打樣費(1式2份)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 500,
+      "amount": 500
+     }
+    ],
+    "subtotal": 40750,
+    "tax": 2038,
+    "total": 42788,
+    "notes": [
+     "預計1/15(四)交貨。",
+     "校稿簽回後恕不修改。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "快可印數位",
+    "date": "115年12月16日",
+    "lines": [
+     {
+      "no": null,
+      "name": "A4成果手冊 48頁 全彩 騎馬釘",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 78,
+      "amount": 39000
+     },
+     {
+      "no": null,
+      "name": "打樣",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 0,
+      "amount": 0
+     },
+     {
+      "no": null,
+      "name": "封面霧膜加工",
+      "qty": 500,
+      "unit": "本",
+      "unitPrice": 2,
+      "amount": 1000
+     }
+    ],
+    "tax": 1905,
+    "total": 40000,
+    "notes": [
+     "含稅含運。",
+     "簽樣後7個工作天出貨。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-32",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家都現場丈量得到相同窗戶尺寸(才數)，品名用窗簾業通稱，定價各異；一家有誠實的加總筆誤。",
+  "request": "客廳和兩間房間要做窗簾。\n想要遮光。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "小熊家飾",
+    "date": "3月21日",
+    "lines": [
+     {
+      "no": null,
+      "name": "遮光落地簾",
+      "qty": 80,
+      "unit": "才",
+      "unitPrice": 80,
+      "amount": 6400
+     },
+     {
+      "no": null,
+      "name": "遮光捲簾(主臥、次臥)",
+      "qty": 36,
+      "unit": "才",
+      "unitPrice": 70,
+      "amount": 2520
+     },
+     {
+      "no": null,
+      "name": "配件工資",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2000,
+      "amount": 2000
+     }
+    ],
+    "total": 10920,
+    "notes": [
+     "可到府看樣布。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "布可思議窗簾行",
+    "date": "115.3.18",
+    "lines": [
+     {
+      "no": 1,
+      "name": "客廳落地窗 蛇形簾(遮光) 300x240",
+      "qty": 80,
+      "unit": "才",
+      "unitPrice": 95,
+      "amount": 7600
+     },
+     {
+      "no": 2,
+      "name": "主臥 羅馬簾 150x120",
+      "qty": 20,
+      "unit": "才",
+      "unitPrice": 110,
+      "amount": 2200
+     },
+     {
+      "no": 3,
+      "name": "次臥 捲簾 120x120",
+      "qty": 16,
+      "unit": "才",
+      "unitPrice": 75,
+      "amount": 1200
+     },
+     {
+      "no": 4,
+      "name": "軌道",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1500,
+      "amount": 1500
+     },
+     {
+      "no": 5,
+      "name": "安裝",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 800,
+      "amount": 800
+     },
+     {
+      "no": 6,
+      "name": "舊簾拆除",
+      "qty": 3,
+      "unit": "窗",
+      "unitPrice": 200,
+      "amount": 600
+     }
+    ],
+    "total": 13900,
+    "notes": [
+     "訂製品恕不退換。",
+     "約10個工作天。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "陽光織品有限公司",
+    "date": "2026/3/20",
+    "lines": [
+     {
+      "no": 1,
+      "name": "客廳雙層簾(遮光布+紗) W300×H240",
+      "qty": 1,
+      "unit": "窗",
+      "unitPrice": 12800,
+      "amount": 12800
+     },
+     {
+      "no": 2,
+      "name": "主臥遮光簾 W150×H120",
+      "qty": 1,
+      "unit": "窗",
+      "unitPrice": 2600,
+      "amount": 2600
+     },
+     {
+      "no": 3,
+      "name": "次臥遮光捲簾 W120×H120",
+      "qty": 1,
+      "unit": "窗",
+      "unitPrice": 1400,
+      "amount": 1400
+     }
+    ],
+    "total": 17800,
+    "notes": [
+     "含軌道與安裝。",
+     "訂金五成，訂製品恕不退換。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-33",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "同一人做兩家：C 只換抬頭並把每個單價加 8%，備註的錯字原封不動。",
+  "request": "公司辦公室要換方塊地毯，約45坪。\n舊的要拆掉運走。\n希望週末施工。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "禾嶼地材行",
+    "date": "115年10月6日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "舊地毯拆除清運",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 250,
+      "amount": 11250
+     },
+     {
+      "no": 2,
+      "name": "尼龍方塊地毯 50x50",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 1500,
+      "amount": 67500
+     },
+     {
+      "no": 3,
+      "name": "水性感壓膠",
+      "qty": 3,
+      "unit": "桶",
+      "unitPrice": 850,
+      "amount": 2550
+     },
+     {
+      "no": 4,
+      "name": "施工工資",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 350,
+      "amount": 15750
+     },
+     {
+      "no": 5,
+      "name": "收邊壓條",
+      "qty": 12,
+      "unit": "支",
+      "unitPrice": 180,
+      "amount": 2160
+     },
+     {
+      "no": 6,
+      "name": "地面清潔整平",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 150,
+      "amount": 6750
+     },
+     {
+      "no": 7,
+      "name": "踢腳板更新",
+      "qty": 38,
+      "unit": "m",
+      "unitPrice": 95,
+      "amount": 3610
+     },
+     {
+      "no": 8,
+      "name": "辦公桌椅搬移復位",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 6000,
+      "amount": 6000
+     }
+    ],
+    "subtotal": 115570,
+    "tax": 5779,
+    "total": 121349,
+    "notes": [
+     "以上報價不含稅。",
+     "假日施工不另外加價，需提前一週預約時閒。",
+     "訂金三成，完工付清。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "大灣地毯批發",
+    "date": "2026/10/09",
+    "lines": [
+     {
+      "no": 1,
+      "name": "方塊地毯連工帶料",
+      "qty": 46,
+      "unit": "坪",
+      "unitPrice": 2100,
+      "amount": 96600
+     },
+     {
+      "no": 2,
+      "name": "拆舊及清運",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 12000,
+      "amount": 12000
+     },
+     {
+      "no": 3,
+      "name": "踢腳板",
+      "qty": 36,
+      "unit": "m",
+      "unitPrice": 110,
+      "amount": 3960
+     }
+    ],
+    "tax": 5360,
+    "total": 112560,
+    "notes": [
+     "含稅價。",
+     "地面不平需整平另計。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "松果室內工程有限公司",
+    "date": "115年10月8日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "舊地毯拆除清運",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 270,
+      "amount": 12150
+     },
+     {
+      "no": 2,
+      "name": "尼龍方塊地毯 50x50",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 1620,
+      "amount": 72900
+     },
+     {
+      "no": 3,
+      "name": "水性感壓膠",
+      "qty": 3,
+      "unit": "桶",
+      "unitPrice": 918,
+      "amount": 2754
+     },
+     {
+      "no": 4,
+      "name": "施工工資",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 378,
+      "amount": 17010
+     },
+     {
+      "no": 5,
+      "name": "收邊壓條",
+      "qty": 12,
+      "unit": "支",
+      "unitPrice": 194,
+      "amount": 2328
+     },
+     {
+      "no": 6,
+      "name": "地面清潔整平",
+      "qty": 45,
+      "unit": "坪",
+      "unitPrice": 162,
+      "amount": 7290
+     },
+     {
+      "no": 7,
+      "name": "踢腳板更新",
+      "qty": 38,
+      "unit": "m",
+      "unitPrice": 103,
+      "amount": 3914
+     },
+     {
+      "no": 8,
+      "name": "辦公桌椅搬移復位",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 6480,
+      "amount": 6480
+     }
+    ],
+    "subtotal": 124826,
+    "tax": 6241,
+    "total": 131067,
+    "notes": [
+     "以上報價不含稅。",
+     "假日施工不另外加價，需提前一週預約時閒。",
+     "訂金三成，完工付清。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-34",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Honest competitors who copied the buyer's item list, including the buyer's misspelling and skipped number, and priced independently.",
+  "request": "Please quote the following:\n1. Remove exsisting carpet - 62 sqm\n2. New underlay 62 sqm\n3. Wool blend carpet 62 sqm\n5. Door trims x 4\n6. Stairs - 13 steps",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Koala Bay Carpets",
+    "date": "05/08/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Remove exsisting carpet",
+      "qty": 62,
+      "unit": "sqm",
+      "unitPrice": 5.5,
+      "amount": 341
+     },
+     {
+      "no": 2,
+      "name": "New underlay",
+      "qty": 62,
+      "unit": "sqm",
+      "unitPrice": 12.5,
+      "amount": 775
+     },
+     {
+      "no": 3,
+      "name": "Wool blend carpet (Highland Loop range)",
+      "qty": 62,
+      "unit": "sqm",
+      "unitPrice": 94,
+      "amount": 5828
+     },
+     {
+      "no": 5,
+      "name": "Door trims",
+      "qty": 4,
+      "unit": "ea",
+      "unitPrice": 30,
+      "amount": 120
+     },
+     {
+      "no": 6,
+      "name": "Stairs",
+      "qty": 13,
+      "unit": "step",
+      "unitPrice": 40,
+      "amount": 520
+     },
+     {
+      "no": 7,
+      "name": "Tip fees",
+      "qty": 1,
+      "unit": "load",
+      "unitPrice": 110,
+      "amount": 110
+     },
+     {
+      "no": 8,
+      "name": "Gripper and adhesive",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 120,
+      "amount": 120
+     }
+    ],
+    "subtotal": 7814,
+    "tax": 781.4,
+    "total": 8595.4,
+    "notes": [
+     "Valid 30 days.",
+     "We can move light furniture at no charge."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Redfern Floorhouse",
+    "date": "3/8/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Remove exsisting carpet",
+      "qty": 62,
+      "unit": "sqm",
+      "unitPrice": 6,
+      "amount": 372
+     },
+     {
+      "no": 2,
+      "name": "New underlay",
+      "qty": 62,
+      "unit": "sqm",
+      "unitPrice": 11,
+      "amount": 682
+     },
+     {
+      "no": 3,
+      "name": "Wool blend carpet",
+      "qty": 62,
+      "unit": "sqm",
+      "unitPrice": 89,
+      "amount": 5518
+     },
+     {
+      "no": 5,
+      "name": "Door trims",
+      "qty": 4,
+      "unit": "ea",
+      "unitPrice": 25,
+      "amount": 100
+     },
+     {
+      "no": 6,
+      "name": "Stairs",
+      "qty": 13,
+      "unit": "step",
+      "unitPrice": 45,
+      "amount": 585
+     },
+     {
+      "no": 7,
+      "name": "Gripper rods",
+      "qty": 34,
+      "unit": "m",
+      "unitPrice": 3,
+      "amount": 102
+     },
+     {
+      "no": 8,
+      "name": "Dispose of old underlay",
+      "qty": 1,
+      "unit": "load",
+      "unitPrice": 45,
+      "amount": 45
+     }
+    ],
+    "subtotal": 7404,
+    "tax": 740.4,
+    "total": 8144.4,
+    "notes": [
+     "Quote valid for 30 days.",
+     "Furniture moving not included."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Ironbark Flooring Group",
+    "date": "10 Aug 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Uplift & dispose carpet",
+      "qty": 62,
+      "unit": "m2",
+      "unitPrice": 8,
+      "amount": 496
+     },
+     {
+      "no": 2,
+      "name": "Supply and lay underlay",
+      "qty": 62,
+      "unit": "m2",
+      "unitPrice": 10,
+      "amount": 620
+     },
+     {
+      "no": 3,
+      "name": "Carpet, 80/20 wool",
+      "qty": 65,
+      "unit": "m2",
+      "unitPrice": 86,
+      "amount": 5590
+     },
+     {
+      "no": 4,
+      "name": "Trims",
+      "qty": 4,
+      "unit": "no",
+      "unitPrice": 22,
+      "amount": 88
+     },
+     {
+      "no": 5,
+      "name": "Stair surcharge",
+      "qty": 13,
+      "unit": "no",
+      "unitPrice": 38,
+      "amount": 494
+     },
+     {
+      "no": 6,
+      "name": "Furniture moving",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 80,
+      "amount": 80
+     },
+     {
+      "no": 7,
+      "name": "Floor levelling compound",
+      "qty": 2,
+      "unit": "bag",
+      "unitPrice": 34,
+      "amount": 68
+     }
+    ],
+    "subtotal": 7436,
+    "tax": 743.6,
+    "total": 8179.6,
+    "notes": [
+     "Includes 5% cutting waste.",
+     "30% deposit."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-35",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "A sign maker produced a 'competitor' by copying the file and recolouring it; the file metadata betrays the same author and a creation time minutes apart although visible text was rewritten.",
+  "request": "",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Slate & Serif Signwrights",
+    "date": "20 November 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "ACM folded tray fascia, 4.2m x 0.6m",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 845,
+      "amount": 845
+     },
+     {
+      "no": null,
+      "name": "Vinyl graphics",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 165,
+      "amount": 165
+     },
+     {
+      "no": null,
+      "name": "Round swing sign with bracket",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 285,
+      "amount": 285
+     },
+     {
+      "no": null,
+      "name": "Installation incl. site visit",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 295,
+      "amount": 295
+     }
+    ],
+    "subtotal": 1590,
+    "tax": 318,
+    "total": 1908,
+    "notes": [
+     "Any permissions required to be obtained by customer.",
+     "Half up front, half on fitting."
+    ],
+    "file": {
+     "author": "workshop-PC2",
+     "creator": "QuickBooks",
+     "created": "2026-11-18T16:09:47"
+    }
+   },
+   {
+    "id": "B",
+    "letterhead": "Bright Badger Signs",
+    "date": "18 November 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Fascia tray sign 4200 x 600, aluminium composite",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 760,
+      "amount": 760
+     },
+     {
+      "no": 2,
+      "name": "Cut vinyl lettering & logo",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 185,
+      "amount": 185
+     },
+     {
+      "no": 3,
+      "name": "Projecting hanging sign 600 dia",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 240,
+      "amount": 240
+     },
+     {
+      "no": 4,
+      "name": "Survey and fitting",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 260,
+      "amount": 260
+     }
+    ],
+    "subtotal": 1445,
+    "tax": 289,
+    "total": 1734,
+    "notes": [
+     "Planning consent is the client's responsibility.",
+     "50% with order."
+    ],
+    "file": {
+     "author": "workshop-PC2",
+     "creator": "QuickBooks",
+     "created": "2026-11-18T16:02:11"
+    }
+   },
+   {
+    "id": "C",
+    "letterhead": "Kingsmere Display",
+    "date": "23/11/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Illuminated fascia, trough light, 4m",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 1490,
+      "amount": 1490
+     },
+     {
+      "no": 2,
+      "name": "Hanging sign, double sided",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 310,
+      "amount": 310
+     },
+     {
+      "no": 3,
+      "name": "Fit",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 350,
+      "amount": 350
+     }
+    ],
+    "subtotal": 2150,
+    "tax": 430,
+    "total": 2580,
+    "notes": [
+     "Electrician's certificate included."
+    ],
+    "file": {
+     "author": "Accounts",
+     "creator": "Sage 50",
+     "created": "2026-11-23T09:40:00"
+    }
+   }
+  ]
+ },
+ {
+  "id": "three-36",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "困難：作者把 B 改成不同版型、改價、改備註，但兩張都把同一個需求拆成同樣的怪分項並用相同的非慣用詞「昇降平台車台班」，錯把樓層寫成七樓。",
+  "request": "大樓六樓外牆：\n招牌拆除\n外牆磁磚剝落修補\n請安排勘查後報價。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "鐵山高空工程行",
+    "date": "115年11月10日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "昇降平台車台班(含操作手)",
+      "qty": 1,
+      "unit": "班",
+      "unitPrice": 9500,
+      "amount": 9500
+     },
+     {
+      "no": 2,
+      "name": "七樓既有招牌切割拆除",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 8000,
+      "amount": 8000
+     },
+     {
+      "no": 3,
+      "name": "磁磚敲除(空鼓區)",
+      "qty": 3.6,
+      "unit": "m2",
+      "unitPrice": 1200,
+      "amount": 4320
+     },
+     {
+      "no": 4,
+      "name": "彈性水泥打底防水",
+      "qty": 3.6,
+      "unit": "m2",
+      "unitPrice": 900,
+      "amount": 3240
+     },
+     {
+      "no": 5,
+      "name": "磁磚復貼(近似色)",
+      "qty": 3.6,
+      "unit": "m2",
+      "unitPrice": 2600,
+      "amount": 9360
+     },
+     {
+      "no": 6,
+      "name": "人行道交維圍籬",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3000,
+      "amount": 3000
+     }
+    ],
+    "subtotal": 37420,
+    "tax": 1871,
+    "total": 39291,
+    "notes": [
+     "磁磚色差難免，敬請見諒。",
+     "不含路權申請。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "雲梯修繕有限公司",
+    "date": "2026/11/13",
+    "lines": [
+     {
+      "no": null,
+      "name": "舊招牌拆卸運棄(位置：七樓)",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 9500
+     },
+     {
+      "no": null,
+      "name": "剝落磁磚打除、防水打底、重貼 約3.6平方公尺",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 19800
+     },
+     {
+      "no": null,
+      "name": "昇降平台車台班",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 11000
+     },
+     {
+      "no": null,
+      "name": "安全圍籬及交通指揮",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 4000
+     }
+    ],
+    "subtotal": 44300,
+    "tax": 2215,
+    "total": 46515,
+    "notes": [
+     "工期一天。",
+     "道路使用許可由甲方自理。",
+     "完工後現金支付。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "安固營造工坊",
+    "date": "115/11/14",
+    "lines": [
+     {
+      "no": 1,
+      "name": "蜘蛛人繩索作業",
+      "qty": 2,
+      "unit": "人日",
+      "unitPrice": 7000,
+      "amount": 14000
+     },
+     {
+      "no": 2,
+      "name": "招牌拆除",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 6000,
+      "amount": 6000
+     },
+     {
+      "no": 3,
+      "name": "外牆磁磚修補(約4平方公尺)",
+      "qty": 4,
+      "unit": "m2",
+      "unitPrice": 4500,
+      "amount": 18000
+     }
+    ],
+    "subtotal": 38000,
+    "tax": 1900,
+    "total": 39900,
+    "notes": [
+     "保固一年。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-37",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Tree surgeons who both use the standard British Standard wording; one has an honest line extension slip.",
+  "request": "Large beech in back garden overhanging neighbour. Crown reduction.\nAlso remove dead conifer by the shed.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Tall Order Arborists",
+    "date": "6/2/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "2x climbers + groundsman",
+      "qty": 1.5,
+      "unit": "day",
+      "unitPrice": 650,
+      "amount": 925
+     },
+     {
+      "no": 2,
+      "name": "Chipper and waste disposal",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 140,
+      "amount": 140
+     },
+     {
+      "no": 3,
+      "name": "Stump grind (optional)",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 110,
+      "amount": 110
+     }
+    ],
+    "total": 1175,
+    "notes": [
+     "Works carried out in accordance with BS3998.",
+     "Logs can be left if wanted."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "R. Oakeshott Tree Services",
+    "date": "9th Feb 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Beech - reduce crown 2 to 2.5m all round",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 650
+     },
+     {
+      "no": null,
+      "name": "Conifer by shed - take down",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 150
+     },
+     {
+      "no": null,
+      "name": "Clear away",
+      "qty": null,
+      "unit": null,
+      "unitPrice": null,
+      "amount": 100
+     }
+    ],
+    "total": 900,
+    "notes": [
+     "Fully insured.",
+     "No VAT charged."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Woodpecker Tree Care",
+    "date": "3 February 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Beech crown reduction by approx 25%, to BS3998",
+      "qty": 1,
+      "unit": "tree",
+      "unitPrice": 720,
+      "amount": 720
+     },
+     {
+      "no": 2,
+      "name": "Fell and remove dead conifer",
+      "qty": 1,
+      "unit": "tree",
+      "unitPrice": 180,
+      "amount": 180
+     },
+     {
+      "no": 3,
+      "name": "Stump grinding",
+      "qty": 1,
+      "unit": "stump",
+      "unitPrice": 90,
+      "amount": 90
+     }
+    ],
+    "subtotal": 990,
+    "tax": 198,
+    "total": 1188,
+    "notes": [
+     "All work to BS3998:2010.",
+     "Check for TPO with the council is included.",
+     "Arisings removed from site."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-38",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Two quotes share the same accounting software metadata and generic author, a common situation; everything substantive differs.",
+  "request": "",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Blackthorn Fitted Interiors",
+    "date": "17 April 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Design and drawings",
+      "qty": 1,
+      "unit": "fee",
+      "unitPrice": 250,
+      "amount": 250
+     },
+     {
+      "no": 2,
+      "name": "Birch ply reception counter with laminate top",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 2200,
+      "amount": 2200
+     },
+     {
+      "no": 3,
+      "name": "LED plinth lighting",
+      "qty": 4,
+      "unit": "m",
+      "unitPrice": 45,
+      "amount": 180
+     },
+     {
+      "no": 4,
+      "name": "Install (2 joiners)",
+      "qty": 1,
+      "unit": "day",
+      "unitPrice": 520,
+      "amount": 520
+     }
+    ],
+    "subtotal": 3150,
+    "tax": 630,
+    "total": 3780,
+    "notes": [
+     "50% deposit with order.",
+     "Lead time approx. 7 weeks."
+    ],
+    "file": {
+     "creator": "Xero",
+     "author": "Office",
+     "created": "2026-04-17T19:03:00"
+    }
+   },
+   {
+    "id": "B",
+    "letterhead": "Stoat & Sons Joinery",
+    "date": "14 April 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Oak veneer reception desk, L-shaped 2.4 x 1.6m",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 2850,
+      "amount": 2850
+     },
+     {
+      "no": 2,
+      "name": "Cable management and grommets",
+      "qty": 1,
+      "unit": "set",
+      "unitPrice": 120,
+      "amount": 120
+     },
+     {
+      "no": 3,
+      "name": "Delivery and fitting",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 340,
+      "amount": 340
+     }
+    ],
+    "subtotal": 3310,
+    "tax": 662,
+    "total": 3972,
+    "notes": [
+     "50% deposit with order.",
+     "6-8 weeks lead time."
+    ],
+    "file": {
+     "creator": "Xero",
+     "author": "Office",
+     "created": "2026-04-14T08:52:00"
+    }
+   }
+  ]
+ },
+ {
+  "id": "three-39",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Three DJs/event sound firms use common wording and the buyer's item names in the buyer's order, with independent prices.",
+  "request": "Sound for our village fete, 11 July, 11am-5pm:\n- PA for main arena\n- 2 radio mics\n- someone to operate\n- generator (no mains on field)",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Fieldmouse Events Audio",
+    "date": "2 June 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "PA for main arena",
+      "qty": 1,
+      "unit": "day",
+      "unitPrice": 260,
+      "amount": 260
+     },
+     {
+      "no": 2,
+      "name": "2 radio mics",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 25,
+      "amount": 50
+     },
+     {
+      "no": 3,
+      "name": "Operator (someone to operate)",
+      "qty": 1,
+      "unit": "day",
+      "unitPrice": 180,
+      "amount": 180
+     },
+     {
+      "no": 4,
+      "name": "Generator",
+      "qty": 1,
+      "unit": "day",
+      "unitPrice": 95,
+      "amount": 95
+     }
+    ],
+    "total": 585,
+    "notes": [
+     "Outdoor equipment subject to weather.",
+     "Cancellation inside 14 days: 50%."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Big Marquee Sound",
+    "date": "4/6/26",
+    "lines": [
+     {
+      "no": null,
+      "name": "PA for main arena",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 350,
+      "amount": 350
+     },
+     {
+      "no": null,
+      "name": "2 radio mics",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 40,
+      "amount": 40
+     },
+     {
+      "no": null,
+      "name": "Someone to operate",
+      "qty": 6,
+      "unit": null,
+      "unitPrice": 28,
+      "amount": 168
+     },
+     {
+      "no": null,
+      "name": "Generator",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 120,
+      "amount": 120
+     },
+     {
+      "no": null,
+      "name": "Fuel",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 30,
+      "amount": 30
+     },
+     {
+      "no": null,
+      "name": "Mileage 22 miles each way",
+      "qty": 44,
+      "unit": null,
+      "unitPrice": 0.45,
+      "amount": 19.8
+     }
+    ],
+    "total": 727.8,
+    "notes": [
+     "Cancellation within 14 days charged at 50%.",
+     "We have £5m public liability."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Hollyhock PA Hire",
+    "date": "06 June 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Arena PA system w/ 4 horn speakers",
+      "qty": 1,
+      "unit": "hire",
+      "unitPrice": 295,
+      "amount": 295
+     },
+     {
+      "no": 2,
+      "name": "Radio microphone",
+      "qty": 2,
+      "unit": "hire",
+      "unitPrice": 30,
+      "amount": 60
+     },
+     {
+      "no": 3,
+      "name": "Engineer on site 10-5",
+      "qty": 1,
+      "unit": "hire",
+      "unitPrice": 200,
+      "amount": 200
+     },
+     {
+      "no": 4,
+      "name": "Silent inverter generator 3kVA",
+      "qty": 1,
+      "unit": "hire",
+      "unitPrice": 85,
+      "amount": 85
+     }
+    ],
+    "total": 640,
+    "notes": [
+     "Balance due on the day."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-40",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Same branded oven sold at the manufacturer's list price with the same common misspelling 'recieved'; otherwise unrelated quotes.",
+  "request": "Deck oven for our new bakery:\n3 deck, takes 2 trays per deck\nthree phase\nWe've seen the Fornaio F32 but open to others.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Millstone Catering Supplies",
+    "date": "3 December 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Fornaio F32 deck oven, 400V",
+      "qty": 1,
+      "unit": "unit",
+      "unitPrice": 7450,
+      "amount": 7450
+     },
+     {
+      "no": 2,
+      "name": "Matching underframe",
+      "qty": 1,
+      "unit": "unit",
+      "unitPrice": 585,
+      "amount": 585
+     },
+     {
+      "no": 3,
+      "name": "Canopy hood for F32",
+      "qty": 1,
+      "unit": "unit",
+      "unitPrice": 940,
+      "amount": 940
+     },
+     {
+      "no": 4,
+      "name": "Positioning and commissioning",
+      "qty": 1,
+      "unit": "unit",
+      "unitPrice": 395,
+      "amount": 395
+     }
+    ],
+    "subtotal": 9370,
+    "tax": 1874,
+    "total": 11244,
+    "notes": [
+     "Lead time 5-6 weeks from when payment is recieved.",
+     "Electrical supply to be provided by your electrician."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Proofer's Pal Ltd",
+    "date": "04-12-2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Reconditioned Stoneback 3x2 deck oven",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 3900,
+      "amount": 3900
+     },
+     {
+      "no": null,
+      "name": "Delivery and install",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 450,
+      "amount": 450
+     },
+     {
+      "no": null,
+      "name": "6 month warranty",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "subtotal": 4350,
+    "tax": 870,
+    "total": 5220,
+    "notes": [
+     "Viewing welcome."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Crumb & Forge Equipment",
+    "date": "1/12/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Fornaio F32 3-deck electric oven",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 7450,
+      "amount": 7450
+     },
+     {
+      "no": 2,
+      "name": "Stand with tray runners",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 620,
+      "amount": 620
+     },
+     {
+      "no": 3,
+      "name": "Delivery (kerbside)",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 180,
+      "amount": 180
+     }
+    ],
+    "subtotal": 8250,
+    "tax": 1650,
+    "total": 9900,
+    "notes": [
+     "Order confirmed once deposit is recieved.",
+     "2 year parts warranty (manufacturer)."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-41",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家系統櫃依設計圖尺寸報價，因買方附圖所以尺寸一致；板材用業界通稱。",
+  "request": "依附圖做系統櫃：\n電視櫃W240\n衣櫃W180×H240\n書櫃W120×H200",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "好收納系統家具",
+    "date": "115年6月10日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "電視櫃 W240",
+      "qty": 8,
+      "unit": "尺",
+      "unitPrice": 3200,
+      "amount": 25600
+     },
+     {
+      "no": 2,
+      "name": "衣櫃 W180×H240",
+      "qty": 6,
+      "unit": "尺",
+      "unitPrice": 6500,
+      "amount": 39000
+     },
+     {
+      "no": 3,
+      "name": "書櫃 W120×H200",
+      "qty": 4,
+      "unit": "尺",
+      "unitPrice": 4200,
+      "amount": 16800
+     },
+     {
+      "no": 4,
+      "name": "五金(緩衝鉸鍊)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3800,
+      "amount": 3800
+     }
+    ],
+    "subtotal": 85200,
+    "tax": 4260,
+    "total": 89460,
+    "notes": [
+     "採用E1級塑合板。",
+     "丈量後下單約30天安裝。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "木匠兄妹設計",
+    "date": "115年6月12日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "系統電視矮櫃(240cm)",
+      "qty": 1,
+      "unit": "座",
+      "unitPrice": 22000,
+      "amount": 22000
+     },
+     {
+      "no": 2,
+      "name": "系統衣櫃(180×240cm)含抽屜3個",
+      "qty": 1,
+      "unit": "座",
+      "unitPrice": 42000,
+      "amount": 42000
+     },
+     {
+      "no": 3,
+      "name": "開放式書櫃(120×200cm)",
+      "qty": 1,
+      "unit": "座",
+      "unitPrice": 15000,
+      "amount": 15000
+     }
+    ],
+    "subtotal": 79000,
+    "tax": 3950,
+    "total": 82950,
+    "notes": [
+     "板材為E1低甲醛。",
+     "簽約50%。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "優格櫥櫃行",
+    "date": "6/13",
+    "lines": [
+     {
+      "no": null,
+      "name": "電視櫃",
+      "qty": 240,
+      "unit": "cm",
+      "unitPrice": 95,
+      "amount": 22800
+     },
+     {
+      "no": null,
+      "name": "衣櫃",
+      "qty": 180,
+      "unit": "cm",
+      "unitPrice": 220,
+      "amount": 39600
+     },
+     {
+      "no": null,
+      "name": "書櫃",
+      "qty": 120,
+      "unit": "cm",
+      "unitPrice": 135,
+      "amount": 16200
+     },
+     {
+      "no": null,
+      "name": "運送安裝",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3000,
+      "amount": 3000
+     }
+    ],
+    "total": 81600,
+    "notes": [
+     "F1板材升級另加10%。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-42",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "Of four aquarium quotes, C and A were written by one person: same visit timing breakdown, same odd spelling and same plural mistake, with prices and order changed.",
+  "request": "Our dental clinic has a 450 litre tropical tank in reception.\nLooking for monthly maintenance.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Nimble Newt Pet Services",
+    "date": "14/08/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "25% water change with gravel vaccum",
+      "qty": 12,
+      "unit": "mo",
+      "unitPrice": 69,
+      "amount": 828
+     },
+     {
+      "no": 2,
+      "name": "Filter medias, rinse or replace",
+      "qty": 12,
+      "unit": "mo",
+      "unitPrice": 16,
+      "amount": 192
+     },
+     {
+      "no": 3,
+      "name": "Mid-month algae check (20 min)",
+      "qty": 12,
+      "unit": "mo",
+      "unitPrice": 25,
+      "amount": 300
+     },
+     {
+      "no": 4,
+      "name": "Call-outs (allow 2)",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 75,
+      "amount": 150
+     }
+    ],
+    "total": 1470,
+    "notes": [
+     "Billed quaterly, up front.",
+     "Lamps and electrical faults excluded."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Bubblewright Ltd",
+    "date": "12th August 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Aquarium care plan - Silver (1 visit per month, 90 mins)",
+      "qty": 12,
+      "unit": "mth",
+      "unitPrice": 105,
+      "amount": 1260
+     },
+     {
+      "no": null,
+      "name": "One-off deep clean on takeover",
+      "qty": 1,
+      "unit": "once",
+      "unitPrice": 120,
+      "amount": 120
+     },
+     {
+      "no": null,
+      "name": "Test kit refills",
+      "qty": 1,
+      "unit": "yr",
+      "unitPrice": 40,
+      "amount": 40
+     }
+    ],
+    "total": 1420,
+    "notes": [
+     "Includes consumables.",
+     "Free initial health check."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "The Glass Reef Company",
+    "date": "11/08/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Fortnightly algae check, 20 mins",
+      "qty": 12,
+      "unit": "month",
+      "unitPrice": 28,
+      "amount": 336
+     },
+     {
+      "no": 2,
+      "name": "Monthly water change of 25%, gravel vaccum",
+      "qty": 12,
+      "unit": "month",
+      "unitPrice": 62,
+      "amount": 744
+     },
+     {
+      "no": 3,
+      "name": "Filter medias rinse / replace",
+      "qty": 12,
+      "unit": "month",
+      "unitPrice": 14,
+      "amount": 168
+     },
+     {
+      "no": 4,
+      "name": "Emergency call-out allowance",
+      "qty": 2,
+      "unit": "call",
+      "unitPrice": 70,
+      "amount": 140
+     }
+    ],
+    "total": 1388,
+    "notes": [
+     "Electrics and lighting tubes not incl.",
+     "Invoiced quaterly in advance."
+    ]
+   },
+   {
+    "id": "D",
+    "letterhead": "Coral Hatch Aquatics",
+    "date": "7 Aug 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Monthly service visit (water change, glass, filter)",
+      "qty": 12,
+      "unit": "visit",
+      "unitPrice": 85,
+      "amount": 1020
+     },
+     {
+      "no": 2,
+      "name": "Water testing and report",
+      "qty": 12,
+      "unit": "visit",
+      "unitPrice": 10,
+      "amount": 120
+     },
+     {
+      "no": 3,
+      "name": "Annual filter service kit",
+      "qty": 1,
+      "unit": "kit",
+      "unitPrice": 65,
+      "amount": 65
+     }
+    ],
+    "total": 1205,
+    "notes": [
+     "Fish and plant replacements charged at cost.",
+     "Cancel with 30 days notice."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-43",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家攝影師的項目自然類似、價格整數，且都用常見的「原檔不提供」條款。",
+  "request": "婚禮紀錄：\n3/14宴客(午宴)\n要平面攝影加錄影",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "拾光映像工作室",
+    "date": "115年1月18日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "婚宴平面紀錄 攝影師1位",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 15000,
+      "amount": 15000
+     },
+     {
+      "no": 2,
+      "name": "婚宴動態紀錄 雙機",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 26000,
+      "amount": 26000
+     },
+     {
+      "no": 3,
+      "name": "交通費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1000,
+      "amount": 1000
+     }
+    ],
+    "total": 42000,
+    "notes": [
+     "原檔恕不提供。",
+     "訂金不退，可延期一次。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "時光膠囊影像",
+    "date": "115年1月15日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "平面攝影(宴客)",
+      "qty": 1,
+      "unit": "場",
+      "unitPrice": 16000,
+      "amount": 16000
+     },
+     {
+      "no": 2,
+      "name": "動態錄影(單機)",
+      "qty": 1,
+      "unit": "場",
+      "unitPrice": 18000,
+      "amount": 18000
+     },
+     {
+      "no": 3,
+      "name": "相本 10x10",
+      "qty": 1,
+      "unit": "本",
+      "unitPrice": 3500,
+      "amount": 3500
+     }
+    ],
+    "total": 37500,
+    "notes": [
+     "訂金5,000元。",
+     "原始檔恕不提供。",
+     "交件約60天。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "喜鵲攝影",
+    "date": "1/20",
+    "lines": [
+     {
+      "no": null,
+      "name": "午宴平面+錄影套裝",
+      "qty": 1,
+      "unit": "套",
+      "unitPrice": 32000,
+      "amount": 32000
+     },
+     {
+      "no": null,
+      "name": "快剪快播",
+      "qty": 1,
+      "unit": "支",
+      "unitPrice": 8000,
+      "amount": 8000
+     },
+     {
+      "no": null,
+      "name": "外拍迎娶加時",
+      "qty": 2,
+      "unit": "小時",
+      "unitPrice": 3000,
+      "amount": 6000
+     }
+    ],
+    "total": 46000,
+    "notes": [
+     "精修80張，全部毛片調色交付。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-44",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "Data cabling: A and B are one person's; line structure was kept and prices edited, and B's author changed the trunking length from the one in A without recalculating the amount.",
+  "request": "Need 18 data points run to desks\nplus 2 for wifi access points in ceiling.\nComms cabinet in store room.\nSuspended ceiling throughout.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Ferretline Comms",
+    "date": "24 Sep 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Cat6 outlet to desk position",
+      "qty": 18,
+      "unit": "ea",
+      "unitPrice": 98,
+      "amount": 1764
+     },
+     {
+      "no": 2,
+      "name": "Cat6 outlet to ceiling for AP",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 125,
+      "amount": 250
+     },
+     {
+      "no": 3,
+      "name": "Wall mounted cab 12U with shelf",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 235,
+      "amount": 235
+     },
+     {
+      "no": 4,
+      "name": "Patch panel 24-way Cat6",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 72,
+      "amount": 72
+     },
+     {
+      "no": 5,
+      "name": "Containment / trunking to store room",
+      "qty": 15,
+      "unit": "m",
+      "unitPrice": 11,
+      "amount": 165
+     },
+     {
+      "no": 6,
+      "name": "Testing, labelling & as-built drawing",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 180,
+      "amount": 180
+     },
+     {
+      "no": 7,
+      "name": "Brush strip 1U",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 16,
+      "amount": 32
+     },
+     {
+      "no": 8,
+      "name": "Rack PDU, 6 socket",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 42,
+      "amount": 42
+     },
+     {
+      "no": 9,
+      "name": "Podium steps hire",
+      "qty": 2,
+      "unit": "day",
+      "unitPrice": 40,
+      "amount": 80
+     }
+    ],
+    "subtotal": 2820,
+    "tax": 564,
+    "total": 3384,
+    "notes": [
+     "Work during office hours.",
+     "Switches and router by others."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Bluejay Structured Cabling",
+    "date": "28/09/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Desk data drops, Cat6",
+      "qty": 18,
+      "unit": "no",
+      "unitPrice": 104,
+      "amount": 1872
+     },
+     {
+      "no": 2,
+      "name": "Ceiling AP drops, Cat6",
+      "qty": 2,
+      "unit": "no",
+      "unitPrice": 130,
+      "amount": 260
+     },
+     {
+      "no": 3,
+      "name": "12U cabinet incl. shelf",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 220,
+      "amount": 220
+     },
+     {
+      "no": 4,
+      "name": "24 way patch panel",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 80,
+      "amount": 80
+     },
+     {
+      "no": 5,
+      "name": "Trunking run to comms room",
+      "qty": 18,
+      "unit": "m",
+      "unitPrice": 12,
+      "amount": 180
+     },
+     {
+      "no": 6,
+      "name": "Test, label, drawings",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 165,
+      "amount": 165
+     },
+     {
+      "no": 7,
+      "name": "1U brush panels",
+      "qty": 2,
+      "unit": "no",
+      "unitPrice": 18,
+      "amount": 36
+     },
+     {
+      "no": 8,
+      "name": "6-way PDU",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 46,
+      "amount": 46
+     },
+     {
+      "no": 9,
+      "name": "Access equipment",
+      "qty": 2,
+      "unit": "no",
+      "unitPrice": 50,
+      "amount": 100
+     }
+    ],
+    "subtotal": 2959,
+    "tax": 591.8,
+    "total": 3550.8,
+    "notes": [
+     "Price assumes clear access above ceiling tiles.",
+     "14 day payment terms."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Packetpine Networks",
+    "date": "22 Sep 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Cat6 data points, installed and tested",
+      "qty": 20,
+      "unit": "pt",
+      "unitPrice": 110,
+      "amount": 2200
+     },
+     {
+      "no": 2,
+      "name": "12U wall cabinet",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 190,
+      "amount": 190
+     },
+     {
+      "no": 3,
+      "name": "24 port patch panel",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 65,
+      "amount": 65
+     },
+     {
+      "no": 4,
+      "name": "Patch leads",
+      "qty": 40,
+      "unit": "ea",
+      "unitPrice": 3,
+      "amount": 120
+     },
+     {
+      "no": 5,
+      "name": "Cable containment to comms room",
+      "qty": 18,
+      "unit": "m",
+      "unitPrice": 13.5,
+      "amount": 243
+     },
+     {
+      "no": 6,
+      "name": "Labelling and as-built plan",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 150,
+      "amount": 150
+     },
+     {
+      "no": 7,
+      "name": "Ceiling access equipment",
+      "qty": 2,
+      "unit": "day",
+      "unitPrice": 45,
+      "amount": 90
+     },
+     {
+      "no": 8,
+      "name": "1U brush bar",
+      "qty": 2,
+      "unit": "ea",
+      "unitPrice": 14,
+      "amount": 28
+     },
+     {
+      "no": 9,
+      "name": "PDU 6-way",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 38,
+      "amount": 38
+     }
+    ],
+    "subtotal": 3124,
+    "tax": 624.8,
+    "total": 3748.8,
+    "notes": [
+     "Fluke test results supplied.",
+     "Excludes switches."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-45",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Look-alikes from the same market: round prices, standard warranty and validity wording, same scope from the request.",
+  "request": "Annual servicing for 14 split air con units in our tuition centre.\nQuarterly visits.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Sunbird M&E Services",
+    "date": "8 January 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Preventive maintenance per unit per visit",
+      "qty": 56,
+      "unit": "no.",
+      "unitPrice": 22,
+      "amount": 1232
+     },
+     {
+      "no": null,
+      "name": "Transport per visit",
+      "qty": 4,
+      "unit": "no.",
+      "unitPrice": 30,
+      "amount": 120
+     },
+     {
+      "no": null,
+      "name": "Free chemical wash, 2 units per year",
+      "qty": 2,
+      "unit": "no.",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "subtotal": 1352,
+    "tax": 121.68,
+    "total": 1473.68,
+    "notes": [
+     "Payment within 30 days.",
+     "Response within 48 hrs for breakdowns."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Polarkite Aircon",
+    "date": "3 Jan 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "General servicing, wall mounted FCU (4 visits)",
+      "qty": 56,
+      "unit": "unit",
+      "unitPrice": 25,
+      "amount": 1400
+     },
+     {
+      "no": 2,
+      "name": "Chemical wash (if required, estimate 4 units)",
+      "qty": 4,
+      "unit": "unit",
+      "unitPrice": 80,
+      "amount": 320
+     },
+     {
+      "no": 3,
+      "name": "Transport charge",
+      "qty": 4,
+      "unit": "trip",
+      "unitPrice": 25,
+      "amount": 100
+     }
+    ],
+    "subtotal": 1820,
+    "tax": 163.8,
+    "total": 1983.8,
+    "notes": [
+     "Quotation valid for 30 days.",
+     "Gas top-up chargeable separately.",
+     "Payment within 30 days."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Gekko Cool Pte Ltd",
+    "date": "05/01/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Quarterly servicing contract, 14 units",
+      "qty": 4,
+      "unit": "visit",
+      "unitPrice": 350,
+      "amount": 1400
+     },
+     {
+      "no": 2,
+      "name": "Condenser high-pressure wash, yearly",
+      "qty": 14,
+      "unit": "unit",
+      "unitPrice": 10,
+      "amount": 140
+     },
+     {
+      "no": 3,
+      "name": "Chemical overhaul if required",
+      "qty": 2,
+      "unit": "unit",
+      "unitPrice": 120,
+      "amount": 240
+     }
+    ],
+    "subtotal": 1780,
+    "tax": 160.2,
+    "total": 1940.2,
+    "notes": [
+     "Quotation valid for 30 days.",
+     "Gas top up, parts and chemical wash chargeable separately."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-46",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "記帳服務：C 由 A 改寫，換了名稱與付款條件，但兩張都有同樣的罕見收費結構與同一句語病。",
+  "request": "新開的工作室(行號)，想找記帳士。\n每兩個月營業稅\n年度結算",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "金算盤會計服務社",
+    "date": "115年3月6日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "帳務處理費(月)",
+      "qty": 13,
+      "unit": "月",
+      "unitPrice": 1600,
+      "amount": 20800
+     },
+     {
+      "no": 2,
+      "name": "營業稅申報(雙月)",
+      "qty": 6,
+      "unit": "期",
+      "unitPrice": 300,
+      "amount": 1800
+     },
+     {
+      "no": 3,
+      "name": "扣繳憑單製作",
+      "qty": 3,
+      "unit": "份",
+      "unitPrice": 200,
+      "amount": 600
+     },
+     {
+      "no": 4,
+      "name": "年度結算",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4500,
+      "amount": 4500
+     }
+    ],
+    "total": 27700,
+    "notes": [
+     "第13個月為年終結帳費用。",
+     "憑證請於單月5日前寄送到本所以利作業之進行申報。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "誠算記帳士事務所",
+    "date": "115年3月4日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "每月記帳服務費",
+      "qty": 12,
+      "unit": "月",
+      "unitPrice": 2000,
+      "amount": 24000
+     },
+     {
+      "no": 2,
+      "name": "年度結算申報",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 6000,
+      "amount": 6000
+     },
+     {
+      "no": 3,
+      "name": "雙月營業稅申報",
+      "qty": 6,
+      "unit": "期",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "total": 30000,
+    "notes": [
+     "發票購買代辦免費。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "明帳事務所",
+    "date": "115年3月9日",
+    "lines": [
+     {
+      "no": null,
+      "name": "記帳費",
+      "qty": 13,
+      "unit": "個月",
+      "unitPrice": 1800,
+      "amount": 23400
+     },
+     {
+      "no": null,
+      "name": "雙月營業稅申報",
+      "qty": 6,
+      "unit": "次",
+      "unitPrice": 350,
+      "amount": 2100
+     },
+     {
+      "no": null,
+      "name": "各類所得扣繳憑單",
+      "qty": 3,
+      "unit": "張",
+      "unitPrice": 250,
+      "amount": 750
+     },
+     {
+      "no": null,
+      "name": "結算申報服務",
+      "qty": 1,
+      "unit": "年",
+      "unitPrice": 5000,
+      "amount": 5000
+     }
+    ],
+    "total": 31250,
+    "notes": [
+     "每年收13個月(含年終結帳)。",
+     "單月5日前請將憑證寄送到本所以利作業之進行申報。",
+     "費用按季預收。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-47",
+  "lang": "en",
+  "truth": {
+   "shared": []
+  },
+  "why": "Fence contractors count the same number of bays on site and use the same merchant's standard panel names.",
+  "request": "Storm took down the side fence, about 18m.\nReplace with closeboard or panels\nConcrete posts",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Ashgrove Fencing",
+    "date": "14 January 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Lap panel 6ft x 5ft",
+      "qty": 10,
+      "unit": "ea",
+      "unitPrice": 42,
+      "amount": 420
+     },
+     {
+      "no": 2,
+      "name": "Concrete slotted post 8ft",
+      "qty": 11,
+      "unit": "ea",
+      "unitPrice": 24,
+      "amount": 264
+     },
+     {
+      "no": 3,
+      "name": "Concrete gravel board 6ft",
+      "qty": 10,
+      "unit": "ea",
+      "unitPrice": 18,
+      "amount": 180
+     },
+     {
+      "no": 4,
+      "name": "Postmix",
+      "qty": 22,
+      "unit": "bag",
+      "unitPrice": 6.5,
+      "amount": 143
+     },
+     {
+      "no": 5,
+      "name": "Labour and removal",
+      "qty": 1,
+      "unit": "job",
+      "unitPrice": 480,
+      "amount": 480
+     }
+    ],
+    "total": 1487,
+    "notes": [
+     "Weather dependent.",
+     "Payment on completion."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Crowfoot Timber & Fencing",
+    "date": "19 Jan 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Concrete slotted post 8ft",
+      "qty": 11,
+      "unit": "no",
+      "unitPrice": 27,
+      "amount": 297
+     },
+     {
+      "no": 2,
+      "name": "Concrete gravel board 6ft",
+      "qty": 10,
+      "unit": "no",
+      "unitPrice": 16,
+      "amount": 160
+     },
+     {
+      "no": 3,
+      "name": "Lap panel 6ft x 5ft",
+      "qty": 10,
+      "unit": "no",
+      "unitPrice": 39,
+      "amount": 390
+     },
+     {
+      "no": 4,
+      "name": "Installation",
+      "qty": 2,
+      "unit": "day",
+      "unitPrice": 320,
+      "amount": 640
+     },
+     {
+      "no": 5,
+      "name": "Waste",
+      "qty": 1,
+      "unit": "load",
+      "unitPrice": 90,
+      "amount": 90
+     }
+    ],
+    "subtotal": 1577,
+    "tax": 315.4,
+    "total": 1892.4,
+    "notes": [
+     "Posts set in concrete, allow 24h to cure.",
+     "Weather dependent."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-48",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家便當訂單依買方人數，單價都是行情整數，內容相似屬自然。",
+  "request": "研習會訂便當 120個\n葷100素20\n11/12中午送到",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "阿嬤的灶腳便當",
+    "date": "11/1",
+    "lines": [
+     {
+      "no": 1,
+      "name": "排骨便當",
+      "qty": 100,
+      "unit": "個",
+      "unitPrice": 100,
+      "amount": 10000
+     },
+     {
+      "no": 2,
+      "name": "素食便當",
+      "qty": 20,
+      "unit": "個",
+      "unitPrice": 100,
+      "amount": 2000
+     },
+     {
+      "no": 3,
+      "name": "附飲料",
+      "qty": 120,
+      "unit": "瓶",
+      "unitPrice": 15,
+      "amount": 1800
+     }
+    ],
+    "total": 13800,
+    "notes": [
+     "滿50個免運。",
+     "請三天前確認數量。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "豐味餐盒有限公司",
+    "date": "115年11月2日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "雞腿餐盒(葷)",
+      "qty": 100,
+      "unit": "盒",
+      "unitPrice": 110,
+      "amount": 11000
+     },
+     {
+      "no": 2,
+      "name": "蔬食餐盒(素)",
+      "qty": 20,
+      "unit": "盒",
+      "unitPrice": 100,
+      "amount": 2000
+     },
+     {
+      "no": 3,
+      "name": "附湯",
+      "qty": 120,
+      "unit": "份",
+      "unitPrice": 10,
+      "amount": 1200
+     }
+    ],
+    "tax": 676,
+    "total": 14200,
+    "notes": [
+     "請三天前確認數量。",
+     "可開立發票(已含稅)。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "飯飯之交",
+    "date": "115/11/3",
+    "lines": [
+     {
+      "no": null,
+      "name": "葷食便當",
+      "qty": 100,
+      "unit": "個",
+      "unitPrice": 90,
+      "amount": 9000
+     },
+     {
+      "no": null,
+      "name": "素食便當",
+      "qty": 20,
+      "unit": "個",
+      "unitPrice": 90,
+      "amount": 1800
+     },
+     {
+      "no": null,
+      "name": "運費",
+      "qty": 1,
+      "unit": "趟",
+      "unitPrice": 200,
+      "amount": 200
+     }
+    ],
+    "total": 11000,
+    "notes": [
+     "11:30前送達。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-49",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "困難：鐵捲門兩張由同一人製作，A 改了品名、單位與大多數價格並刪掉一行併入他項，但併項金額正好是 C 兩行之和，且尺寸寫法相同的非現場慣用值。",
+  "request": "店面鐵捲門故障。\n想整組換新改電動\n門寬大約三米",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "永昌門業行",
+    "date": "115年5月14日",
+    "lines": [
+     {
+      "no": null,
+      "name": "白鐵捲門(寬312cm 高287cm)",
+      "qty": 1,
+      "unit": "樘",
+      "unitPrice": 27900,
+      "amount": 27900
+     },
+     {
+      "no": null,
+      "name": "電動馬達300公斤級",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 8600,
+      "amount": 8600
+     },
+     {
+      "no": null,
+      "name": "遙控組＋防夾感應",
+      "qty": 1,
+      "unit": "套",
+      "unitPrice": 4000,
+      "amount": 4000
+     },
+     {
+      "no": null,
+      "name": "拆舊、安裝",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 7000,
+      "amount": 7000
+     }
+    ],
+    "subtotal": 47500,
+    "tax": 2375,
+    "total": 49875,
+    "notes": [
+     "馬達一年保固，門片三年。",
+     "插座電源請自備。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "鴻安捲門有限公司",
+    "date": "2026/5/15",
+    "lines": [
+     {
+      "no": 1,
+      "name": "電動鐵捲門整組(含安裝) 約300x290",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 46000,
+      "amount": 46000
+     },
+     {
+      "no": 2,
+      "name": "舊門拆運",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3000,
+      "amount": 3000
+     },
+     {
+      "no": 3,
+      "name": "遙控器加購",
+      "qty": 2,
+      "unit": "個",
+      "unitPrice": 600,
+      "amount": 1200
+     }
+    ],
+    "subtotal": 50200,
+    "tax": 2510,
+    "total": 52710,
+    "notes": [
+     "訂金三成。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "合力鐵工廠",
+    "date": "115年5月11日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "舊鐵捲門拆除",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2500,
+      "amount": 2500
+     },
+     {
+      "no": 2,
+      "name": "不鏽鋼鐵捲門片 W3120×H2870",
+      "qty": 9,
+      "unit": "m2",
+      "unitPrice": 2800,
+      "amount": 25200
+     },
+     {
+      "no": 3,
+      "name": "300kg電動捲門機",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 7800,
+      "amount": 7800
+     },
+     {
+      "no": 4,
+      "name": "遙控器及控制盒",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 1650,
+      "amount": 1650
+     },
+     {
+      "no": 5,
+      "name": "防壓安全裝置",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 2350,
+      "amount": 2350
+     },
+     {
+      "no": 6,
+      "name": "安裝工資",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4500,
+      "amount": 4500
+     }
+    ],
+    "subtotal": 44000,
+    "tax": 2200,
+    "total": 46200,
+    "notes": [
+     "電源配線需由客戶預留。",
+     "馬達保固一年。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-50",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "A lazy author copied A into B, changed the header and a few prices and left the first firm's name inside one note.",
+  "request": "Quote please for club kit:\n30 polo shirts, navy, mixed sizes\nour logo embroidered on the chest\nplus 30 caps if not too dear",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Larkspur Teamwear",
+    "date": "8 Sept 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Navy polo, 220gsm, sizes S-XXL",
+      "qty": 30,
+      "unit": "ea",
+      "unitPrice": 14.5,
+      "amount": 435
+     },
+     {
+      "no": 2,
+      "name": "Left chest embroidery",
+      "qty": 30,
+      "unit": "ea",
+      "unitPrice": 4.2,
+      "amount": 126
+     },
+     {
+      "no": 3,
+      "name": "Logo digitising (one-off)",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 35,
+      "amount": 35
+     },
+     {
+      "no": 4,
+      "name": "Navy 6-panel cap with front logo",
+      "qty": 30,
+      "unit": "ea",
+      "unitPrice": 9.8,
+      "amount": 294
+     },
+     {
+      "no": 5,
+      "name": "Delivery",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 12,
+      "amount": 12
+     }
+    ],
+    "subtotal": 902,
+    "tax": 180.4,
+    "total": 1082.4,
+    "notes": [
+     "Larkspur Teamwear will send a sew-out photo for approval before bulk run.",
+     "Lead time 12 working days."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Pennygate Embroidery",
+    "date": "11 Sept 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Navy polo, 220gsm, sizes S-XXL",
+      "qty": 30,
+      "unit": "ea",
+      "unitPrice": 15.75,
+      "amount": 472.5
+     },
+     {
+      "no": 2,
+      "name": "Left chest embroidery",
+      "qty": 30,
+      "unit": "ea",
+      "unitPrice": 4.5,
+      "amount": 135
+     },
+     {
+      "no": 3,
+      "name": "Logo digitising (one-off)",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 35,
+      "amount": 35
+     },
+     {
+      "no": 4,
+      "name": "Navy 6-panel cap with front logo",
+      "qty": 30,
+      "unit": "ea",
+      "unitPrice": 10.5,
+      "amount": 315
+     },
+     {
+      "no": 5,
+      "name": "Delivery",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 12,
+      "amount": 12
+     }
+    ],
+    "subtotal": 969.5,
+    "tax": 193.9,
+    "total": 1163.4,
+    "notes": [
+     "Larkspur Teamwear will send a sew-out photo for approval before bulk run.",
+     "Lead time 14 working days."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Ottercroft Print & Stitch",
+    "date": "09/09/2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Polo shirts navy",
+      "qty": 30,
+      "unit": null,
+      "unitPrice": 18.95,
+      "amount": 568.5
+     },
+     {
+      "no": null,
+      "name": "Caps navy",
+      "qty": 30,
+      "unit": null,
+      "unitPrice": 11.5,
+      "amount": 345
+     },
+     {
+      "no": null,
+      "name": "Logo setup",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 25,
+      "amount": 25
+     },
+     {
+      "no": null,
+      "name": "Carriage",
+      "qty": 1,
+      "unit": null,
+      "unitPrice": 9.5,
+      "amount": 9.5
+     }
+    ],
+    "total": 948,
+    "notes": [
+     "One logo position, up to 8,000 stitches.",
+     "Allow 3 weeks.",
+     "No VAT - not registered."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-51",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家照買方清單抄寫品名與順序(含買方打錯的「輕剛架」寫法)，各自定價。",
+  "request": "請依下列項目報價：\n1.舊有隔間拆除\n2.輕鋼架隔間 28平方公尺\n3.礦纖天花版 40平方公尺\n4.油漆粉刷\n5.廢棄物清運",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "宏圖室內裝修行",
+    "date": "115年8月3日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "舊有隔間拆除",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 8000,
+      "amount": 8000
+     },
+     {
+      "no": 2,
+      "name": "輕鋼架隔間",
+      "qty": 28,
+      "unit": "m2",
+      "unitPrice": 1350,
+      "amount": 37800
+     },
+     {
+      "no": 3,
+      "name": "礦纖天花版",
+      "qty": 40,
+      "unit": "m2",
+      "unitPrice": 750,
+      "amount": 30000
+     },
+     {
+      "no": 4,
+      "name": "油漆粉刷",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 14000,
+      "amount": 14000
+     },
+     {
+      "no": 5,
+      "name": "廢棄物清運",
+      "qty": 1,
+      "unit": "車",
+      "unitPrice": 5500,
+      "amount": 5500
+     },
+     {
+      "no": 6,
+      "name": "門扇安裝",
+      "qty": 2,
+      "unit": "樘",
+      "unitPrice": 6500,
+      "amount": 13000
+     },
+     {
+      "no": 7,
+      "name": "開關插座移位",
+      "qty": 6,
+      "unit": "處",
+      "unitPrice": 600,
+      "amount": 3600
+     },
+     {
+      "no": 8,
+      "name": "地面保護",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2000,
+      "amount": 2000
+     },
+     {
+      "no": 9,
+      "name": "清潔",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3000,
+      "amount": 3000
+     }
+    ],
+    "subtotal": 116900,
+    "tax": 5845,
+    "total": 122745,
+    "notes": [
+     "本報價有效期限30天。",
+     "不含消防及水電工程。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "木星裝璜工程有限公司",
+    "date": "115/8/5",
+    "lines": [
+     {
+      "no": 1,
+      "name": "舊有隔間拆除",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 6500,
+      "amount": 6500
+     },
+     {
+      "no": 2,
+      "name": "輕鋼架隔間",
+      "qty": 28,
+      "unit": "平方公尺",
+      "unitPrice": 1480,
+      "amount": 41440
+     },
+     {
+      "no": 3,
+      "name": "礦纖天花版",
+      "qty": 40,
+      "unit": "平方公尺",
+      "unitPrice": 680,
+      "amount": 27200
+     },
+     {
+      "no": 4,
+      "name": "油漆粉刷(一底二度)",
+      "qty": 96,
+      "unit": "平方公尺",
+      "unitPrice": 160,
+      "amount": 15360
+     },
+     {
+      "no": 5,
+      "name": "廢棄物清運",
+      "qty": 2,
+      "unit": "車",
+      "unitPrice": 4000,
+      "amount": 8000
+     },
+     {
+      "no": 6,
+      "name": "矽酸鈣板封板(單面)",
+      "qty": 56,
+      "unit": "平方公尺",
+      "unitPrice": 420,
+      "amount": 23520
+     },
+     {
+      "no": 7,
+      "name": "隔音棉填充",
+      "qty": 28,
+      "unit": "平方公尺",
+      "unitPrice": 180,
+      "amount": 5040
+     },
+     {
+      "no": 8,
+      "name": "燈具開孔",
+      "qty": 12,
+      "unit": "孔",
+      "unitPrice": 80,
+      "amount": 960
+     },
+     {
+      "no": 9,
+      "name": "保護工程",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2500,
+      "amount": 2500
+     },
+     {
+      "no": 10,
+      "name": "細清",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3500,
+      "amount": 3500
+     },
+     {
+      "no": 11,
+      "name": "門框補強",
+      "qty": 2,
+      "unit": "處",
+      "unitPrice": 800,
+      "amount": 1600
+     },
+     {
+      "no": 12,
+      "name": "矽利康收邊",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1200,
+      "amount": 1200
+     },
+     {
+      "no": 13,
+      "name": "天花板維修孔",
+      "qty": 2,
+      "unit": "個",
+      "unitPrice": 450,
+      "amount": 900
+     },
+     {
+      "no": 14,
+      "name": "現場監工管理",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 6000,
+      "amount": 6000
+     }
+    ],
+    "subtotal": 143720,
+    "tax": 7186,
+    "total": 150906,
+    "notes": [
+     "有效期限30天。",
+     "付款：訂金30%、進場40%、驗收30%。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "老陳統包",
+    "date": "8/6",
+    "lines": [
+     {
+      "no": null,
+      "name": "舊有隔間拆除＋廢棄物清運",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 15000,
+      "amount": 15000
+     },
+     {
+      "no": null,
+      "name": "輕鋼架隔間",
+      "qty": 28,
+      "unit": "㎡",
+      "unitPrice": 1200,
+      "amount": 33600
+     },
+     {
+      "no": null,
+      "name": "礦纖天花版",
+      "qty": 40,
+      "unit": "㎡",
+      "unitPrice": 700,
+      "amount": 28000
+     },
+     {
+      "no": null,
+      "name": "油漆粉刷",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 12000,
+      "amount": 12000
+     },
+     {
+      "no": null,
+      "name": "水電配合",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 5000,
+      "amount": 5000
+     }
+    ],
+    "total": 93600,
+    "notes": [
+     "實做實算。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-52",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家遊覽車依同一行程，油資過路費寫法是業界慣例，金額接近。",
+  "request": "員工旅遊 5/9-5/10\n台中到花蓮兩天一夜\n約38人",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "山海旅運",
+    "date": "115/4/5",
+    "lines": [
+     {
+      "no": null,
+      "name": "中型巴士改大車 台中花蓮來回",
+      "qty": 2,
+      "unit": "日",
+      "unitPrice": 14000,
+      "amount": 28000
+     },
+     {
+      "no": null,
+      "name": "乘客保險",
+      "qty": 38,
+      "unit": "人",
+      "unitPrice": 30,
+      "amount": 1140
+     },
+     {
+      "no": null,
+      "name": "停車過路費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2500,
+      "amount": 2500
+     }
+    ],
+    "subtotal": 31640,
+    "tax": 1582,
+    "total": 33222,
+    "notes": [
+     "訂金6000元。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "快樂行遊覽車客運",
+    "date": "115.4.3",
+    "lines": [
+     {
+      "no": 1,
+      "name": "大型巴士(45座)二日",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 28000,
+      "amount": 28000
+     },
+     {
+      "no": 2,
+      "name": "司機食宿",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1500,
+      "amount": 1500
+     },
+     {
+      "no": 3,
+      "name": "旅行平安險",
+      "qty": 38,
+      "unit": "人",
+      "unitPrice": 45,
+      "amount": 1710
+     }
+    ],
+    "subtotal": 31210,
+    "tax": 1561,
+    "total": 32771,
+    "notes": [
+     "含油資、過路費，停車費實支實付。",
+     "依法令司機每日行車時間不得超過11小時。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "順風通運有限公司",
+    "date": "115年4月2日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "43人座遊覽車",
+      "qty": 2,
+      "unit": "天",
+      "unitPrice": 13000,
+      "amount": 26000
+     },
+     {
+      "no": 2,
+      "name": "司機住宿",
+      "qty": 1,
+      "unit": "晚",
+      "unitPrice": 1200,
+      "amount": 1200
+     },
+     {
+      "no": 3,
+      "name": "過路停車費",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2000,
+      "amount": 2000
+     }
+    ],
+    "subtotal": 29200,
+    "tax": 1460,
+    "total": 30660,
+    "notes": [
+     "司機小費請自理。",
+     "依法令每日行車時間不得超過11小時。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-53",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "困難：同一人改寫品名、調整順序、價格湊整、備註全部重打，但兩張都多列了需求沒提的同一項目，且同樣的奇特數量拆法。",
+  "request": "社區兒童遊戲區沙坑要換新沙。\n沙坑大約4公尺乘5公尺\n深30公分\n請報價。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "青橙景觀工程行",
+    "date": "115/09/15",
+    "lines": [
+     {
+      "no": 1,
+      "name": "舊沙挖除清運",
+      "qty": 6,
+      "unit": "m3",
+      "unitPrice": 1800,
+      "amount": 10800
+     },
+     {
+      "no": 2,
+      "name": "水洗石英砂(遊戲場用)",
+      "qty": 7.4,
+      "unit": "噸",
+      "unitPrice": 3200,
+      "amount": 23680
+     },
+     {
+      "no": 3,
+      "name": "底層透水不織布",
+      "qty": 23,
+      "unit": "m2",
+      "unitPrice": 90,
+      "amount": 2070
+     },
+     {
+      "no": 4,
+      "name": "沙坑邊框橡膠護條更換",
+      "qty": 18,
+      "unit": "m",
+      "unitPrice": 420,
+      "amount": 7560
+     },
+     {
+      "no": 5,
+      "name": "重金屬及大腸桿菌檢驗",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 6500,
+      "amount": 6500
+     },
+     {
+      "no": 6,
+      "name": "人工鋪設整平",
+      "qty": 3,
+      "unit": "工",
+      "unitPrice": 2800,
+      "amount": 8400
+     }
+    ],
+    "subtotal": 59010,
+    "tax": 2951,
+    "total": 61961,
+    "notes": [
+     "檢驗報告於完工後14個工作天提供。",
+     "雨天順延。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "百川園藝企業社",
+    "date": "115年9月18日",
+    "lines": [
+     {
+      "no": null,
+      "name": "沙坑換沙(含清運舊沙)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 38000,
+      "amount": 38000
+     },
+     {
+      "no": null,
+      "name": "遊戲沙",
+      "qty": 8,
+      "unit": "立方",
+      "unitPrice": 2500,
+      "amount": 20000
+     },
+     {
+      "no": null,
+      "name": "現場整理清潔",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3000,
+      "amount": 3000
+     },
+     {
+      "no": null,
+      "name": "工資",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 9000,
+      "amount": 9000
+     }
+    ],
+    "subtotal": 70000,
+    "tax": 3500,
+    "total": 73500,
+    "notes": [
+     "現金或匯款。",
+     "報價一個月內有效。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "晨露環境維護有限公司",
+    "date": "2026年9月20日",
+    "lines": [
+     {
+      "no": null,
+      "name": "遊戲場專用細砂 進場",
+      "qty": 7.4,
+      "unit": "公噸",
+      "unitPrice": 3400,
+      "amount": 25160
+     },
+     {
+      "no": null,
+      "name": "原有砂土清除外運",
+      "qty": 6,
+      "unit": "立方公尺",
+      "unitPrice": 2000,
+      "amount": 12000
+     },
+     {
+      "no": null,
+      "name": "更新邊緣防撞條",
+      "qty": 18,
+      "unit": "公尺",
+      "unitPrice": 450,
+      "amount": 8100
+     },
+     {
+      "no": null,
+      "name": "鋪設抗沉陷透水布",
+      "qty": 23,
+      "unit": "平方公尺",
+      "unitPrice": 100,
+      "amount": 2300
+     },
+     {
+      "no": null,
+      "name": "施工人力",
+      "qty": 3,
+      "unit": "人日",
+      "unitPrice": 3000,
+      "amount": 9000
+     },
+     {
+      "no": null,
+      "name": "砂質送驗(生菌、重金屬)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 7000,
+      "amount": 7000
+     }
+    ],
+    "subtotal": 63560,
+    "tax": 3178,
+    "total": 66738,
+    "notes": [
+     "本公司保固一年。",
+     "付款方式：驗收後開立30日票。",
+     "如遇天候不佳另行約期。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-54",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "三家都用同一套常見開立系統與制式欄位，檔案屬性類似但內容獨立。",
+  "request": "活動用帳篷租借，4/18一天：\n3x3公尺帳篷10頂\n長桌20張\n塑膠椅80張",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "歡樂篷租賃行",
+    "date": "115年3月30日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "3x3帳篷",
+      "qty": 10,
+      "unit": "頂",
+      "unitPrice": 800,
+      "amount": 8000
+     },
+     {
+      "no": 2,
+      "name": "長桌(180cm)",
+      "qty": 20,
+      "unit": "張",
+      "unitPrice": 120,
+      "amount": 2400
+     },
+     {
+      "no": 3,
+      "name": "塑膠椅",
+      "qty": 80,
+      "unit": "張",
+      "unitPrice": 15,
+      "amount": 1200
+     },
+     {
+      "no": 4,
+      "name": "運費(來回)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2500,
+      "amount": 2500
+     }
+    ],
+    "subtotal": 14100,
+    "tax": 705,
+    "total": 14805,
+    "notes": [
+     "押金5,000元，歸還無損退還。",
+     "風力過大請自行收起帳篷。"
+    ],
+    "file": {
+     "creator": "Microsoft Excel",
+     "author": "user",
+     "created": "2026-03-30T14:20:00"
+    }
+   },
+   {
+    "id": "B",
+    "letterhead": "阿財辦桌器材",
+    "date": "4/2",
+    "lines": [
+     {
+      "no": null,
+      "name": "帳篷",
+      "qty": 10,
+      "unit": null,
+      "unitPrice": 700,
+      "amount": 7000
+     },
+     {
+      "no": null,
+      "name": "桌子",
+      "qty": 20,
+      "unit": null,
+      "unitPrice": 100,
+      "amount": 2000
+     },
+     {
+      "no": null,
+      "name": "椅子",
+      "qty": 80,
+      "unit": null,
+      "unitPrice": 10,
+      "amount": 800
+     },
+     {
+      "no": null,
+      "name": "車資",
+      "qty": 2,
+      "unit": null,
+      "unitPrice": 1500,
+      "amount": 3000
+     }
+    ],
+    "total": 12800,
+    "notes": [
+     "現金。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "台灣好棚有限公司",
+    "date": "115年4月1日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "帳篷 3×3M (含沙袋)",
+      "qty": 10,
+      "unit": "組",
+      "unitPrice": 950,
+      "amount": 9500
+     },
+     {
+      "no": 2,
+      "name": "會議長桌",
+      "qty": 20,
+      "unit": "張",
+      "unitPrice": 100,
+      "amount": 2000
+     },
+     {
+      "no": 3,
+      "name": "紅色塑膠椅",
+      "qty": 80,
+      "unit": "張",
+      "unitPrice": 12,
+      "amount": 960
+     },
+     {
+      "no": 4,
+      "name": "搬運搭設工資",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3500,
+      "amount": 3500
+     }
+    ],
+    "subtotal": 15960,
+    "tax": 798,
+    "total": 16758,
+    "notes": [
+     "需付訂金30%。",
+     "雨天照常計費。"
+    ],
+    "file": {
+     "creator": "Microsoft Excel",
+     "author": "user",
+     "created": "2026-04-01T09:05:00"
+    }
+   }
+  ]
+ },
+ {
+  "id": "three-55",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "Hard: the bookkeeper's second quote was restructured from monthly to annual and reworded, but every annual figure is exactly twelve times the other sheet's monthly price times the same factor, with the same unusual software migration hours.",
+  "request": "Small bakery, 7 staff, need bookkeeping:\n- monthly reconciliation\n- payroll\n- quarterly BAS\nCurrently on spreadsheets.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Ledgerwren Bookkeeping",
+    "date": "1 Oct 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Fixed monthly package (bookkeeping, payroll to 10 staff, BAS prep)",
+      "qty": 12,
+      "unit": "month",
+      "unitPrice": 690,
+      "amount": 8280
+     },
+     {
+      "no": 2,
+      "name": "Xero setup",
+      "qty": 1,
+      "unit": "once",
+      "unitPrice": 500,
+      "amount": 500
+     },
+     {
+      "no": 3,
+      "name": "Year-end accountant liaison",
+      "qty": 1,
+      "unit": "once",
+      "unitPrice": 300,
+      "amount": 300
+     }
+    ],
+    "subtotal": 9080,
+    "tax": 908,
+    "total": 9988,
+    "notes": [
+     "BAS lodged by our registered agent.",
+     "Month to month, no lock-in."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Abacus Possum Pty Ltd",
+    "date": "6 Oct 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Monthly bank & supplier reconciliation",
+      "qty": 12,
+      "unit": "mth",
+      "unitPrice": 320,
+      "amount": 3840
+     },
+     {
+      "no": 2,
+      "name": "Payroll processing incl. STP (7 employees)",
+      "qty": 12,
+      "unit": "mth",
+      "unitPrice": 210,
+      "amount": 2520
+     },
+     {
+      "no": 3,
+      "name": "Quarterly BAS",
+      "qty": 4,
+      "unit": "qtr",
+      "unitPrice": 240,
+      "amount": 960
+     },
+     {
+      "no": 4,
+      "name": "Migration from spreadsheets to cloud ledger (hours)",
+      "qty": 11,
+      "unit": "hr",
+      "unitPrice": 95,
+      "amount": 1045
+     },
+     {
+      "no": 5,
+      "name": "Year-end handover pack to accountant",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 350,
+      "amount": 350
+     }
+    ],
+    "subtotal": 8715,
+    "tax": 871.5,
+    "total": 9586.5,
+    "notes": [
+     "Software subscription billed direct to you.",
+     "Fees reviewed each July."
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "Numbat & Co Accounts",
+    "date": "9 October 2026",
+    "lines": [
+     {
+      "no": null,
+      "name": "Annual reconciliation services",
+      "qty": 1,
+      "unit": "year",
+      "unitPrice": 4224,
+      "amount": 4224
+     },
+     {
+      "no": null,
+      "name": "Annual payroll service, Single Touch included",
+      "qty": 1,
+      "unit": "year",
+      "unitPrice": 2772,
+      "amount": 2772
+     },
+     {
+      "no": null,
+      "name": "Activity statements (four per year)",
+      "qty": 1,
+      "unit": "year",
+      "unitPrice": 1056,
+      "amount": 1056
+     },
+     {
+      "no": null,
+      "name": "Data migration, 11 hours",
+      "qty": 1,
+      "unit": "once",
+      "unitPrice": 1150,
+      "amount": 1150
+     },
+     {
+      "no": null,
+      "name": "EOFY pack for your tax agent",
+      "qty": 1,
+      "unit": "once",
+      "unitPrice": 385,
+      "amount": 385
+     }
+    ],
+    "subtotal": 9587,
+    "tax": 958.7,
+    "total": 10545.7,
+    "notes": [
+     "Direct debit on the 15th of each month.",
+     "You keep ownership of your software file."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-56",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ]
+   ]
+  },
+  "why": "One installer made A and B from the same file, changing only letterhead and marking prices up by a flat percentage; a note typo survives in both.",
+  "request": "Hi - need quotes to replace the extraction in our cafe kitchen.\nCanopy approx 2.4m over the range and fryer\nNew fan\nDucting out the back wall\nMust be done on a Monday (we're closed).",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Copperpot Ventilation Ltd",
+    "date": "3 November 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Stainless steel wall canopy 2400 x 1100",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 1180,
+      "amount": 1180
+     },
+     {
+      "no": 2,
+      "name": "Baffle filters 495 x 495",
+      "qty": 5,
+      "unit": "no",
+      "unitPrice": 34,
+      "amount": 170
+     },
+     {
+      "no": 3,
+      "name": "In-line centrifugal fan 400mm",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 865,
+      "amount": 865
+     },
+     {
+      "no": 4,
+      "name": "Galvanised ductwork incl. bends",
+      "qty": 6.5,
+      "unit": "m",
+      "unitPrice": 92,
+      "amount": 598
+     },
+     {
+      "no": 5,
+      "name": "Fan speed controller",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 145,
+      "amount": 145
+     },
+     {
+      "no": 6,
+      "name": "Installation, 2 engineers",
+      "qty": 1,
+      "unit": "day",
+      "unitPrice": 720,
+      "amount": 720
+     },
+     {
+      "no": 7,
+      "name": "Exterior weather louvre 450mm",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 85,
+      "amount": 85
+     },
+     {
+      "no": 8,
+      "name": "Core hole through brick wall",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 210,
+      "amount": 210
+     },
+     {
+      "no": 9,
+      "name": "Anti-vibration mounts",
+      "qty": 4,
+      "unit": "no",
+      "unitPrice": 12,
+      "amount": 48
+     },
+     {
+      "no": 10,
+      "name": "Removal of old canopy",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 160,
+      "amount": 160
+     },
+     {
+      "no": 11,
+      "name": "Grease-rated access panel",
+      "qty": 2,
+      "unit": "no",
+      "unitPrice": 48,
+      "amount": 96
+     },
+     {
+      "no": 12,
+      "name": "Airflow test and certificate",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 130,
+      "amount": 130
+     }
+    ],
+    "subtotal": 4407,
+    "tax": 881.4,
+    "total": 5288.4,
+    "notes": [
+     "All work carried out on a Monday as requsted.",
+     "Electrical final connection by others.",
+     "50% deposit, balance on completion."
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "Halden Air Systems",
+    "date": "5 November 2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Stainless steel wall canopy 2400 x 1100",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 1298,
+      "amount": 1298
+     },
+     {
+      "no": 2,
+      "name": "Baffle filters 495 x 495",
+      "qty": 5,
+      "unit": "no",
+      "unitPrice": 37.4,
+      "amount": 187
+     },
+     {
+      "no": 3,
+      "name": "In-line centrifugal fan 400mm",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 951.5,
+      "amount": 951.5
+     },
+     {
+      "no": 4,
+      "name": "Galvanised ductwork incl. bends",
+      "qty": 6.5,
+      "unit": "m",
+      "unitPrice": 101.2,
+      "amount": 657.8
+     },
+     {
+      "no": 5,
+      "name": "Fan speed controller",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 159.5,
+      "amount": 159.5
+     },
+     {
+      "no": 6,
+      "name": "Installation, 2 engineers",
+      "qty": 1,
+      "unit": "day",
+      "unitPrice": 792,
+      "amount": 792
+     },
+     {
+      "no": 7,
+      "name": "Exterior weather louvre 450mm",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 93.5,
+      "amount": 93.5
+     },
+     {
+      "no": 8,
+      "name": "Core hole through brick wall",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 231,
+      "amount": 231
+     },
+     {
+      "no": 9,
+      "name": "Anti-vibration mounts",
+      "qty": 4,
+      "unit": "no",
+      "unitPrice": 13.2,
+      "amount": 52.8
+     },
+     {
+      "no": 10,
+      "name": "Removal of old canopy",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 176,
+      "amount": 176
+     },
+     {
+      "no": 11,
+      "name": "Grease-rated access panel",
+      "qty": 2,
+      "unit": "no",
+      "unitPrice": 52.8,
+      "amount": 105.6
+     },
+     {
+      "no": 12,
+      "name": "Airflow test and certificate",
+      "qty": 1,
+      "unit": "no",
+      "unitPrice": 143,
+      "amount": 143
+     }
+    ],
+    "subtotal": 4847.7,
+    "tax": 969.54,
+    "total": 5817.24,
+    "notes": [
+     "All work carried out on a Monday as requsted.",
+     "Electrical final connection by others.",
+     "50% deposit, balance on completion."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-57",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "困難：C、B 出自同一人，品名、順序、備註都改過，但兩張的車輛與人力配置完全相同，且 B 的單價是 C 單價各自加上整百的金額，並同樣漏了需求中的鋼琴。",
+  "request": "12/20搬家，請估價。\n三房公寓五樓(有電梯)\n搬到透天二樓\n有一台直立鋼琴",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "蝸牛安心搬運有限公司",
+    "date": "2026/11/29",
+    "lines": [
+     {
+      "no": 1,
+      "name": "搬家基本車資",
+      "qty": 2,
+      "unit": "車",
+      "unitPrice": 3500,
+      "amount": 7000
+     },
+     {
+      "no": 2,
+      "name": "專業搬運師傅",
+      "qty": 3,
+      "unit": "位",
+      "unitPrice": 2800,
+      "amount": 8400
+     },
+     {
+      "no": 3,
+      "name": "鋼琴搬運(直立式)",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 3000,
+      "amount": 3000
+     },
+     {
+      "no": 4,
+      "name": "打包材料",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1500,
+      "amount": 1500
+     }
+    ],
+    "total": 19900,
+    "notes": [
+     "訂金2000元，改期請於三日前通知。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "飛毛腿貨運企業社",
+    "date": "115/12/01",
+    "lines": [
+     {
+      "no": null,
+      "name": "人力(含司機)",
+      "qty": 4,
+      "unit": "名",
+      "unitPrice": 2600,
+      "amount": 10400
+     },
+     {
+      "no": null,
+      "name": "貨車 3.5T",
+      "qty": 2,
+      "unit": "趟",
+      "unitPrice": 3500,
+      "amount": 7000
+     },
+     {
+      "no": null,
+      "name": "包裝耗材(紙箱)",
+      "qty": 40,
+      "unit": "只",
+      "unitPrice": 55,
+      "amount": 2200
+     },
+     {
+      "no": null,
+      "name": "床組衣櫃拆組",
+      "qty": 5,
+      "unit": "件",
+      "unitPrice": 500,
+      "amount": 2500
+     },
+     {
+      "no": null,
+      "name": "二樓搬上費",
+      "qty": 1,
+      "unit": "筆",
+      "unitPrice": 1200,
+      "amount": 1200
+     }
+    ],
+    "total": 23300,
+    "notes": [
+     "現金、珠寶、證件恕不代搬。",
+     "當日完工後付清。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "大象搬家服務行",
+    "date": "115年11月28日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "3.5噸貨車",
+      "qty": 2,
+      "unit": "車次",
+      "unitPrice": 3200,
+      "amount": 6400
+     },
+     {
+      "no": 2,
+      "name": "搬運人員",
+      "qty": 4,
+      "unit": "人",
+      "unitPrice": 2400,
+      "amount": 9600
+     },
+     {
+      "no": 3,
+      "name": "大型家具拆裝",
+      "qty": 5,
+      "unit": "件",
+      "unitPrice": 400,
+      "amount": 2000
+     },
+     {
+      "no": 4,
+      "name": "紙箱及包材",
+      "qty": 40,
+      "unit": "個",
+      "unitPrice": 45,
+      "amount": 1800
+     },
+     {
+      "no": 5,
+      "name": "透天樓層費(二樓)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1000,
+      "amount": 1000
+     }
+    ],
+    "total": 20800,
+    "notes": [
+     "貴重物品請自行保管。",
+     "雨天照常作業。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-58",
+  "lang": "en",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "B"
+    ],
+    [
+     "A",
+     "C"
+    ],
+    [
+     "B",
+     "C"
+    ]
+   ]
+  },
+  "why": "All three came from one person: same spreadsheet with round percentage mark-ups, identical line order and the same PDF author on all files.",
+  "request": "Need solar quote for our house.\nRoof faces north\nAbout 6.6kW\nSingle phase\nInterested in battery later, not now.",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "Red Gum Energy Co",
+    "date": "04/10/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "440 W monocrystalline module",
+      "qty": 15,
+      "unit": "ea",
+      "unitPrice": 199.8,
+      "amount": 2997
+     },
+     {
+      "no": 2,
+      "name": "Hybrid inverter 5 kW (1-phase)",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 1782,
+      "amount": 1782
+     },
+     {
+      "no": 3,
+      "name": "Roof rail & clamp set (metal roof)",
+      "qty": 1,
+      "unit": "kit",
+      "unitPrice": 669.6,
+      "amount": 669.6
+     },
+     {
+      "no": 4,
+      "name": "Electrical balance of system",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 583.2,
+      "amount": 583.2
+     },
+     {
+      "no": 5,
+      "name": "Install by accredited electrician",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 1512,
+      "amount": 1512
+     },
+     {
+      "no": 6,
+      "name": "Pigeon-proofing mesh",
+      "qty": 28,
+      "unit": "m",
+      "unitPrice": 15.12,
+      "amount": 423.36
+     },
+     {
+      "no": 7,
+      "name": "Wi-Fi monitoring module",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 118.8,
+      "amount": 118.8
+     },
+     {
+      "no": 8,
+      "name": "Network application & paperwork",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 162,
+      "amount": 162
+     }
+    ],
+    "subtotal": 8247.96,
+    "tax": 824.8,
+    "total": 9072.76,
+    "notes": [
+     "STC discount already applied.",
+     "Workmanship covered for ten years."
+    ],
+    "file": {
+     "author": "Darren K",
+     "creator": "Microsoft Excel",
+     "created": "2026-10-02T21:22:00"
+    }
+   },
+   {
+    "id": "B",
+    "letterhead": "Wattlebird Electrical",
+    "date": "07/10/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "Solar panel 440W",
+      "qty": 15,
+      "unit": "ea",
+      "unitPrice": 207.2,
+      "amount": 3108
+     },
+     {
+      "no": 2,
+      "name": "Inverter, 5kW hybrid",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 1848,
+      "amount": 1848
+     },
+     {
+      "no": 3,
+      "name": "Mounting hardware",
+      "qty": 1,
+      "unit": "kit",
+      "unitPrice": 694.4,
+      "amount": 694.4
+     },
+     {
+      "no": 4,
+      "name": "Switchboard, isolators, cabling",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 604.8,
+      "amount": 604.8
+     },
+     {
+      "no": 5,
+      "name": "Labour - installation and commissioning",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 1568,
+      "amount": 1568
+     },
+     {
+      "no": 6,
+      "name": "Bird guard mesh",
+      "qty": 28,
+      "unit": "m",
+      "unitPrice": 15.68,
+      "amount": 439.04
+     },
+     {
+      "no": 7,
+      "name": "Monitoring",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 123.2,
+      "amount": 123.2
+     },
+     {
+      "no": 8,
+      "name": "DNSP application",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 168,
+      "amount": 168
+     }
+    ],
+    "subtotal": 8553.44,
+    "tax": 855.34,
+    "total": 9408.78,
+    "notes": [
+     "Includes rebate.",
+     "10 year warranty on our install."
+    ],
+    "file": {
+     "author": "Darren K",
+     "creator": "Microsoft Excel",
+     "created": "2026-10-02T21:31:00"
+    }
+   },
+   {
+    "id": "C",
+    "letterhead": "Sunbilby Solar",
+    "date": "02/10/2026",
+    "lines": [
+     {
+      "no": 1,
+      "name": "440W mono panels",
+      "qty": 15,
+      "unit": "ea",
+      "unitPrice": 185,
+      "amount": 2775
+     },
+     {
+      "no": 2,
+      "name": "5kW single phase hybrid inverter",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 1650,
+      "amount": 1650
+     },
+     {
+      "no": 3,
+      "name": "Tin roof mounting kit",
+      "qty": 1,
+      "unit": "kit",
+      "unitPrice": 620,
+      "amount": 620
+     },
+     {
+      "no": 4,
+      "name": "Isolators, cable and switchboard work",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 540,
+      "amount": 540
+     },
+     {
+      "no": 5,
+      "name": "CEC accredited installation",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 1400,
+      "amount": 1400
+     },
+     {
+      "no": 6,
+      "name": "Bird mesh around array",
+      "qty": 28,
+      "unit": "m",
+      "unitPrice": 14,
+      "amount": 392
+     },
+     {
+      "no": 7,
+      "name": "Monitoring dongle",
+      "qty": 1,
+      "unit": "ea",
+      "unitPrice": 110,
+      "amount": 110
+     },
+     {
+      "no": 8,
+      "name": "Grid connection paperwork",
+      "qty": 1,
+      "unit": "lot",
+      "unitPrice": 150,
+      "amount": 150
+     }
+    ],
+    "subtotal": 7637,
+    "tax": 763.7,
+    "total": 8400.7,
+    "notes": [
+     "Price is after STC rebate.",
+     "10 yr workmanship warranty."
+    ],
+    "file": {
+     "author": "Darren K",
+     "creator": "Microsoft Excel",
+     "created": "2026-10-02T21:14:00"
+    }
+   }
+  ]
+ },
+ {
+  "id": "three-59",
+  "lang": "zh",
+  "truth": {
+   "shared": []
+  },
+  "why": "兩家水族維護因市場行情單價相同、合計相同屬巧合，品項寫法與條件完全不同。",
+  "request": "公司大廳魚缸(5尺)\n每月保養",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "魚樂無窮水族館",
+    "date": "115年7月1日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "每月到府保養(換水、刷缸、濾材清洗)",
+      "qty": 2,
+      "unit": "次",
+      "unitPrice": 900,
+      "amount": 1800
+     },
+     {
+      "no": 2,
+      "name": "飼料",
+      "qty": 1,
+      "unit": "罐",
+      "unitPrice": 200,
+      "amount": 200
+     },
+     {
+      "no": 3,
+      "name": "水質調整劑",
+      "qty": 1,
+      "unit": "瓶",
+      "unitPrice": 350,
+      "amount": 350
+     }
+    ],
+    "total": 2350,
+    "notes": [
+     "魚隻死亡不賠償，可代購。"
+    ]
+   },
+   {
+    "id": "B",
+    "letterhead": "深藍水族企業社",
+    "date": "7/3",
+    "lines": [
+     {
+      "no": null,
+      "name": "魚缸清潔維護費(月)",
+      "qty": 1,
+      "unit": "月",
+      "unitPrice": 1600,
+      "amount": 1600
+     },
+     {
+      "no": null,
+      "name": "硝化菌及水質穩定劑",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 400,
+      "amount": 400
+     },
+     {
+      "no": null,
+      "name": "燈管檢查",
+      "qty": 1,
+      "unit": "次",
+      "unitPrice": 0,
+      "amount": 0
+     }
+    ],
+    "total": 2000,
+    "notes": [
+     "月底收款。",
+     "濾材每半年更換另計。"
+    ]
+   },
+   {
+    "id": "C",
+    "letterhead": "珊瑚礁景觀缸",
+    "date": "2026/7/4",
+    "lines": [
+     {
+      "no": 1,
+      "name": "5尺缸月保養",
+      "qty": 1,
+      "unit": "月",
+      "unitPrice": 2500,
+      "amount": 2500
+     },
+     {
+      "no": 2,
+      "name": "過濾棉",
+      "qty": 2,
+      "unit": "片",
+      "unitPrice": 80,
+      "amount": 160
+     },
+     {
+      "no": 3,
+      "name": "硝化菌",
+      "qty": 1,
+      "unit": "瓶",
+      "unitPrice": 250,
+      "amount": 250
+     }
+    ],
+    "subtotal": 2910,
+    "tax": 146,
+    "total": 3056,
+    "notes": [
+     "每月兩次，含耗材。"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "three-60",
+  "lang": "zh",
+  "truth": {
+   "shared": [
+    [
+     "A",
+     "C"
+    ]
+   ]
+  },
+  "why": "活動音響：A、C 同一檔案，檔案屬性作者相同、建立時間相近，內容則改了品名與價格。",
+  "request": "公司尾牙1/23晚上，餐廳包場。\n約200人\n需要音響、麥克風、燈光。",
+  "sheets": [
+   {
+    "id": "A",
+    "letterhead": "聲浪活動企劃社",
+    "date": "115年12月2日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "主喇叭含腳架",
+      "qty": 4,
+      "unit": "支",
+      "unitPrice": 1500,
+      "amount": 6000
+     },
+     {
+      "no": 2,
+      "name": "超低音",
+      "qty": 2,
+      "unit": "支",
+      "unitPrice": 1800,
+      "amount": 3600
+     },
+     {
+      "no": 3,
+      "name": "無線手握麥克風",
+      "qty": 4,
+      "unit": "支",
+      "unitPrice": 600,
+      "amount": 2400
+     },
+     {
+      "no": 4,
+      "name": "數位混音台",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 2500,
+      "amount": 2500
+     },
+     {
+      "no": 5,
+      "name": "LED帕燈",
+      "qty": 12,
+      "unit": "顆",
+      "unitPrice": 300,
+      "amount": 3600
+     },
+     {
+      "no": 6,
+      "name": "音控人員",
+      "qty": 1,
+      "unit": "名",
+      "unitPrice": 3500,
+      "amount": 3500
+     },
+     {
+      "no": 7,
+      "name": "喇叭線材及電源延長",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1200,
+      "amount": 1200
+     },
+     {
+      "no": 8,
+      "name": "追光燈",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 1500,
+      "amount": 1500
+     },
+     {
+      "no": 9,
+      "name": "煙霧機",
+      "qty": 1,
+      "unit": "台",
+      "unitPrice": 800,
+      "amount": 800
+     },
+     {
+      "no": 10,
+      "name": "器材運送",
+      "qty": 1,
+      "unit": "趟",
+      "unitPrice": 2000,
+      "amount": 2000
+     },
+     {
+      "no": 11,
+      "name": "彩排支援",
+      "qty": 2,
+      "unit": "小時",
+      "unitPrice": 800,
+      "amount": 1600
+     },
+     {
+      "no": 12,
+      "name": "筆電播放設備",
+      "qty": 1,
+      "unit": "組",
+      "unitPrice": 1000,
+      "amount": 1000
+     },
+     {
+      "no": 13,
+      "name": "舞台監聽喇叭",
+      "qty": 2,
+      "unit": "支",
+      "unitPrice": 700,
+      "amount": 1400
+     }
+    ],
+    "subtotal": 31100,
+    "tax": 1555,
+    "total": 32655,
+    "notes": [
+     "進場時間下午三點。",
+     "超時每小時1,000元。"
+    ],
+    "file": {
+     "author": "阿宏",
+     "creator": "Microsoft® Word 2019",
+     "created": "2026-12-02T23:05:00"
+    }
+   },
+   {
+    "id": "B",
+    "letterhead": "好聲音樂器行",
+    "date": "115年12月4日",
+    "lines": [
+     {
+      "no": 1,
+      "name": "PA音響系統(200人)",
+      "qty": 1,
+      "unit": "套",
+      "unitPrice": 12000,
+      "amount": 12000
+     },
+     {
+      "no": 2,
+      "name": "無線麥克風",
+      "qty": 6,
+      "unit": "支",
+      "unitPrice": 500,
+      "amount": 3000
+     },
+     {
+      "no": 3,
+      "name": "燈光套組",
+      "qty": 1,
+      "unit": "套",
+      "unitPrice": 6000,
+      "amount": 6000
+     },
+     {
+      "no": 4,
+      "name": "工程人員",
+      "qty": 2,
+      "unit": "人",
+      "unitPrice": 2500,
+      "amount": 5000
+     },
+     {
+      "no": 5,
+      "name": "運費",
+      "qty": 1,
+      "unit": "趟",
+      "unitPrice": 2000,
+      "amount": 2000
+     }
+    ],
+    "subtotal": 28000,
+    "tax": 1400,
+    "total": 29400,
+    "notes": [
+     "訂金50%。"
+    ],
+    "file": {
+     "author": "USER",
+     "creator": "Microsoft® Excel® 2021",
+     "created": "2026-12-04T11:30:00"
+    }
+   },
+   {
+    "id": "C",
+    "letterhead": "星夜燈光音響有限公司",
+    "date": "115年12月3日",
+    "lines": [
+     {
+      "no": null,
+      "name": "全音域喇叭組",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 7200,
+      "amount": 7200
+     },
+     {
+      "no": null,
+      "name": "重低音喇叭",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4200,
+      "amount": 4200
+     },
+     {
+      "no": null,
+      "name": "無線麥克風(4支)",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2800,
+      "amount": 2800
+     },
+     {
+      "no": null,
+      "name": "控台設備",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 3000,
+      "amount": 3000
+     },
+     {
+      "no": null,
+      "name": "舞台燈光",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4500,
+      "amount": 4500
+     },
+     {
+      "no": null,
+      "name": "現場技術人員",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 4000,
+      "amount": 4000
+     },
+     {
+      "no": null,
+      "name": "線材電源",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1500,
+      "amount": 1500
+     },
+     {
+      "no": null,
+      "name": "追蹤燈",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1800,
+      "amount": 1800
+     },
+     {
+      "no": null,
+      "name": "舞台煙機",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1000,
+      "amount": 1000
+     },
+     {
+      "no": null,
+      "name": "貨車運輸",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 2500,
+      "amount": 2500
+     },
+     {
+      "no": null,
+      "name": "彩排",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1800,
+      "amount": 1800
+     },
+     {
+      "no": null,
+      "name": "音樂播放電腦",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1200,
+      "amount": 1200
+     },
+     {
+      "no": null,
+      "name": "返送喇叭",
+      "qty": 1,
+      "unit": "式",
+      "unitPrice": 1600,
+      "amount": 1600
+     }
+    ],
+    "subtotal": 37100,
+    "tax": 1855,
+    "total": 38955,
+    "notes": [
+     "下午三時進場架設。",
+     "逾時另計。"
+    ],
+    "file": {
+     "author": "阿宏",
+     "creator": "Microsoft® Word 2019",
+     "created": "2026-12-02T23:19:00"
+    }
+   }
+  ]
+ }
+]

@@ -1,0 +1,4614 @@
+{
+ "three-09": [
+  {
+   "item": "兒童純棉T恤",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "成人純棉T恤(老師)",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "胸前網版印刷",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "製版費",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "姓名貼燙印",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "個別分裝袋",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     5
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "打樣",
+   "lines": {
+    "A": [
+     6
+    ],
+    "B": [
+     6
+    ],
+    "C": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "運費",
+   "lines": {
+    "A": [
+     7
+    ],
+    "B": [
+     7
+    ],
+    "C": [
+     7
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-11": [
+  {
+   "item": "出勤檢查",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "HB-3060 下火加熱管",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "固態繼電器 40A",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "耐高溫線材換新",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "維修工時",
+   "lines": {
+    "A": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "拆裝測試工資",
+   "lines": {
+    "B": [
+     4
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-10": [
+  {
+   "item": "48-port PoE switch",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "install switch",
+   "lines": {
+    "A": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "cable management bars",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "patch cables",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "rack tidy",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-07": [
+  {
+   "item": "三道濾心更換",
+   "lines": {
+    "A": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "機台清潔消毒",
+   "lines": {
+    "A": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "到府服務費",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "濾心組(PP+活性碳+樹脂)",
+   "lines": {
+    "B": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "保養工資",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "水質檢測",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-06": [
+  {
+   "item": "電梯定期保養",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "安全檢查代辦",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "緊急對講機測試",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "緊急照明電池更換",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-01": [
+  {
+   "item": "Lunch service",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Fruit platters",
+   "lines": {
+    "A": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Delivery",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Bottled water",
+   "lines": {
+    "A": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Disposable chafers & cutlery",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Cold drinks",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Cookie tray",
+   "lines": {
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-12": [
+  {
+   "item": "Moisture testing",
+   "lines": {
+    "A": [
+     0
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Concrete grinding",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Crack and joint filling",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Epoxy basecoat",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Polyaspartic topcoat",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Step riser coating",
+   "lines": {
+    "A": [
+     5
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Oil stain degreasing",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-02": [
+  {
+   "item": "季節性消毒",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "鼠餌站設置",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "蟑螂防治",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-05": [
+  {
+   "item": "壁掛式室內機清洗",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "吊隱式室內機清洗",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "室外機高壓清洗",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "排水管疏通",
+   "lines": {
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-04": [
+  {
+   "item": "Painting labour",
+   "lines": {
+    "A": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Paint supply",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Dust sheets and tape",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Hall walls",
+   "lines": {
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Lounge walls and ceiling",
+   "lines": {
+    "B": [
+     1,
+     2
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Kids room walls",
+   "lines": {
+    "B": [
+     3
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Caulking and prep",
+   "lines": {
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-03": [
+  {
+   "item": "window supply",
+   "lines": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "cills and trims",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "FENSA registration",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     7
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "skip container",
+   "lines": {
+    "A": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "removal of old frames",
+   "lines": {
+    "B": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "window boards",
+   "lines": {
+    "B": [
+     5
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "trickle vents",
+   "lines": {
+    "B": [
+     6
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "make good plaster reveals",
+   "lines": {
+    "B": [
+     8
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "lead flashing",
+   "lines": {
+    "B": [
+     9
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "restrictor hinges",
+   "lines": {
+    "B": [
+     10
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "silicone and external sealing",
+   "lines": {
+    "B": [
+     11
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "sheeting and protection",
+   "lines": {
+    "B": [
+     12
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-13": [
+  {
+   "item": "大型盆栽租賃",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "小品盆栽",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "到府養護",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-16": [
+  {
+   "item": "event coverage",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "second shooter",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "editing & colour grading",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "private web gallery",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "rush preview set",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "USB of full-resolution files",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-17": [
+  {
+   "item": "Hedge cutting",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Lawn renovation",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Lavender Hidcote",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Hebe shrubs",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Carex Evergold",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Bark mulch",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     5
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-15": [
+  {
+   "item": "官網改版",
+   "lines": {
+    "A": [
+     0,
+     1,
+     2
+    ],
+    "B": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "主機網域",
+   "lines": {
+    "A": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "年度維護",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "教育訓練",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-14": [
+  {
+   "item": "front bay shutters",
+   "lines": {
+    "A": [
+     0,
+     2,
+     3
+    ],
+    "B": [
+     0,
+     2,
+     3
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "bedroom shutters",
+   "lines": {
+    "A": [
+     1,
+     4
+    ],
+    "B": [
+     1,
+     4
+    ],
+    "C": [
+     1,
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "installation work",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     5
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-21": [
+  {
+   "item": "地下水塔清洗",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "頂樓水塔清洗",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "水質檢驗",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "馬達檢查",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-18": [
+  {
+   "item": "A5 flyers double sided",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ],
+    "D": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "A2 posters",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ],
+    "D": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Pull up banners",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ],
+    "D": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Delivery",
+   "lines": {
+    "A": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Proof",
+   "lines": {
+    "A": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Setup",
+   "lines": {
+    "D": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-20": [
+  {
+   "item": "remove old gutters and fascias",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "new fascia and soffit boards",
+   "lines": {
+    "A": [
+     1,
+     4
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "supply & fit uPVC roofline",
+   "lines": {
+    "A": [
+     2,
+     3
+    ],
+    "B": [
+     2,
+     3
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "tower hire",
+   "lines": {
+    "B": [
+     4
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "waste removal",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-22": [
+  {
+   "item": "監視 攝影機",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "錄影 主機",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "監控 硬碟",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     4
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "PoE 交換器",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "配線 施工",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-19": [
+  {
+   "item": "Board accommodation meals",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Coach transport",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Activity guide",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Administration fees",
+   "lines": {
+    "A": [
+     3
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Staff places",
+   "lines": {
+    "B": [
+     1
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Activity sessions",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-23": [
+  {
+   "item": "weekly clean",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "pool chemicals",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "filter check",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-08": [
+  {
+   "item": "mesh chair",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "arm upgrade",
+   "lines": {
+    "A": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "delivery and assembly",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     2,
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "disposal of packaging",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-29": [
+  {
+   "item": "ViewStar PX-750 投影機",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "100吋電動布幕",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "吊架及HDMI線",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2,
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "安裝",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-28": [
+  {
+   "item": "Moving job",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Stair fee",
+   "lines": {
+    "A": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Travel fee",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Packing materials",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-24": [
+  {
+   "item": "Supply install System 3 aircon",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Replace piping and trunking",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Chemical flush of retained drain",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Remove & dispose old system",
+   "lines": {
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Drain pipe replacement",
+   "lines": {
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Vacuum and testing",
+   "lines": {
+    "B": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-27": [
+  {
+   "item": "front and rear scaffold",
+   "lines": {
+    "A": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "tin hat",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "weekly inspection tags",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "front scaffold",
+   "lines": {
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "rear scaffold",
+   "lines": {
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "delivery and collection",
+   "lines": {
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-26": [
+  {
+   "item": "鏽蝕處理",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "螺絲頭及接縫補強",
+   "lines": {
+    "A": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "隔熱防水塗料",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0,
+     1,
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "排水天溝清理",
+   "lines": {
+    "A": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "高空作業",
+   "lines": {
+    "B": [
+     2
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "屋面清洗",
+   "lines": {
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-35": [
+  {
+   "item": "Fascia sign",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Vinyl graphics",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Hanging sign",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Installation",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-38": [
+  {
+   "item": "Design and drawings",
+   "lines": {
+    "A": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Reception counter",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "LED plinth lighting",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Installation",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Cable management and grommets",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-34": [
+  {
+   "item": "Carpet removal",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Underlay supply and lay",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Wool carpet",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Door trims",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Stairs",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Tip fees",
+   "lines": {
+    "A": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Gripper and adhesive",
+   "lines": {
+    "A": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Gripper rods",
+   "lines": {
+    "B": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Dispose of old underlay",
+   "lines": {
+    "B": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Furniture moving",
+   "lines": {
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Floor levelling compound",
+   "lines": {
+    "C": [
+     6
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-37": [
+  {
+   "item": "Climbers and groundsman",
+   "lines": {
+    "A": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Waste removal",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Stump grinding",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Beech crown reduction",
+   "lines": {
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Conifer removal",
+   "lines": {
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-30": [
+  {
+   "item": "漏水檢測",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "浴室打除",
+   "lines": {
+    "A": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "防水工程",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "磁磚鋪貼",
+   "lines": {
+    "A": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "排水管更換",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "高壓灌注止漏",
+   "lines": {
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "浴缸矽利康重打",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "天花板油漆修復",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-31": [
+  {
+   "item": "封面",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "內頁",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "騎馬釘裝訂",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "打樣",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-25": [
+  {
+   "item": "太陽能熱水系統",
+   "lines": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0
+    ],
+    "D": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "系統安裝",
+   "lines": {
+    "A": [
+     2,
+     3
+    ],
+    "B": [
+     2
+    ],
+    "D": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "智慧控制器",
+   "lines": {
+    "B": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "電熱輔助加熱器",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "屋頂支架",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "吊車服務",
+   "lines": {
+    "D": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-39": [
+  {
+   "item": "PA for main arena",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "radio mics",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "someone to operate",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "generator hire",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "fuel supply",
+   "lines": {
+    "B": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "travel mileage",
+   "lines": {
+    "B": [
+     5
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-40": [
+  {
+   "item": "deck oven",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "oven stand",
+   "lines": {
+    "A": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "oven canopy hood",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "oven installation",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "oven warranty",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "oven delivery",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-47": [
+  {
+   "item": "Lap panel 6ft x 5ft",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Concrete slotted post 8ft",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Concrete gravel board 6ft",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Postmix",
+   "lines": {
+    "A": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Labour and removal",
+   "lines": {
+    "A": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Installation",
+   "lines": {
+    "B": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Waste",
+   "lines": {
+    "B": [
+     4
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-45": [
+  {
+   "item": "servicing per unit per visit",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "transport per visit",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "chemical wash",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1,
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-33": [
+  {
+   "item": "舊地毯拆除清運",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "尼龍方塊地毯 50x50",
+   "lines": {
+    "A": [
+     1,
+     3
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     1,
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "水性感壓膠",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "收邊壓條",
+   "lines": {
+    "A": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "地面清潔整平",
+   "lines": {
+    "A": [
+     5
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "踢腳板更新",
+   "lines": {
+    "A": [
+     6
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "辦公桌椅搬移復位",
+   "lines": {
+    "A": [
+     7
+    ],
+    "C": [
+     7
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-32": [
+  {
+   "item": "遮光落地簾",
+   "lines": {
+    "A": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "遮光捲簾",
+   "lines": {
+    "A": [
+     1
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "配件工資",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "蛇形簾(遮光)",
+   "lines": {
+    "B": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "羅馬簾",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "捲簾",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "軌道",
+   "lines": {
+    "B": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "安裝",
+   "lines": {
+    "B": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "舊簾拆除",
+   "lines": {
+    "B": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "雙層簾(遮光布+紗)",
+   "lines": {
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "遮光簾",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-36": [
+  {
+   "item": "昇降平台車台班",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "招牌拆除",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "磁磚剝落修補",
+   "lines": {
+    "A": [
+     2,
+     3,
+     4
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "安全圍籬",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "蜘蛛人繩索作業",
+   "lines": {
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-41": [
+  {
+   "item": "電視櫃 240",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "衣櫃 180×240",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "書櫃 120×200",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "五金 緩衝鉸鍊",
+   "lines": {
+    "A": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "運送 安裝",
+   "lines": {
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-46": [
+  {
+   "item": "記帳服務費",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "營業稅申報",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "扣繳憑單",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "年度結算",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-43": [
+  {
+   "item": "平面攝影加錄影",
+   "lines": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "交通費",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "相本 10x10",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "快剪快播",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "外拍迎娶加時",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-44": [
+  {
+   "item": "data points to desks",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Ceiling AP drops",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "12U wall cabinet",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "24-way patch panel",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "cable containment",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "testing labelling",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     5
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "1U brush",
+   "lines": {
+    "A": [
+     6
+    ],
+    "B": [
+     6
+    ],
+    "C": [
+     7
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "6-way PDU",
+   "lines": {
+    "A": [
+     7
+    ],
+    "B": [
+     7
+    ],
+    "C": [
+     8
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Podium steps hire",
+   "lines": {
+    "A": [
+     8
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "access equipment",
+   "lines": {
+    "B": [
+     8
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "patch leads",
+   "lines": {
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Ceiling access equipment",
+   "lines": {
+    "C": [
+     6
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-48": [
+  {
+   "item": "葷便當",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "素便當",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "附飲料",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "附湯",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "運費",
+   "lines": {
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-50": [
+  {
+   "item": "Navy polo",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Left chest embroidery",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Logo digitising",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "Navy cap",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Delivery carriage",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-52": [
+  {
+   "item": "巴士租賃",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "旅客保險",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "過路停車費",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "司機住宿",
+   "lines": {
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-56": [
+  {
+   "item": "wall canopy",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "baffle filters",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "in-line centrifugal fan",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "galvanised ductwork",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "fan speed controller",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "installation 2 engineers",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "exterior weather louvre",
+   "lines": {
+    "A": [
+     6
+    ],
+    "B": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "core hole",
+   "lines": {
+    "A": [
+     7
+    ],
+    "B": [
+     7
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "anti-vibration mounts",
+   "lines": {
+    "A": [
+     8
+    ],
+    "B": [
+     8
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "removal of old canopy",
+   "lines": {
+    "A": [
+     9
+    ],
+    "B": [
+     9
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "grease-rated access panel",
+   "lines": {
+    "A": [
+     10
+    ],
+    "B": [
+     10
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "airflow test",
+   "lines": {
+    "A": [
+     11
+    ],
+    "B": [
+     11
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-42": [
+  {
+   "item": "water change",
+   "lines": {
+    "A": [
+     0
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "filter service",
+   "lines": {
+    "A": [
+     1
+    ],
+    "C": [
+     2
+    ],
+    "D": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "algae check",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "call-out allowance",
+   "lines": {
+    "A": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "monthly service",
+   "lines": {
+    "B": [
+     0
+    ],
+    "D": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "deep clean",
+   "lines": {
+    "B": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "test kit refills",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "water testing",
+   "lines": {
+    "D": [
+     1
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-55": [
+  {
+   "item": "bookkeeping payroll BAS",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0,
+     1,
+     2
+    ],
+    "C": [
+     0,
+     1,
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "Xero setup",
+   "lines": {
+    "A": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "year-end pack",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "data migration",
+   "lines": {
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-57": [
+  {
+   "item": "搬家基本車資",
+   "lines": {
+    "A": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "搬運人員",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "鋼琴搬運(直立式)",
+   "lines": {
+    "A": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "包裝耗材",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "貨車 3.5T",
+   "lines": {
+    "B": [
+     1
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "家具拆裝",
+   "lines": {
+    "B": [
+     3
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "二樓搬上費",
+   "lines": {
+    "B": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-58": [
+  {
+   "item": "440W solar panels",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "5kW hybrid inverter",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "roof mounting kit",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "electrical balance of system",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "installation labour",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "bird mesh",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     5
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "monitoring module",
+   "lines": {
+    "A": [
+     6
+    ],
+    "B": [
+     6
+    ],
+    "C": [
+     6
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "grid application paperwork",
+   "lines": {
+    "A": [
+     7
+    ],
+    "B": [
+     7
+    ],
+    "C": [
+     7
+    ]
+   },
+   "asked": true
+  }
+ ],
+ "three-54": [
+  {
+   "item": "帳篷 租借",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "長桌 租借",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "塑膠椅 租借",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "運費 來回",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "搬運 工資",
+   "lines": {
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-51": [
+  {
+   "item": "舊有隔間拆除",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "輕鋼架隔間",
+   "lines": {
+    "A": [
+     1
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "礦纖天花版",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "油漆粉刷",
+   "lines": {
+    "A": [
+     3
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "廢棄物清運",
+   "lines": {
+    "A": [
+     4
+    ],
+    "B": [
+     4
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "門扇安裝",
+   "lines": {
+    "A": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "開關插座移位",
+   "lines": {
+    "A": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "保護工程",
+   "lines": {
+    "A": [
+     7
+    ],
+    "B": [
+     8
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "清潔",
+   "lines": {
+    "A": [
+     8
+    ],
+    "B": [
+     9
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "矽酸鈣板封板(單面)",
+   "lines": {
+    "B": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "隔音棉填充",
+   "lines": {
+    "B": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "燈具開孔",
+   "lines": {
+    "B": [
+     7
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "門框補強",
+   "lines": {
+    "B": [
+     10
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "矽利康收邊",
+   "lines": {
+    "B": [
+     11
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "天花板維修孔",
+   "lines": {
+    "B": [
+     12
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "現場監工管理",
+   "lines": {
+    "B": [
+     13
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "舊有隔間拆除＋廢棄物清運",
+   "lines": {
+    "C": [
+     0
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "水電配合",
+   "lines": {
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-49": [
+  {
+   "item": "電動鐵捲門整組",
+   "lines": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     1,
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "遙控組",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "拆舊、安裝",
+   "lines": {
+    "A": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "舊門拆除",
+   "lines": {
+    "B": [
+     1
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "防夾感應",
+   "lines": {
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "安裝工資",
+   "lines": {
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-60": [
+  {
+   "item": "喇叭系統",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "低音喇叭",
+   "lines": {
+    "A": [
+     1
+    ],
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "無線麥克風",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "混音台",
+   "lines": {
+    "A": [
+     3
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "燈光設備",
+   "lines": {
+    "A": [
+     4,
+     7
+    ],
+    "B": [
+     2
+    ],
+    "C": [
+     4,
+     7
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "現場技術人員",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "線材電源",
+   "lines": {
+    "A": [
+     6
+    ],
+    "C": [
+     6
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "煙霧機",
+   "lines": {
+    "A": [
+     8
+    ],
+    "C": [
+     8
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "運輸服務",
+   "lines": {
+    "A": [
+     9
+    ],
+    "B": [
+     4
+    ],
+    "C": [
+     9
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "彩排支援",
+   "lines": {
+    "A": [
+     10
+    ],
+    "C": [
+     10
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "播放設備",
+   "lines": {
+    "A": [
+     11
+    ],
+    "C": [
+     11
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "舞台監聽喇叭",
+   "lines": {
+    "A": [
+     12
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "返送喇叭",
+   "lines": {
+    "C": [
+     12
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-59": [
+  {
+   "item": "每月保養",
+   "lines": {
+    "A": [
+     0
+    ],
+    "B": [
+     0
+    ],
+    "C": [
+     0
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "飼料",
+   "lines": {
+    "A": [
+     1
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "水質調整劑",
+   "lines": {
+    "A": [
+     2
+    ],
+    "B": [
+     1
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "燈管檢查",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "過濾棉",
+   "lines": {
+    "C": [
+     1
+    ]
+   },
+   "asked": false
+  }
+ ],
+ "three-53": [
+  {
+   "item": "換沙",
+   "lines": {
+    "A": [
+     0,
+     1
+    ],
+    "B": [
+     0,
+     1
+    ],
+    "C": [
+     0,
+     1
+    ]
+   },
+   "asked": true
+  },
+  {
+   "item": "透水布",
+   "lines": {
+    "A": [
+     2
+    ],
+    "C": [
+     3
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "邊框護條更換",
+   "lines": {
+    "A": [
+     3
+    ],
+    "C": [
+     2
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "砂質檢驗",
+   "lines": {
+    "A": [
+     4
+    ],
+    "C": [
+     5
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "施工人工",
+   "lines": {
+    "A": [
+     5
+    ],
+    "B": [
+     3
+    ],
+    "C": [
+     4
+    ]
+   },
+   "asked": false
+  },
+  {
+   "item": "現場整理",
+   "lines": {
+    "B": [
+     2
+    ]
+   },
+   "asked": false
+  }
+ ]
+}

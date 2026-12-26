@@ -1,0 +1,27 @@
+{
+  // AWS Amplify Gen 3. Keys follow the Amplify user guide and .claude/skills/aws-amplify.
+  "name": "in-triplicate",
+
+  "deploy": {
+    "install": "npm ci",
+    "build": "npm run build",
+    "output_directory": ".amplify"
+  },
+
+  // Free Basic plan: 1 capacity unit and 1 day of backups are the caps.
+  // There are no accounts here, so sign-up is switched off.
+  "backend": {
+    "database": {
+      "maxBackendCapacityUnits": 1,
+      "backupRetentionDays": 1
+    },
+    "auth": {
+      "emailAndPassword": { "enabled": true, "disableSignUp": true }
+    }
+  },
+
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}

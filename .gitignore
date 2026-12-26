@@ -1,0 +1,11 @@
+node_modules/
+.svelte-kit/
+.amplify/
+build/
+.env
+.env.*
+!.env.example
+.secrets/
+amplify.local.json
+bench/tmp/
+static/pdfjs/

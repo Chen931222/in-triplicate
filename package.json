@@ -1,0 +1,42 @@
+{
+  "name": "in-triplicate",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "prebuild": "node scripts/copy-cmaps.mjs",
+    "predev": "node scripts/copy-cmaps.mjs"
+  },
+  "devDependencies": {
+    "@aws-amplifygen3/adapter-sveltekit": "^1.0.1",
+    "@electric-sql/pglite": "^0.6.4",
+    "@sveltejs/kit": "^3.7.0",
+    "@sveltejs/ts-content-mapper": "^0.2.2",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@types/node": "^26.6.12",
+    "svelte": "^5.63.0",
+    "svelte-check": "^4.8.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "@aws-amplifygen3/backend-client-js": "^1.0.0",
+    "@aws-sdk/client-bedrock-runtime": "^3.1197.0",
+    "@aws-sdk/credential-providers": "^3.1197.0",
+    "@fontsource/chocolate-classical-sans": "^6.0.0",
+    "@fontsource/courier-prime": "^6.0.0",
+    "@fontsource/dela-gothic-one": "^6.0.0",
+    "@fontsource/fusion-pixel-12px-monospaced-tc": "^6.0.0",
+    "@fontsource/iansui": "^6.0.0",
+    "@fontsource/schibsted-grotesk": "^6.0.0",
+    "pdfjs-dist": "^6.5.438"
+  }
+}

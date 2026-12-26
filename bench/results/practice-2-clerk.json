@@ -1,0 +1,5658 @@
+{
+ "two-01": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "rodent control and exclusion",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      2
+     ],
+     "B": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "C": [
+      0,
+      1,
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "2 mesh pieces to air bricks",
+    "in100": 8,
+    "quotes": {
+     "A": "Stainless mesh, 2 no. damaged air vents by drainpipe",
+     "B": "Mesh to broken air brick beside downpipe | 2 ea"
+    }
+   },
+   {
+    "what": "0.92 m door strip",
+    "in100": 12,
+    "quotes": {
+     "A": "Door bristle seal to back store (0.92 m)",
+     "B": "Proof gap under rear store door with brush strip, 920mm | 1 ea"
+    }
+   },
+   {
+    "what": "4 visits",
+    "in100": 45,
+    "quotes": {
+     "A": "Rodent control programme (4 visits incl. baiting)",
+     "B": "Baiting, per visit | 4 visit"
+    }
+   }
+  ]
+ },
+ "two-04": {
+  "oddities": [
+   {
+    "written": "處裡",
+    "meant": "處理"
+   }
+  ],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": false,
+    "lines": {
+     "B": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "排水孔加強處理",
+    "in100": 3,
+    "quotes": {
+     "A": "排水孔加強處理 | 4 處",
+     "C": "排水孔加強處裡 | 4 處"
+    }
+   }
+  ]
+ },
+ "two-05": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "inverter",
+    "in100": 8,
+    "quotes": {
+     "A": "變頻冷暖分離式",
+     "B": "一級變頻冷專"
+    }
+   },
+   {
+    "what": "validity period",
+    "in100": 35,
+    "quotes": {
+     "A": "本估價單有效期限為15天",
+     "B": "本估價單有效期限為15天"
+    }
+   },
+   {
+    "what": "tax included",
+    "in100": 45,
+    "quotes": {
+     "A": "以上報價含稅",
+     "B": "以上報價含稅"
+    }
+   },
+   {
+    "what": "thank you note",
+    "in100": 40,
+    "quotes": {
+     "A": "謝謝惠顧",
+     "B": "謝謝惠顧"
+    }
+   }
+  ]
+ },
+ "two-02": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [],
+     "B": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "C": [
+      3,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      5
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": false,
+    "lines": {
+     "A": [
+      0,
+      1,
+      4
+     ],
+     "B": [
+      0,
+      6
+     ],
+     "C": [
+      0,
+      6
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "250L HWS model 491250",
+    "in100": 3,
+    "quotes": {
+     "B": "Supply 250L electric storage HWS (Rheem 491250)",
+     "C": "New storage hot water unit 250L (491250)"
+    }
+   },
+   {
+    "what": "Quote validity 14 days",
+    "in100": 12,
+    "quotes": {
+     "B": "Quote valid 14 days.",
+     "C": "This estimate is open for 14 days."
+    }
+   },
+   {
+    "what": "Excludes wall/tile making good",
+    "in100": 15,
+    "quotes": {
+     "B": "Wall patching and tiling not included.",
+     "C": "Excludes making good of walls and tiles."
+    }
+   },
+   {
+    "what": "AS/NZS 3500 compliance",
+    "in100": 45,
+    "quotes": {
+     "B": "All work to AS/NZS 3500.",
+     "C": "Work complies with AS/NZS 3500."
+    }
+   },
+   {
+    "what": "Drain down and isolation",
+    "in100": 50,
+    "quotes": {
+     "B": "Drain down system and isolate",
+     "C": "Isolation / drain down"
+    }
+   },
+   {
+    "what": "Basin waste relocation ~600mm",
+    "in100": 55,
+    "quotes": {
+     "B": "Relocate basin waste and supply 600mm",
+     "C": "Basin relocation approx 600 mm incl. waste"
+    }
+   },
+   {
+    "what": "15mm copper pipe 7 m",
+    "in100": 60,
+    "quotes": {
+     "B": "15mm copper pipe and fittings | 7 m",
+     "C": "Pipe & fittings (15 mm Cu) | 7 metres"
+    }
+   }
+  ]
+ },
+ "two-06": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "雷射複合機 MF-4570dn | 2 台",
+    "asked": false,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "原廠碳粉匣 | 4 支",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "移動式機台櫃 | 2 座",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "到府安裝 | 1 式",
+    "asked": false,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "delivery time",
+    "in100": 40,
+    "quotes": {
+     "A": "下單後5日",
+     "B": "約一週交貨"
+    }
+   },
+   {
+    "what": "one-year on-site warranty",
+    "in100": 60,
+    "quotes": {
+     "A": "一年到府",
+     "B": "一年到府保固"
+    }
+   }
+  ]
+ },
+ "two-07": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "獎座",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "獎牌",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "刻字",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "packaging type",
+    "in100": 35,
+    "quotes": {
+     "A": "外箱包裝",
+     "B": "紙箱裝運"
+    }
+   },
+   {
+    "what": "delivery time after proof",
+    "in100": 40,
+    "quotes": {
+     "A": "校稿確認後10天交貨。",
+     "B": "文稿核對無誤後約十天出貨。"
+    }
+   }
+  ]
+ },
+ "two-03": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "painting whole interior",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      1,
+      2
+     ],
+     "B": [
+      0,
+      1
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "furniture protection/covering",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Hongpai latex paint used",
+    "in100": 8,
+    "quotes": {
+     "A": "乳膠漆使用虹牌",
+     "B": "漆料：虹牌乳膠漆"
+    }
+   },
+   {
+    "what": "First two colours free, each extra colour costs 500",
+    "in100": 12,
+    "quotes": {
+     "A": "顏色可挑二色，第三色起每色加500",
+     "B": "兩色內免費，多一色加500元"
+    }
+   },
+   {
+    "what": "Work duration about 4 days",
+    "in100": 55,
+    "quotes": {
+     "A": "工期約4天",
+     "B": "約四天完工"
+    }
+   },
+   {
+    "what": "Furniture protection provided",
+    "in100": 60,
+    "quotes": {
+     "A": "家具覆蓋保護",
+     "B": "防護"
+    }
+   },
+   {
+    "what": "Living‑dining area: 28 坪 walls and 11 坪 ceiling",
+    "in100": 85,
+    "quotes": {
+     "A": "客餐廳牆面批土打磨 | 28 坪; 客餐廳天花板 | 11 坪",
+     "B": "客廳餐廳(牆28坪+頂11坪) | 1 式"
+    }
+   },
+   {
+    "what": "Three bedrooms walls total 36 坪",
+    "in100": 85,
+    "quotes": {
+     "A": "三間房間牆面 | 36 坪",
+     "B": "房間x3 牆面36坪 | 1 式"
+    }
+   }
+  ]
+ },
+ "two-08": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "名片",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "DM A4 雙面 2000 張",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "易拉展 2 組",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "no returns clause",
+    "in100": 12,
+    "quotes": {
+     "B": "恕不退換。",
+     "C": "恕不退換。"
+    }
+   }
+  ]
+ },
+ "two-09": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "setup day before",
+    "in100": 30,
+    "quotes": {
+     "A": "11/13搭設",
+     "B": "前一天下午進場搭設"
+    }
+   },
+   {
+    "what": "damage compensation",
+    "in100": 35,
+    "quotes": {
+     "A": "物品遺失損壞照價賠償",
+     "B": "損壞照價賠償"
+    }
+   },
+   {
+    "what": "3x3 meter tent",
+    "in100": 40,
+    "quotes": {
+     "A": "歐式帳3x3",
+     "B": "帳篷3×3米"
+    }
+   }
+  ]
+ },
+ "two-11": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "A General office areas (nightly)",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "item": "B Washrooms (nightly)",
+    "asked": true,
+    "lines": {
+     "A": [
+      1,
+      1
+     ]
+    }
+   },
+   {
+    "item": "C Kitchenette (nightly)",
+    "asked": true,
+    "lines": {
+     "A": [
+      2,
+      2
+     ]
+    }
+   },
+   {
+    "item": "D Carpets deep clean (annual)",
+    "asked": true,
+    "lines": {
+     "A": [
+      3,
+      3
+     ]
+    }
+   },
+   {
+    "item": "E Internal glass (monthly)",
+    "asked": true,
+    "lines": {
+     "A": [
+      4,
+      4
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Carpet deep clean visits",
+    "in100": 2,
+    "quotes": {
+     "A": "1 visit",
+     "B": "1 visit"
+    }
+   },
+   {
+    "what": "Price fixed period",
+    "in100": 55,
+    "quotes": {
+     "A": "Prices fixed for 12 months.",
+     "B": "Prices fixed for 12 months."
+    }
+   },
+   {
+    "what": "Contract length per service",
+    "in100": 70,
+    "quotes": {
+     "A": "12 month",
+     "B": "12 month"
+    }
+   }
+  ]
+ },
+ "two-10": {
+  "oddities": [
+   {
+    "written": "recomended",
+    "meant": "recommended"
+   }
+  ],
+  "groups": [
+   {
+    "item": "chemical wash",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ],
+     "D": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "gas check/top up",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      1
+     ],
+     "D": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "transport",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "90-day warranty",
+    "in100": 10,
+    "quotes": {
+     "A": "90 days warranty on leakage.",
+     "C": "90 days warranty."
+    }
+   },
+   {
+    "what": "Gas top up",
+    "in100": 40,
+    "quotes": {
+     "A": "Check and top up gas",
+     "B": "Gas top up R410A (if required)",
+     "D": "Gas topup"
+    }
+   },
+   {
+    "what": "30-day warranty",
+    "in100": 50,
+    "quotes": {
+     "B": "30 days workmanship warranty.",
+     "D": "30 days warranty."
+    }
+   },
+   {
+    "what": "Payment upon completion",
+    "in100": 60,
+    "quotes": {
+     "A": "Payment upon completion.",
+     "B": "Payment upon completion via PayNow."
+    }
+   }
+  ]
+ },
+ "two-12": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "translation of contract and annexes",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "item": "certified copy / certification",
+    "asked": true,
+    "lines": {
+     "A": [
+      1,
+      2,
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Annex 2 page 4 missing",
+    "in100": 2,
+    "quotes": {
+     "B": "p.4 of the second annex is missing in the file received.",
+     "C": "Annex 2 page 4 appears to be missing from the scan, please resend."
+    }
+   },
+   {
+    "what": "Turnaround about one week",
+    "in100": 45,
+    "quotes": {
+     "B": "Turnaround one week.",
+     "C": "Delivery 6 working days."
+    }
+   }
+  ]
+ },
+ "two-15": {
+  "oddities": [
+   {
+    "written": "cieling",
+    "meant": "ceiling"
+   }
+  ],
+  "groups": [
+   {
+    "item": "Hallway walls and ceiling",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "Stairwell walls",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "All woodwork on landing",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "Front door both sides",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "paint included",
+    "in100": 45,
+    "quotes": {
+     "A": "Includes paint and filler.",
+     "C": "All paint included (Dulux Trade)."
+    }
+   }
+  ]
+ },
+ "two-14": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "stump handling",
+    "in100": 12,
+    "quotes": {
+     "B": "stump left low",
+     "C": "Stump grinding - optional"
+    }
+   },
+   {
+    "what": "site permission check",
+    "in100": 25,
+    "quotes": {
+     "A": "Conservation area check included.",
+     "B": "Subject to any TPO being checked first."
+    }
+   },
+   {
+    "what": "waste disposal",
+    "in100": 70,
+    "quotes": {
+     "A": "Chip and remove arisings",
+     "B": "Green waste disposal"
+    }
+   }
+  ]
+ },
+ "two-13": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0,
+      1
+     ],
+     "C": [
+      0
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "water damage exclusion",
+    "in100": 3,
+    "quotes": {
+     "B": "Excludes damage caused by water ingress from the lift pit drain.",
+     "C": "Water damage originating from pit drainage is not covered."
+    }
+   },
+   {
+    "what": "parts over $200 quoted separately",
+    "in100": 4,
+    "quotes": {
+     "A": "Spare parts chargeable.",
+     "B": "Parts above S$200 quoted separately.",
+     "C": "Components costing more than $200 will be quoted for your approval."
+    }
+   },
+   {
+    "what": "quarterly payment in advance",
+    "in100": 10,
+    "quotes": {
+     "B": "Payment quarterly in advance.",
+     "C": "Billing: quarterly, payable ahead."
+    }
+   },
+   {
+    "what": "offer validity period",
+    "in100": 12,
+    "quotes": {
+     "B": "Validity 60 days.",
+     "C": "Offer holds 2 months."
+    }
+   },
+   {
+    "what": "after‑hours/emergency callout coverage",
+    "in100": 45,
+    "quotes": {
+     "A": "After-hours callout, per occasion",
+     "B": "24/7 callout cover, response within 60 min",
+     "C": "Emergency attendance, 24 hours (incl.)"
+    }
+   },
+   {
+    "what": "monthly maintenance for two lifts",
+    "in100": 50,
+    "quotes": {
+     "A": "Monthly maintenance, 2 lifts",
+     "C": "Comprehensive servicing package for 2 nos. lifts (monthly)"
+    }
+   },
+   {
+    "what": "annual load test with PE endorsement",
+    "in100": 55,
+    "quotes": {
+     "A": "Load test by third party, billed at cost.",
+     "B": "Annual load test and PE certification support",
+     "C": "Yearly testing & PE endorsement assistance"
+    }
+   }
+  ]
+ },
+ "two-17": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "sandwiches",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "fruit",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "gluten free",
+    "asked": true,
+    "lines": {
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "vegan",
+    "asked": true,
+    "lines": {
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "orange juice",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "napkins and plates",
+    "asked": false,
+    "lines": {
+     "A": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "delivery",
+    "asked": false,
+    "lines": {
+     "C": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "delivery provided",
+    "in100": 40,
+    "quotes": {
+     "B": "Delivery free within 5 miles.",
+     "C": "Delivery"
+    }
+   }
+  ]
+ },
+ "two-19": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "computer unit i5-14400/16G/512G SSD with Windows 11 Pro",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "24\" IPS monitor (incl. HDMI cable)",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "old machine data wiping and recycling",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "keyboard and mouse set (wired USB)",
+    "asked": false,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "classroom network cable (Cat6, 2 m)",
+    "asked": false,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "16‑port Gigabit switch",
+    "asked": false,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      5
+     ]
+    }
+   },
+   {
+    "item": "6‑outlet 3 m extension cord",
+    "asked": false,
+    "lines": {
+     "A": [
+      6
+     ],
+     "B": [
+      6
+     ]
+    }
+   },
+   {
+    "item": "broadcast teaching software license",
+    "asked": false,
+    "lines": {
+     "A": [
+      7
+     ],
+     "B": [
+      7
+     ]
+    }
+   },
+   {
+    "item": "system image delivery and configuration",
+    "asked": false,
+    "lines": {
+     "A": [
+      8
+     ],
+     "B": [
+      8
+     ]
+    }
+   },
+   {
+    "item": "on‑site warranty repair service",
+    "asked": false,
+    "lines": {
+     "A": [
+      9
+     ],
+     "B": [
+      9
+     ]
+    }
+   }
+  ],
+  "details": []
+ },
+ "two-20": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "wardrobe",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ],
+     "D": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "painting",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "installation",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "design",
+    "asked": false,
+    "lines": {
+     "A": [
+      0
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "installation time",
+    "in100": 2,
+    "quotes": {
+     "A": "1 day",
+     "C": "1"
+    }
+   }
+  ]
+ },
+ "two-18": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "swing chains",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "wet pour repair",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1,
+      2
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "gate closer",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "sleeper edging",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "sleeper length",
+    "in100": 3,
+    "quotes": {
+     "A": "Sleepers | 9 m",
+     "B": "Renew timber sleeper edging | 9 lm"
+    }
+   },
+   {
+    "what": "swing chain quantity",
+    "in100": 8,
+    "quotes": {
+     "A": "Chains to swings x4",
+     "B": "Replace swing chain sets, galv. short link | 4 set"
+    }
+   },
+   {
+    "what": "gate closer replacement",
+    "in100": 12,
+    "quotes": {
+     "A": "Gate closer replacement",
+     "B": "Adjust/replace gate closer | 1 ea"
+    }
+   },
+   {
+    "what": "temporary fencing",
+    "in100": 45,
+    "quotes": {
+     "A": "Temp fencing included.",
+     "B": "Site barriers and making safe | 1 lot"
+    }
+   }
+  ]
+ },
+ "two-21": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "拆除",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "矽酸鈣板天花板(含角材)",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "油漆",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "孔/維修孔",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "validity period",
+    "in100": 30,
+    "quotes": {
+     "A": "估價單有效期現30天",
+     "B": "估價單有效期現一個月"
+    }
+   },
+   {
+    "what": "silicate calcium board ceiling",
+    "in100": 35,
+    "quotes": {
+     "A": "矽酸鈣板天花板(含角材)",
+     "B": "暗架矽酸鈣板"
+    }
+   },
+   {
+    "what": "demolition of existing ceiling",
+    "in100": 40,
+    "quotes": {
+     "A": "舊天花板拆除清運",
+     "B": "拆除"
+    }
+   },
+   {
+    "what": "painting of ceiling",
+    "in100": 45,
+    "quotes": {
+     "A": "批土油漆",
+     "B": "油漆"
+    }
+   }
+  ]
+ },
+ "two-16": {
+  "oddities": [
+   {
+    "written": "公哩",
+    "meant": "公里"
+   }
+  ],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "estimated overtime hour",
+    "in100": 2,
+    "quotes": {
+     "B": "超時費(預估)",
+     "C": "逾時費用暫列"
+    }
+   },
+   {
+    "what": "overtime rate 650 per hour",
+    "in100": 3,
+    "quotes": {
+     "B": "每小時加收650元",
+     "C": "每小時650元"
+    }
+   },
+   {
+    "what": "trip mileage approx 380 miles",
+    "in100": 7,
+    "quotes": {
+     "B": "約380公哩"
+    }
+   },
+   {
+    "what": "driver tip included",
+    "in100": 8,
+    "quotes": {
+     "B": "司機小費",
+     "D": "含司機食宿及小費"
+    }
+   },
+   {
+    "what": "driver accommodation included",
+    "in100": 10,
+    "quotes": {
+     "A": "駕駛過夜",
+     "B": "司機住宿費"
+    }
+   },
+   {
+    "what": "43‑seat bus",
+    "in100": 9,
+    "quotes": {
+     "B": "43人座",
+     "C": "43座"
+    }
+   },
+   {
+    "what": "daily usage limit ~10 hours",
+    "in100": 9,
+    "quotes": {
+     "B": "超過10小時",
+     "C": "每日用車10小時"
+    }
+   },
+   {
+    "what": "parking cost handling",
+    "in100": 12,
+    "quotes": {
+     "A": "停車全含",
+     "B": "停車費實支"
+    }
+   },
+   {
+    "what": "fuel included",
+    "in100": 45,
+    "quotes": {
+     "A": "油料、ETC、停車全含",
+     "B": "含油資、過路費"
+    }
+   },
+   {
+    "what": "toll included",
+    "in100": 45,
+    "quotes": {
+     "A": "ETC",
+     "D": "油資過路費內含"
+    }
+   }
+  ]
+ },
+ "two-23": {
+  "oddities": [
+   {
+    "written": "bookng",
+    "meant": "booking"
+   },
+   {
+    "written": "gallary",
+    "meant": "gallery"
+   }
+  ],
+  "groups": [
+   {
+    "item": "5 pages",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "online booking widget",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "photo gallery",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "hosting for a year",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "revision rounds",
+    "in100": 45,
+    "quotes": {
+     "A": "Includes 2 rounds of changes.",
+     "B": "Two rounds of revisions included."
+    }
+   },
+   {
+    "what": "payment terms",
+    "in100": 55,
+    "quotes": {
+     "A": "50% deposit, balance on go-live.",
+     "B": "50% up front, 50% on launch."
+    }
+   }
+  ]
+ },
+ "two-22": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "embroidered polo navy",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "embroidered polo navy size surcharge 3XL-5XL",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "branded softshell",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "cargo work trouser",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "printed hi-vis vest",
+    "asked": true,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "logo set up charge",
+    "asked": true,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      5
+     ],
+     "C": [
+      4
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "non‑returnable embroidered items note",
+    "in100": 2,
+    "quotes": {
+     "A": "Kindly note embroidered items can not be returned once stitched out.",
+     "B": "Kindly note embroidered goods cannot be returned once stitched out."
+    }
+   },
+   {
+    "what": "approx 3 weeks lead time",
+    "in100": 3,
+    "quotes": {
+     "A": "Approx 3 weeks lead time from sign-off.",
+     "B": "Lead time approx. three weeks from sign off."
+    }
+   },
+   {
+    "what": "navy embroidered polo quantity 43",
+    "in100": 60,
+    "quotes": {
+     "A": "Embroidered polo - navy | 43 each",
+     "B": "Navy polos with embroidery | 43 ea"
+    }
+   },
+   {
+    "what": "navy embroidered polo 3XL‑5XL surcharge quantity 2",
+    "in100": 55,
+    "quotes": {
+     "A": "Embroidered polo - navy (3XL to 5XL) | 2 each",
+     "B": "Navy polos 3XL-5XL surcharge size | 2 ea"
+    }
+   },
+   {
+    "what": "branded softshell quantity 18",
+    "in100": 50,
+    "quotes": {
+     "A": "Branded softshell | 18 each",
+     "B": "Soft shell coats, branded | 18 ea"
+    }
+   },
+   {
+    "what": "cargo work trousers quantity 36",
+    "in100": 45,
+    "quotes": {
+     "A": "Cargo work trouser | 36 pair",
+     "B": "Work trousers (cargo style) | 36 ea"
+    }
+   },
+   {
+    "what": "logo set up charge quantity 1",
+    "in100": 40,
+    "quotes": {
+     "A": "Logo set up charge | 1 each",
+     "B": "Artwork set up | 1 ea"
+    }
+   }
+  ]
+ },
+ "two-24": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "payment term",
+    "in100": 9,
+    "quotes": {
+     "A": "完工驗收後7日內匯款。",
+     "B": "驗收完成後一週內付款。"
+    }
+   },
+   {
+    "what": "waste removal",
+    "in100": 12,
+    "quotes": {
+     "A": "廢棄物清運 | 1 車",
+     "B": "廢棄物清運 | 1 車"
+    }
+   },
+   {
+    "what": "water/electric provision",
+    "in100": 45,
+    "quotes": {
+     "A": "施工日請開放水電。",
+     "B": "施工當日需提供水電。"
+    }
+   }
+  ]
+ },
+ "two-28": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "outside tap",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "double check valve",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "call out",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "labour",
+    "asked": false,
+    "lines": {
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "sundries",
+    "asked": false,
+    "lines": {
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "outside tap includes valve",
+    "in100": 12,
+    "quotes": {
+     "A": "Supply and fit outside tap",
+     "B": "Outside tap kit inc. isolation valve"
+    }
+   }
+  ]
+ },
+ "two-29": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "拆除原有地壁磚及清運",
+    "asked": false,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "冷熱水管更新",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "彈性水泥防水層施作三道",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "蓄水測試48小時",
+    "asked": false,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "貼磁磚工資含黏著劑",
+    "asked": false,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "馬桶拆裝(沿用舊品)",
+    "asked": false,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      5
+     ],
+     "C": [
+      5
+     ]
+    }
+   },
+   {
+    "item": "洗臉盆及龍頭安裝",
+    "asked": false,
+    "lines": {
+     "A": [
+      6
+     ],
+     "B": [
+      6
+     ],
+     "C": [
+      6
+     ]
+    }
+   },
+   {
+    "item": "淋浴龍頭安裝",
+    "asked": false,
+    "lines": {
+     "A": [
+      7
+     ],
+     "B": [
+      7
+     ],
+     "C": [
+      7
+     ]
+    }
+   },
+   {
+    "item": "地排及排水管更新",
+    "asked": true,
+    "lines": {
+     "A": [
+      8
+     ],
+     "B": [
+      8
+     ],
+     "C": [
+      8
+     ]
+    }
+   },
+   {
+    "item": "門檻石更換",
+    "asked": false,
+    "lines": {
+     "A": [
+      9
+     ],
+     "B": [
+      9
+     ],
+     "C": [
+      9
+     ]
+    }
+   },
+   {
+    "item": "防霉矽利康收邊",
+    "asked": false,
+    "lines": {
+     "A": [
+      10
+     ],
+     "B": [
+      10
+     ],
+     "C": [
+      10
+     ]
+    }
+   },
+   {
+    "item": "工地保護及梯間清潔",
+    "asked": false,
+    "lines": {
+     "A": [
+      11
+     ],
+     "B": [
+      11
+     ],
+     "C": [
+      11
+     ]
+    }
+   }
+  ],
+  "details": []
+ },
+ "two-27": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "regular pest control",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "initial treatment",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "rodent control devices",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "monthly regular treatment six times",
+    "in100": 20,
+    "quotes": {
+     "A": "病媒防治合約(半年，每月一次) | 6 月",
+     "B": "每月定期防治 | 6 次"
+    }
+   },
+   {
+    "what": "initial one‑time treatment",
+    "in100": 60,
+    "quotes": {
+     "A": "初次清消 | 1 次",
+     "B": "首次全面施藥(35坪) | 1 次"
+    }
+   },
+   {
+    "what": "use of government‑approved pesticide",
+    "in100": 70,
+    "quotes": {
+     "A": "使用環境部許可之環境用藥。",
+     "B": "使用環保署許可藥劑。"
+    }
+   }
+  ]
+ },
+ "two-26": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "website",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "D": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "booking system",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "bilingual / English version",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "C": [
+      1
+     ],
+     "D": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "booking system unit",
+    "in100": 60,
+    "quotes": {
+     "A": "訂房系統串接 | 1 式",
+     "B": "訂房功能 | 1 式"
+    }
+   }
+  ]
+ },
+ "two-25": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "labor",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "vehicle",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      0
+     ],
+     "D": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "piano",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "packing",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "other fees",
+    "asked": true,
+    "lines": {
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "packing material",
+    "in100": 35,
+    "quotes": {
+     "A": "包材",
+     "D": "含打包材料"
+    }
+   },
+   {
+    "what": "piano handling",
+    "in100": 40,
+    "quotes": {
+     "A": "大型樂器加收",
+     "B": "鋼琴搬運"
+    }
+   },
+   {
+    "what": "truck provision",
+    "in100": 45,
+    "quotes": {
+     "A": "貨車",
+     "B": "3.5噸貨車"
+    }
+   }
+  ]
+ },
+ "two-31": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "Luton van with tail lift",
+    "asked": true,
+    "lines": {
+     "A": [],
+     "B": [],
+     "C": [],
+     "D": []
+    }
+   },
+   {
+    "item": "Additional driver",
+    "asked": true,
+    "lines": {
+     "A": [],
+     "B": [],
+     "C": [],
+     "D": []
+    }
+   },
+   {
+    "item": "Excess waiver/reduction",
+    "asked": false,
+    "lines": {
+     "C": [],
+     "D": []
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "refundable deposit",
+    "in100": 12,
+    "quotes": {
+     "B": "Deposit £200 refundable.",
+     "C": "£200 refundable deposit."
+    }
+   },
+   {
+    "what": "full‑to‑full fuel policy",
+    "in100": 45,
+    "quotes": {
+     "A": "Full to full fuel policy.",
+     "B": "Return with full tank."
+    }
+   }
+  ]
+ },
+ "two-32": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "summer top 120 pieces",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "summer shorts 120 pieces",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "winter coat 60 pieces",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "size add‑on 8 pieces",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "embroidery fee",
+    "asked": true,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "extra size surcharge of 8 pieces",
+    "in100": 2,
+    "quotes": {
+     "A": "特大尺寸加價(預估) | 8 件",
+     "B": "加大碼補差額(暫估8件) | 8 件"
+    }
+   },
+   {
+    "what": "size information due by June 15",
+    "in100": 8,
+    "quotes": {
+     "A": "尺寸表請於6/15前回傳。",
+     "B": "請於六月十五日前提供尺寸統計"
+    }
+   },
+   {
+    "what": "one embroidery design fee",
+    "in100": 12,
+    "quotes": {
+     "A": "繡花開版費 | 1 式",
+     "B": "電繡製版 | 1 次"
+    }
+   },
+   {
+    "what": "30 working days delivery after sample confirmation",
+    "in100": 45,
+    "quotes": {
+     "A": "打樣確認後30個工作天交貨。",
+     "B": "確認樣衣起約30個工作日出貨"
+    }
+   },
+   {
+    "what": "prices include tax",
+    "in100": 70,
+    "quotes": {
+     "A": "報價含稅。",
+     "B": "以上價格均含營業稅"
+    }
+   }
+  ]
+ },
+ "two-34": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "外牆磁磚清洗",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "玻璃清洗",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "高空作業費/設備",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "rain delay",
+    "in100": 45,
+    "quotes": {
+     "A": "雨天順延。",
+     "B": "雨天順延。"
+    }
+   },
+   {
+    "what": "tile cleaning area 186 sqm",
+    "in100": 40,
+    "quotes": {
+     "A": "186 ㎡",
+     "B": "186 平方米"
+    }
+   },
+   {
+    "what": "glass cleaning area 42 sqm",
+    "in100": 38,
+    "quotes": {
+     "A": "42 ㎡",
+     "B": "42 平方米"
+    }
+   },
+   {
+    "what": "high‑altitude work required (1 unit)",
+    "in100": 35,
+    "quotes": {
+     "A": "繩索高空作業費 | 1 式",
+     "B": "高空車租用 | 1 日"
+    }
+   }
+  ]
+ },
+ "two-35": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "inspection report",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "extinguishers refill",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "emergency lighting battery replace",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "exit lights replace",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "smoke detector replace",
+    "asked": true,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      5
+     ],
+     "C": [
+      5
+     ]
+    }
+   },
+   {
+    "item": "hoses replace",
+    "asked": true,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      6
+     ],
+     "C": [
+      6
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "檢修申報服務",
+    "in100": 8,
+    "quotes": {
+     "A": "檢修簽證及申報(含消防設備師)",
+     "B": "消防安全設備檢修申報"
+    }
+   },
+   {
+    "what": "消防栓水帶更換",
+    "in100": 12,
+    "quotes": {
+     "A": "室內消防栓瞄子水帶",
+     "B": "消防栓水帶更換"
+    }
+   },
+   {
+    "what": "出口燈汰換",
+    "in100": 15,
+    "quotes": {
+     "A": "避難方向指示燈汰換",
+     "B": "出口標示燈更換"
+    }
+   },
+   {
+    "what": "緊急照明燈電池更換",
+    "in100": 20,
+    "quotes": {
+     "A": "照明燈蓄電池",
+     "B": "緊急照明燈電池更換"
+    }
+   },
+   {
+    "what": "偵煙器更換",
+    "in100": 20,
+    "quotes": {
+     "A": "偵煙式感知器",
+     "B": "偵煙探測器更換"
+    }
+   },
+   {
+    "what": "滅火器換藥",
+    "in100": 25,
+    "quotes": {
+     "A": "乾粉滅火器藥劑更換充填",
+     "B": "滅火器換藥(10型)"
+    }
+   }
+  ]
+ },
+ "two-33": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "main dishes",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      1
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "dessert",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "plates / crockery",
+    "asked": true,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "staff",
+    "asked": false,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Deposit amount",
+    "in100": 3,
+    "quotes": {
+     "A": "non-refundable deposit of £150 secures your date.",
+     "C": "£150 deposit to book, non refundable."
+    }
+   },
+   {
+    "what": "Staff total hours",
+    "in100": 12,
+    "quotes": {
+     "A": "Two serving staff, 5 hrs each | 10 hr",
+     "C": "Waiting staff (2 x 5 hours) | 10 hours"
+    }
+   },
+   {
+    "what": "Tableware hire quantity",
+    "in100": 45,
+    "quotes": {
+     "A": "Crockery & cutlery hire | 60 set",
+     "B": "Disposable bamboo plates and cutlery | 60 pp",
+     "C": "Tableware hire | 60 guests"
+    }
+   },
+   {
+    "what": "Number of staff",
+    "in100": 55,
+    "quotes": {
+     "A": "Two serving staff, 5 hrs each | 10 hr",
+     "B": "Staff | 2",
+     "C": "Waiting staff (2 x 5 hours) | 10 hours"
+    }
+   },
+   {
+    "what": "Final numbers notice",
+    "in100": 40,
+    "quotes": {
+     "A": "Final numbers 10 days before please.",
+     "C": "Please confirm final numbers ten days ahead."
+    }
+   }
+  ]
+ },
+ "two-36": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "蓬蓬裙(粉色)",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "髮飾",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "背心(亮片)",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "清潔費",
+    "asked": false,
+    "lines": {
+     "B": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "宅配運費",
+    "asked": false,
+    "lines": {
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "no return for custom items",
+    "in100": 40,
+    "quotes": {
+     "A": "客製品恕不退換。",
+     "C": "客製品恕不退換。"
+    }
+   }
+  ]
+ },
+ "two-39": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "support plan",
+    "asked": false,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "server health checks",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": []
+    }
+   },
+   {
+    "item": "onboarding",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": []
+    }
+   },
+   {
+    "item": "Microsoft 365 Business Standard",
+    "asked": false,
+    "lines": {
+     "A": [],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "offsite backup",
+    "asked": false,
+    "lines": {
+     "A": [],
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": []
+ },
+ "two-37": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "tree trimming",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      1
+     ],
+     "B": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "item": "high‑altitude equipment",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "branch removal",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "榕樹修剪(含矮化)",
+    "in100": 10,
+    "quotes": {
+     "A": "榕樹修剪(含矮化) | 3 株",
+     "B": "榕樹修剪(含矮化) | 3 株"
+    }
+   },
+   {
+    "what": "高空作業車",
+    "in100": 40,
+    "quotes": {
+     "A": "高空作業車 | 1 天",
+     "B": "高空作業車 | 1 天"
+    }
+   },
+   {
+    "what": "枝葉清運",
+    "in100": 45,
+    "quotes": {
+     "A": "枝葉清運 | 2 車",
+     "B": "枝葉清運 | 2 車"
+    }
+   },
+   {
+    "what": "作業時間請住戶勿停車於樹下。",
+    "in100": 35,
+    "quotes": {
+     "A": "作業時間請住戶勿停車於樹下。",
+     "B": "作業時間請住戶勿停車於樹下。"
+    }
+   },
+   {
+    "what": "如遇雨順延。",
+    "in100": 30,
+    "quotes": {
+     "A": "如遇雨順延。",
+     "B": "如遇雨順延。"
+    }
+   },
+   {
+    "what": "未稅。",
+    "in100": 30,
+    "quotes": {
+     "A": "未稅。",
+     "B": "未稅。"
+    }
+   }
+  ]
+ },
+ "two-41": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "black leotards (age 7-11)",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "sequin waistbands",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "waistcoats, red",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "tap shoe covers",
+    "asked": true,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "black footless tights",
+    "asked": true,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      5
+     ]
+    }
+   },
+   {
+    "item": "gold bow ties",
+    "asked": true,
+    "lines": {
+     "A": [
+      6
+     ],
+     "B": [
+      6
+     ]
+    }
+   },
+   {
+    "item": "hair scrunchies, black",
+    "asked": true,
+    "lines": {
+     "A": [
+      7
+     ],
+     "B": [
+      7
+     ]
+    }
+   },
+   {
+    "item": "garment bags",
+    "asked": true,
+    "lines": {
+     "A": [
+      8
+     ],
+     "B": [
+      8
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "delivery charge of 1",
+    "in100": 2,
+    "quotes": {
+     "A": "Postage",
+     "B": "Carriage"
+    }
+   }
+  ]
+ },
+ "two-30": {
+  "oddities": [
+   {
+    "written": "工作天天",
+    "meant": "工作天"
+   }
+  ],
+  "groups": [
+   {
+    "item": "indoor cameras (4 units)",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "C": [
+      0
+     ],
+     "D": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "outdoor cameras (2 units)",
+    "asked": true,
+    "lines": {
+     "B": [
+      2
+     ],
+     "C": [
+      0
+     ],
+     "D": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "NVR / recording unit",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      1
+     ],
+     "D": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "hard drive storage",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      1
+     ],
+     "D": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "installation / wiring",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      5
+     ],
+     "C": [
+      2
+     ],
+     "D": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "mobile app setup / training",
+    "asked": true,
+    "lines": {
+     "B": [
+      4
+     ],
+     "D": [
+      5
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "主機保固二年",
+    "in100": 10,
+    "quotes": {
+     "B": "主機保固二年",
+     "D": "主機保固二年"
+    }
+   },
+   {
+    "what": "戶外槍型攝影機 2 支 (500萬畫素)",
+    "in100": 12,
+    "quotes": {
+     "B": "500萬畫素戶外槍型攝影機 | 2 支",
+     "D": "500萬畫素戶外槍型攝影機 | 2 支"
+    }
+   },
+   {
+    "what": "紅外線半球攝影機 4 支 (500萬畫素)",
+    "in100": 15,
+    "quotes": {
+     "B": "500萬畫素紅外線半球攝影機 | 4 支",
+     "D": "500萬畫素紅外線半球攝影機 | 4 支"
+    }
+   },
+   {
+    "what": "施工約一個工作天天",
+    "in100": 20,
+    "quotes": {
+     "B": "施工約一個工作天天",
+     "D": "施工約一個工作天天"
+    }
+   },
+   {
+    "what": "安裝設定及手機連線教學",
+    "in100": 25,
+    "quotes": {
+     "B": "安裝設定及手機連線教學 | 1 式",
+     "D": "安裝設定及手機連線教學 | 1 式"
+    }
+   },
+   {
+    "what": "線材及配管",
+    "in100": 30,
+    "quotes": {
+     "B": "線材及配管 | 1 式",
+     "D": "線材及配管 | 1 式"
+    }
+   },
+   {
+    "what": "8路數位錄影主機 1 台",
+    "in100": 35,
+    "quotes": {
+     "A": "錄影主機8CH | 1 台",
+     "B": "8路數位錄影主機 | 1 台",
+     "D": "8路數位錄影主機 | 1 台"
+    }
+   },
+   {
+    "what": "鏡頭保固一年",
+    "in100": 40,
+    "quotes": {
+     "B": "鏡頭保固一年",
+     "D": "鏡頭保固一年"
+    }
+   }
+  ]
+ },
+ "two-40": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "flyers",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "pull up banners",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "business cards",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "PDF file format required",
+    "in100": 10,
+    "quotes": {
+     "A": "Files by PDF",
+     "B": "print ready PDF"
+    }
+   }
+  ]
+ },
+ "two-38": {
+  "oddities": [
+   {
+    "written": "barier",
+    "meant": "barrier"
+   }
+  ],
+  "groups": [
+   {
+    "item": "Carpet removal",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "Underlay supply",
+    "asked": true,
+    "lines": {
+     "A": [],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "Laminate supply",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "Laminate installation labour",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "New skirting/beading",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "Refit existing skirting",
+    "asked": false,
+    "lines": {
+     "A": [],
+     "B": [
+      7
+     ],
+     "C": [
+      7
+     ]
+    }
+   },
+   {
+    "item": "Threshold strips",
+    "asked": false,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [],
+     "C": []
+    }
+   },
+   {
+    "item": "Door bars / ease doors",
+    "asked": false,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      5
+     ],
+     "C": [
+      5
+     ]
+    }
+   },
+   {
+    "item": "Trim door bottoms",
+    "asked": false,
+    "lines": {
+     "A": [],
+     "B": [
+      6
+     ],
+     "C": [
+      6
+     ]
+    }
+   },
+   {
+    "item": "Levelling compound",
+    "asked": false,
+    "lines": {
+     "A": [
+      6
+     ],
+     "B": [
+      8
+     ],
+     "C": [
+      8
+     ]
+    }
+   },
+   {
+    "item": "Waste skip",
+    "asked": false,
+    "lines": {
+     "A": [],
+     "B": [
+      9
+     ],
+     "C": [
+      9
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "door trimming",
+    "in100": 10,
+    "quotes": {
+     "A": "Ease doors | 4",
+     "B": "Trim bottoms of internal doors | 4 each"
+    }
+   },
+   {
+    "what": "skirting beading",
+    "in100": 15,
+    "quotes": {
+     "A": "New skirting beads",
+     "B": "Scotia beading to perimeter | 28 lm"
+    }
+   },
+   {
+    "what": "levelling compound",
+    "in100": 20,
+    "quotes": {
+     "A": "Self leveller if needed | 12 sqm",
+     "B": "Latex levelling compound to lounge slab | 12 m2"
+    }
+   },
+   {
+    "what": "underlay provision",
+    "in100": 30,
+    "quotes": {
+     "A": "Laminate (Rustic Oak, 8mm) inc. underlay",
+     "B": "Supply 3mm foam underlay with vapour barier"
+    }
+   },
+   {
+    "what": "oak laminate supply",
+    "in100": 40,
+    "quotes": {
+     "A": "Laminate (Rustic Oak, 8mm) inc. underlay",
+     "B": "Supply 8mm oak effect laminate AC4"
+    }
+   },
+   {
+    "what": "laminate installation labour",
+    "in100": 50,
+    "quotes": {
+     "A": "Labour to lay | 34 sqm",
+     "B": "Fit laminate, floating | 34 m2"
+    }
+   }
+  ]
+ },
+ "two-43": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "CCTV system",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "B": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "C": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Access tower hire",
+    "in100": 2,
+    "quotes": {
+     "A": "Access tower hire | 1 day",
+     "B": "Access tower hire | 1 day"
+    }
+   },
+   {
+    "what": "Warning signage, A4",
+    "in100": 3,
+    "quotes": {
+     "A": "Warning signage, A4 | 3 unit",
+     "B": "Warning signage, A4 | 3 unit"
+    }
+   },
+   {
+    "what": "Customer to provide a 230V socket near recorder",
+    "in100": 3,
+    "quotes": {
+     "A": "Customer to provide a 230V socket near recorder.",
+     "B": "Customer to provide a 230V socket near recorder."
+    }
+   },
+   {
+    "what": "Test certificate and handover pack",
+    "in100": 5,
+    "quotes": {
+     "A": "Test certificate and handover pack | 1 job",
+     "B": "Test certificate and handover pack | 1 job"
+    }
+   },
+   {
+    "what": "Drill and seal external wall penetrations",
+    "in100": 5,
+    "quotes": {
+     "A": "Drill and seal external wall penetrations | 4 unit",
+     "B": "Drill and seal external wall penetrations | 4 unit"
+    }
+   },
+   {
+    "what": "Installation and commissioning (2 engineers)",
+    "in100": 40,
+    "quotes": {
+     "A": "Installation and commissioning (2 engineers) | 1 day",
+     "B": "Installation and commissioning (2 engineers) | 1 day"
+    }
+   },
+   {
+    "what": "Trunking and conduit, internal",
+    "in100": 40,
+    "quotes": {
+     "A": "Trunking and conduit, internal | 35 m",
+     "B": "Trunking and conduit, internal | 35 m"
+    }
+   },
+   {
+    "what": "Cat6 external grade cable",
+    "in100": 50,
+    "quotes": {
+     "A": "Cat6 external grade cable | 220 m",
+     "B": "Cat6 external grade cable | 220 m"
+    }
+   },
+   {
+    "what": "Weatherproof junction boxes",
+    "in100": 50,
+    "quotes": {
+     "A": "Weatherproof junction boxes | 4 unit",
+     "B": "Weatherproof junction boxes | 4 unit"
+    }
+   },
+   {
+    "what": "4MP turret IP camera, IR 30m",
+    "in100": 60,
+    "quotes": {
+     "A": "4MP turret IP camera, IR 30m | 6 unit",
+     "B": "4MP turret IP camera, IR 30m | 6 unit"
+    }
+   },
+   {
+    "what": "8 channel PoE NVR",
+    "in100": 60,
+    "quotes": {
+     "A": "8 channel PoE NVR | 1 unit",
+     "B": "8 channel PoE NVR | 1 unit"
+    }
+   },
+   {
+    "what": "4TB surveillance HDD",
+    "in100": 60,
+    "quotes": {
+     "A": "4TB surveillance HDD | 1 unit",
+     "B": "4TB surveillance HDD | 1 unit"
+    }
+   }
+  ]
+ },
+ "two-45": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "extinguisher service",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "B": [
+      0,
+      1,
+      4,
+      5
+     ]
+    }
+   },
+   {
+    "item": "fire blanket inspection",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "emergency light test",
+    "asked": true,
+    "lines": {
+     "A": [
+      6
+     ],
+     "B": [
+      6
+     ]
+    }
+   },
+   {
+    "item": "call point test",
+    "asked": true,
+    "lines": {
+     "A": [
+      7
+     ],
+     "B": [
+      7
+     ]
+    }
+   },
+   {
+    "item": "fire door check",
+    "asked": true,
+    "lines": {
+     "A": [
+      8
+     ],
+     "B": [
+      8
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Call out charge",
+    "in100": 12,
+    "quotes": {
+     "A": "Call out",
+     "B": "Call out charge"
+    }
+   },
+   {
+    "what": "BS5306‑3 compliance",
+    "in100": 55,
+    "quotes": {
+     "A": "Carried out to BS5306 part 3.",
+     "B": "Serviced to BS 5306-3."
+    }
+   },
+   {
+    "what": "Replacement policy",
+    "in100": 45,
+    "quotes": {
+     "A": "Any condemned units replaced only with your approval.",
+     "B": "Replacements quoted separately."
+    }
+   },
+   {
+    "what": "Certificate provision",
+    "in100": 50,
+    "quotes": {
+     "A": "Certificate",
+     "B": "Certificate and log book update"
+    }
+   }
+  ]
+ },
+ "two-44": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "English translation of catalog",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "Japanese translation of catalog",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "handwritten notes need typed version",
+    "in100": 2,
+    "quotes": {
+     "A": "圖檔中之手寫標註不易辨識，需請貴司另行提供文字。",
+     "C": "附圖手寫字跡模糊部分，煩請提供打字稿。"
+    }
+   },
+   {
+    "what": "expedited work",
+    "in100": 8,
+    "quotes": {
+     "A": "急件加成",
+     "C": "時效加急"
+    }
+   },
+   {
+    "what": "word count 8260 characters",
+    "in100": 45,
+    "quotes": {
+     "A": "8260 字",
+     "C": "8,260字"
+    }
+   },
+   {
+    "what": "14 image text items",
+    "in100": 45,
+    "quotes": {
+     "A": "14 處",
+     "C": "14則"
+    }
+   },
+   {
+    "what": "delivery about one week",
+    "in100": 45,
+    "quotes": {
+     "A": "稿件確認後7日交稿。",
+     "C": "交期約一週。"
+    }
+   }
+  ]
+ },
+ "two-42": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "背板",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "櫃台",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "燈",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "地毯",
+    "asked": false,
+    "lines": {
+     "A": [
+      3
+     ],
+     "C": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "型錄架+試吃托盤",
+    "asked": false,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "進撤場人工/施工及拆除",
+    "asked": false,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      5
+     ]
+    }
+   },
+   {
+    "item": "地坪鋪設",
+    "asked": false,
+    "lines": {
+     "B": [
+      4
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "catalog rack & tasting tray sets",
+    "in100": 8,
+    "quotes": {
+     "A": "磁吸式型錄架+試吃托盤組",
+     "B": "型錄磁架／試吃盤套組"
+    }
+   },
+   {
+    "what": "royal blue carpet area",
+    "in100": 12,
+    "quotes": {
+     "A": "地毯(寶藍)",
+     "C": "寶藍地毯及鋪設"
+    }
+   },
+   {
+    "what": "power application note",
+    "in100": 25,
+    "quotes": {
+     "A": "電力申請由參展單位向主辦辦理。",
+     "B": "用電需求請逕洽大會。"
+    }
+   },
+   {
+    "what": "installation & removal labor",
+    "in100": 55,
+    "quotes": {
+     "A": "進撤場人工",
+     "B": "施工及拆除"
+    }
+   },
+   {
+    "what": "counter quantity",
+    "in100": 65,
+    "quotes": {
+     "A": "接待櫃台附層板",
+     "B": "服務台(可上鎖)"
+    }
+   },
+   {
+    "what": "backboard size",
+    "in100": 70,
+    "quotes": {
+     "A": "系統隔間及大圖背板(6M×2.5M)",
+     "B": "背牆輸出含骨架 寬600×高250cm"
+    }
+   }
+  ]
+ },
+ "two-46": {
+  "oddities": [
+   {
+    "written": "requried",
+    "meant": "required"
+   }
+  ],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0,
+      1,
+      2
+     ],
+     "B": [
+      0,
+      1,
+      2
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "short label",
+    "asked": false,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "entrance glass count",
+    "in100": 10,
+    "quotes": {
+     "A": "1",
+     "B": "1"
+    }
+   },
+   {
+    "what": "no ladders required",
+    "in100": 15,
+    "quotes": {
+     "A": "no ladders requried",
+     "B": "No ladders requried"
+    }
+   },
+   {
+    "what": "payment terms 14 days",
+    "in100": 20,
+    "quotes": {
+     "A": "14 days",
+     "B": "14 days"
+    }
+   },
+   {
+    "what": "ground floor windows count",
+    "in100": 35,
+    "quotes": {
+     "A": "22 pane",
+     "B": "22 window"
+    }
+   },
+   {
+    "what": "first floor windows count",
+    "in100": 35,
+    "quotes": {
+     "A": "26 pane",
+     "B": "26 window"
+    }
+   },
+   {
+    "what": "second floor windows count",
+    "in100": 35,
+    "quotes": {
+     "A": "26 pane",
+     "B": "26 window"
+    }
+   }
+  ]
+ },
+ "two-49": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "marquee",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "chairs",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "furniture",
+    "asked": false,
+    "lines": {
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "tables",
+    "asked": false,
+    "lines": {
+     "A": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "trestles",
+    "asked": false,
+    "lines": {
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "lighting",
+    "asked": false,
+    "lines": {
+     "A": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "generator",
+    "asked": false,
+    "lines": {
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "coir matting",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "delivery",
+    "asked": false,
+    "lines": {
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "chairs count",
+    "in100": 45,
+    "quotes": {
+     "A": "Banquet chairs | 90 ea",
+     "C": "Chairs (white folding) | 90 ea"
+    }
+   }
+  ]
+ },
+ "two-47": {
+  "oddities": [
+   {
+    "written": "derig",
+    "meant": "dereg"
+   }
+  ],
+  "groups": [
+   {
+    "item": "counter",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "stools",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "shelving",
+    "asked": true,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "lit header",
+    "asked": true,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      4
+     ],
+     "C": [
+      5
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "3 shelving units",
+    "in100": 12,
+    "quotes": {
+     "A": "Shelving | 3 no",
+     "B": "Shelf units | 3"
+    }
+   },
+   {
+    "what": "carpeted floor area 4 × 2.5 m (10 sqm)",
+    "in100": 18,
+    "quotes": {
+     "A": "Flooring - carpet on platform (4 x 2.5m) | 10 sqm",
+     "B": "Raised floor and carpet, 4 x 2.5 m | 10 m2"
+    }
+   },
+   {
+    "what": "power arranged by exhibitor/venue",
+    "in100": 45,
+    "quotes": {
+     "A": "Power connection is arranged by exhibitor with venue.",
+     "B": "Electrics to be ordered direct from venue."
+    }
+   },
+   {
+    "what": "counter is lockable",
+    "in100": 55,
+    "quotes": {
+     "A": "Counter, lockable",
+     "B": "Lockable counter"
+    }
+   },
+   {
+    "what": "installation and removal service included",
+    "in100": 70,
+    "quotes": {
+     "A": "Labour and delivery, both ways | 1 lot",
+     "B": "Build, breakdown and transport"
+    }
+   }
+  ]
+ },
+ "two-50": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "餐桌",
+    "asked": false,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "長凳",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": []
+    }
+   },
+   {
+    "item": "護木油保養組",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": []
+    }
+   },
+   {
+    "item": "餐椅",
+    "asked": false,
+    "lines": {
+     "A": [],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "配送到府",
+    "asked": false,
+    "lines": {
+     "A": [],
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Delivery time ~3 weeks",
+    "in100": 30,
+    "quotes": {
+     "A": "工期約45天",
+     "B": "三週交貨"
+    }
+   },
+   {
+    "what": "Dining table size 180x90",
+    "in100": 45,
+    "quotes": {
+     "A": "實木餐桌(台灣相思木 180×90)",
+     "B": "橡膠木餐桌 180x90"
+    }
+   }
+  ]
+ },
+ "two-48": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "coach hire",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ],
+     "D": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "driver waiting time",
+    "asked": false,
+    "lines": {
+     "D": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "parking fee",
+    "asked": false,
+    "lines": {
+     "B": [
+      1
+     ],
+     "D": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "fuel surcharge",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "driver waiting time 3.5 hrs",
+    "in100": 3,
+    "quotes": {
+     "B": "3.5 hrs driver waiting",
+     "D": "Driver waiting time | 3.5 hr"
+    }
+   },
+   {
+    "what": "round trip mileage 74 miles",
+    "in100": 8,
+    "quotes": {
+     "B": "(74 miles)",
+     "D": "Mileage (round trip 74 miles) included"
+    }
+   },
+   {
+    "what": "cancellation within 7 days charged at 50%",
+    "in100": 12,
+    "quotes": {
+     "B": "Cancellations made inside 7 days are charged at half the hire.",
+     "D": "Cancellation within 7 days charged at 50%."
+    }
+   },
+   {
+    "what": "no food or drink on board",
+    "in100": 15,
+    "quotes": {
+     "B": "No food or drink on board please.",
+     "D": "Please ensure pupils do not eat or drink on board."
+    }
+   },
+   {
+    "what": "parking at venue",
+    "in100": 18,
+    "quotes": {
+     "B": "Parking at venue",
+     "D": "Coach park fee at venue"
+    }
+   },
+   {
+    "what": "seatbelts provided",
+    "in100": 55,
+    "quotes": {
+     "B": "63 seat belted coach",
+     "D": "coach with seatbelts"
+    }
+   }
+  ]
+ },
+ "two-52": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "remove old covering",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "decking / boards",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "roof membrane",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "flashing / trims",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Trim length",
+    "in100": 6,
+    "quotes": {
+     "B": "12 m"
+    }
+   },
+   {
+    "what": "Roof area",
+    "in100": 8,
+    "quotes": {
+     "A": "17.5 sq m",
+     "B": "17.5 m2"
+    }
+   },
+   {
+    "what": "Removal of existing covering",
+    "in100": 45,
+    "quotes": {
+     "A": "Remove old covering and dispose",
+     "B": "Take off old roof and skip it"
+    }
+   }
+  ]
+ },
+ "two-51": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "tables with chairs and utensils",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "food for 12 tables/seats",
+    "asked": true,
+    "lines": {
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "service staff",
+    "asked": true,
+    "lines": {
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "service fee",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "utility/connection fee",
+    "asked": false,
+    "lines": {
+     "B": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "reserve food",
+    "asked": false,
+    "lines": {
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "reserve seat",
+    "asked": false,
+    "lines": {
+     "C": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "event postponement due to weather/disaster",
+    "in100": 3,
+    "quotes": {
+     "B": "颱風停班停課可延期。",
+     "C": "如遇天災另行協調日期"
+    }
+   },
+   {
+    "what": "one extra table/seat reserved",
+    "in100": 12,
+    "quotes": {
+     "B": "備用桌菜 | 1 桌",
+     "C": "預備席 | 1 席"
+    }
+   },
+   {
+    "what": "deposit of ten thousand",
+    "in100": 15,
+    "quotes": {
+     "B": "訂金一萬元",
+     "C": "定金壹萬"
+    }
+   },
+   {
+    "what": "thirteen tables/chairs rental",
+    "in100": 10,
+    "quotes": {
+     "B": "桌椅餐具租借 | 13 桌",
+     "C": "圓桌椅含碗盤 | 13 組"
+    }
+   },
+   {
+    "what": "five service staff provided",
+    "in100": 45,
+    "quotes": {
+     "B": "服務人員 | 5 人",
+     "C": "外場服務員 | 5 名"
+    }
+   },
+   {
+    "what": "payment of remaining balance on site",
+    "in100": 50,
+    "quotes": {
+     "B": "餘款當日現場結清。",
+     "C": "尾款宴畢付清"
+    }
+   }
+  ]
+ },
+ "two-55": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "水塔清洗",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "蓄水池清洗",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "水質檢驗",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "抽水馬達保養",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ]
+    }
+   },
+   {
+    "item": "加壓馬達壓力開關更換",
+    "asked": true,
+    "lines": {
+     "A": [
+      4
+     ],
+     "B": [
+      4
+     ]
+    }
+   },
+   {
+    "item": "水塔浮球開關更換",
+    "asked": true,
+    "lines": {
+     "A": [
+      5
+     ],
+     "B": [
+      5
+     ]
+    }
+   },
+   {
+    "item": "人孔蓋防水膠條更換",
+    "asked": true,
+    "lines": {
+     "A": [
+      6
+     ],
+     "B": [
+      6
+     ]
+    }
+   },
+   {
+    "item": "溢水管防蟲網",
+    "asked": true,
+    "lines": {
+     "A": [
+      7
+     ],
+     "B": [
+      7
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "water shutdown & announcement",
+    "in100": 3,
+    "quotes": {
+     "A": "施工需停水半日，請提前公告。",
+     "B": "清洗當日停水約4小時，請先公告住戶。"
+    }
+   },
+   {
+    "what": "before/after photos",
+    "in100": 12,
+    "quotes": {
+     "A": "附施工前後照片及消毒紀錄。",
+     "B": "附施工前後照片。"
+    }
+   }
+  ]
+ },
+ "two-56": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "short label",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0,
+      1,
+      2,
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "size",
+    "in100": 3,
+    "quotes": {
+     "A": "420×180cm",
+     "B": "4.2米×1.8米"
+    }
+   }
+  ]
+ },
+ "two-53": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "removal and disposal",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "supply and install fence components",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "C": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "run length",
+    "in100": 2,
+    "quotes": {
+     "A": "12.8m",
+     "C": "approx 12.8m"
+    }
+   },
+   {
+    "what": "panel count",
+    "in100": 3,
+    "quotes": {
+     "B": "New panels | 7",
+     "C": "6x6 featheredge panels | 7 panel"
+    }
+   },
+   {
+    "what": "gravel boards",
+    "in100": 55,
+    "quotes": {
+     "A": "gravel boards",
+     "C": "Gravel boards | 7 ea"
+    }
+   },
+   {
+    "what": "concrete posts",
+    "in100": 55,
+    "quotes": {
+     "A": "concrete posts",
+     "C": "Concrete posts 8ft | 8 ea"
+    }
+   },
+   {
+    "what": "old fence removal",
+    "in100": 60,
+    "quotes": {
+     "A": "Clear old fence | 1",
+     "C": "Remove damaged fence and dispose | 1"
+    }
+   },
+   {
+    "what": "labour provision",
+    "in100": 70,
+    "quotes": {
+     "B": "Labour | 1",
+     "C": "Labour, 2 men | 1 day"
+    }
+   }
+  ]
+ },
+ "two-57": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "lunch meals",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "item": "餐具清洗",
+    "asked": false,
+    "lines": {
+     "B": [
+      1
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "880 meals",
+    "in100": 3,
+    "quotes": {
+     "A": "880 份",
+     "B": "880 人次",
+     "C": "880 個"
+    }
+   }
+  ]
+ },
+ "two-54": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "laptops",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "docks",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "bags",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "1 yr return‑to‑base warranty (upgradable to 3 yr)",
+    "in100": 8,
+    "quotes": {
+     "B": "Return to base warranty 1 yr, upgradable to 3.",
+     "C": "1 year return-to-base warranty (3 yr available)."
+    }
+   },
+   {
+    "what": "Microsoft 365 licence setup per user",
+    "in100": 9,
+    "quotes": {
+     "B": "Microsoft 365 licence setup (per user)"
+    }
+   },
+   {
+    "what": "discount offered",
+    "in100": 10,
+    "quotes": {
+     "B": "Loyalty discount",
+     "C": "Goodwill discount"
+    }
+   },
+   {
+    "what": "courier insured delivery",
+    "in100": 11,
+    "quotes": {
+     "B": "Courier, insured"
+    }
+   },
+   {
+    "what": "HDMI cable 2 m included",
+    "in100": 12,
+    "quotes": {
+     "B": "HDMI cable 2m"
+    }
+   },
+   {
+    "what": "14\" neoprene laptop bag",
+    "in100": 13,
+    "quotes": {
+     "B": "14\" neoprene laptop bag"
+    }
+   },
+   {
+    "what": "USB‑C dual‑display dock",
+    "in100": 15,
+    "quotes": {
+     "B": "USB-C dock, dual display"
+    }
+   },
+   {
+    "what": "wireless keyboard and mouse set",
+    "in100": 30,
+    "quotes": {
+     "B": "Wireless keyboard and mouse set"
+    }
+   },
+   {
+    "what": "24\" IPS HDMI monitor",
+    "in100": 20,
+    "quotes": {
+     "B": "24\" monitor, IPS, HDMI"
+    }
+   }
+  ]
+ },
+ "two-60": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "medals",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "cups",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "shield",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "engraving",
+    "asked": true,
+    "lines": {
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "Perpetual shield 12 side plaques",
+    "in100": 2,
+    "quotes": {
+     "B": "Perpetual shield 12 side plaques",
+     "C": "Perpetual shield 12 side plaques"
+    }
+   },
+   {
+    "what": "Engraving per cup/shield plaque | 4 ea",
+    "in100": 3,
+    "quotes": {
+     "B": "Engraving per cup/shield plaque | 4 ea",
+     "C": "Engraving per cup/shield plaque | 4 ea"
+    }
+   },
+   {
+    "what": "50mm medal with ribbon, engraved reverse",
+    "in100": 4,
+    "quotes": {
+     "B": "50mm medal with ribbon, engraved reverse",
+     "C": "50mm medal with ribbon, engraved reverse"
+    }
+   },
+   {
+    "what": "Silver effect cup 210mm",
+    "in100": 5,
+    "quotes": {
+     "B": "Silver effect cup 210mm",
+     "C": "Silver effect cup 210mm"
+    }
+   },
+   {
+    "what": "Proof sent by email before engraving",
+    "in100": 12,
+    "quotes": {
+     "B": "Proof sent by email before engraving",
+     "C": "Proof sent by email before engraving"
+    }
+   }
+  ]
+ },
+ "two-59": {
+  "oddities": [],
+  "groups": [
+   {
+    "item": "maintenance",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "safety inspection",
+    "asked": false,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "cleaning",
+    "asked": false,
+    "lines": {
+     "A": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "rope lubrication",
+    "asked": false,
+    "lines": {
+     "B": [
+      2
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "1 hour response time",
+    "in100": 3,
+    "quotes": {
+     "A": "故障接獲通知1小時內到場",
+     "C": "一小時內到場排除故障"
+    }
+   },
+   {
+    "what": "13 stops per elevator",
+    "in100": 12,
+    "quotes": {
+     "A": "本估價以每部13停計算。",
+     "C": "依13停規格估算"
+    }
+   },
+   {
+    "what": "Safety inspection service with fee",
+    "in100": 45,
+    "quotes": {
+     "A": "安檢申請規費及陪檢",
+     "B": "年度安全檢查代辦",
+     "C": "竣工檢查陪同(含規費)"
+    }
+   },
+   {
+    "what": "Parts cost extra",
+    "in100": 60,
+    "quotes": {
+     "A": "耗材免費，主要零件另計。",
+     "B": "零件更換另行報價。",
+     "C": "大型零組件費用另議"
+    }
+   }
+  ]
+ },
+ "two-58": {
+  "oddities": [
+   {
+    "written": "處裡",
+    "meant": "處理"
+   }
+  ],
+  "groups": [
+   {
+    "item": "客廳牆面油漆",
+    "asked": true,
+    "lines": {
+     "A": [
+      0
+     ],
+     "B": [
+      0
+     ],
+     "C": [
+      0
+     ]
+    }
+   },
+   {
+    "item": "主臥壁癌處裡",
+    "asked": true,
+    "lines": {
+     "A": [
+      1
+     ],
+     "B": [
+      1
+     ],
+     "C": [
+      1
+     ]
+    }
+   },
+   {
+    "item": "陽台鐵窗除鏽上漆",
+    "asked": true,
+    "lines": {
+     "A": [
+      2
+     ],
+     "B": [
+      2
+     ],
+     "C": [
+      2
+     ]
+    }
+   },
+   {
+    "item": "大門烤漆",
+    "asked": true,
+    "lines": {
+     "A": [
+      3
+     ],
+     "B": [
+      3
+     ],
+     "C": [
+      3
+     ]
+    }
+   }
+  ],
+  "details": [
+   {
+    "what": "客廳牆面油漆 quantity",
+    "in100": 2,
+    "quotes": {
+     "B": "1 式",
+     "C": "18 坪"
+    }
+   },
+   {
+    "what": "主臥壁癌處裡 quantity",
+    "in100": 2,
+    "quotes": {
+     "B": "1 式",
+     "C": "3 ㎡"
+    }
+   },
+   {
+    "what": "陽台鐵窗除鏽上漆 quantity",
+    "in100": 2,
+    "quotes": {
+     "B": "1 式",
+     "C": "2 樘"
+    }
+   },
+   {
+    "what": "大門烤漆 quantity",
+    "in100": 2,
+    "quotes": {
+     "B": "1 式",
+     "C": "1 扇"
+    }
+   }
+  ]
+ }
+}
